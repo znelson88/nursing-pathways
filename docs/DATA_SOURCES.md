@@ -1765,3 +1765,45 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   BYU-Idaho PSYCH 111 and transfer retakes; Boise State GPA wording and RN-BS dual-enrollment timing; LCSC RN-to-BSN
   statistics timing; NIC PN-to-RN admission terms and credit totals.
 - **Differences per program:** docs/admissions-review/id.md.
+
+## Structured admissions: Utah (added 2026-12-01)
+
+- **What:** `UT.admissions` in data/schools/ut.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 43 programs re-read on the schools' own sites in one wave (4 research agents).
+- **Filled:** 43 of 43, no placeholders. No site was blocked by bot protection. Three Weber pages (ADN admission,
+  RN-BSN admission, PN-RN course requirements) return 404, so Weber was read from its current program pages and the
+  February 2026 ADN applicant checklist; Weber publishes no point values, so its programs are `competitive`. SUU's
+  HP-to-BSN point sheet is a Google Drive file that couldn't be read (point values not recorded). PDF/DOCX packets
+  (BYU, Snow, Roseman, WGU catalogs) were read from saved copies with pdftotext.
+- **Corrected during review (not guessed):** deadline years the pages don't print were removed (UVU ADN, Snow ADN and
+  LPN-RN: recurring dates only) and a "presumably Fall 2027" removed (USU ADN); Roseman's "6 credits of composition" is
+  one row (category other) rather than two assumed courses, and its "social science" row is category other, not
+  sociology; U of U BSN and USU RN-BSN retake rules set to see_text (the schools limit repeats but don't say which
+  grade counts).
+- **Spot checks:** Snow College ADN (05-2026 packet: 3.0 GPA or 2.80-2.99 by petition, C or better, math before
+  applying and the other four by the start, 3 attempts per course, no entrance exam, 111-point sheet with 2 points for
+  the service area, Jan 1-Mar 1 / Jul 1-Sep 1 with no years: match), USU BSN (C or better, physiology within 5 years,
+  HESI A2 75% with Physics excluded, two attempts per cycle, two-year validity, 30 per semester, competitive with
+  essay and video interview: match; Spring window conflict between pages confirmed), U of U DNP-FNP (3.0 undergraduate
+  GPA, statistics and upper-division physiology/pathophysiology listed on the application page only, no GRE, January
+  interviews and February decisions, Aug 1-Dec 1 window: match).
+- **Flagged for the owner (not removed):** no closures or pauses.
+  - U of U BSN: the four-semester track ends after Spring 2028 (six-semester cohorts only after that); no summer
+    cohort; applicants may apply only twice. U of U DNP Fall 2027 applications closed Dec 1, 2026 (the day of this
+    check); the next cycle isn't posted.
+  - BYU BSN: from Fall 2027 the prerequisites are MMBIO 221, CELL 220/210, CELL 305 and CHEM 285 (NDFS 100 and
+    SFL 210/PSYCH 220 dropped); repeated courses are averaged. The advisement page still shows the old list and a
+    75/100-credit cap vs 60 BYU graded credits in the packet. BYU FNP: handbook and packet say 2 years full-time RN
+    experience, the advisement/apply pages say 1 year.
+  - SLCC LPN-to-RN (Advanced Placement): now requires the Situational Judgement Test (one attempt).
+  - UVU ADN: the newest handout (for Fall 2026) adds a 3.0 prerequisite GPA and a points screen followed by an
+    interview whose scores alone decide acceptance (selection set to see_text). UVU RN-BSN: pathophysiology and
+    statistics are degree requirements, not admission prerequisites.
+  - Weber RN-BSN: the courses in the old prerequisite list are selection-point items, not stated requirements, so the
+    prerequisite list is empty; the AS-vs-AAS conflict is still on the page. Weber PMHNP says both "every spring" and a
+    move to summer start (pending approval).
+  - Utah Tech RN-BSN: the program page lists no prerequisites (the old record's NURS 3900 couldn't be confirmed).
+  - Conflicts: USU BSN Spring window (May 1-Jun 15 vs Jul 1-Aug 15); USU ADN Tooele/Uintah Basin options; Utah Tech BSN
+    and AASN dates (mixed cohort labels, swapped fall/spring on the paramedic page); Snow LPN-RN lower GPA band (2.80 vs
+    2.90); U of U RN-BS nursing GPA (3.0 vs 2.7) and NCLEX timing; Roseman cohort labels and science credit split; WGU
+    FNP/PMHNP excluded-state lists and essay length; WGU BSN no longer accepts the HESI A2 (catalog still lists it).
