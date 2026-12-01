@@ -1731,3 +1731,37 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   Summer 2027 on another; CSN ADN accreditation wording (ACEN "with conditions" on one page only); CSN RN-to-BSN Extended
   Track sheet no longer linked.
 - **Differences per program:** docs/admissions-review/nv.md.
+
+## Structured admissions: Idaho (added 2026-12-01)
+
+- **What:** `ID.admissions` in data/schools/id.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 25 programs re-read on the schools' own sites in one wave (9 research agents, one per school).
+- **Filled:** 25 of 25, no placeholders. Some pages could not be read and were worked around on the same site (nothing
+  bypassed): catalog.cwi.edu and catalog.lcsc.edu refused connections, coursecat.isu.edu returned 503, CSI's
+  admission-steps page returned 500, NIC's GEM 3 math-list page returned 404. PDFs and DOCX packets were read from the
+  saved files with pdftotext/unzip.
+- **Corrected during review (not guessed):** point totals that only came from adding up the parts were set to
+  not_published (ISU BSN and ABSN, ISU LPN-to-RN); CSI's sheet says "135 total" but its values add to 137 (max set to
+  not_published, noted); cohort sizes where pages disagree or give only per-semester figures moved to notes (Boise State
+  BSN 100 vs 80 per semester; BYU-Idaho about 80 per semester; CSI 36 traditional and 4 LPN each fall and spring);
+  deadline years the pages don't give were removed (LCSC, Boise State RN-BS and BS-DNP, ISU FNP/PMHNP, ISU LPN-to-RN);
+  NIC's math prerequisite is "a qualifying GEM 3 Math course" (category other, list unreadable; MATH 153 not assumed);
+  CEI's Alternative Schedule-only courses moved to notes so the Full-Time option doesn't show them as required; CEI
+  bridge exam validity "1.5 years" kept as see_text.
+- **Spot checks:** CSI ADN (3.0 prerequisite GPA, C or better, math/science within 5 years, TEAS 58.7% with 3 attempts
+  in 6 months, points sheet, most recent grade counts, June 1 / Oct 1: match; prerequisites changed to "done before
+  applying" per the FAQ), LCSC BSN (2.5 cumulative and 2.75 science/statistics GPA, C or better, no expiry, no exam,
+  100-point scale, Dec 15 / Feb 11 / Feb 25: match), ISU nurse anesthesia DNAP (prerequisites, no GRE, interviews, Jan 15
+  deadline, March 15 / March 30: match; chemistry changed to one of basic chemistry or organic/biochemistry; class size
+  24 confirmed in the FAQ PDF).
+- **Flagged for the owner (not removed):** no closures or pauses. BYU-Idaho's March 2026 selections policy no longer
+  lists the pre-admission HESI A2 (exam set to "none"), PUBH 240 replaces NURS 105 and PSYCH 111 is dropped from Spring
+  2027. NNU BSN statistics and lifespan development are "may be taken concurrently", so they are no longer listed as
+  prerequisites. LCSC RN-to-BSN now shows the 2.5 cumulative / 2.0 prerequisite GPA from its linked instructions PDF.
+  ISU FNP/PMHNP cohort table still shows only 2026. Conflicts left as `see_text` or noted: NNU BSN 3.0 GPA (requirements
+  page only); CSI math/speech options, scoring threshold (36 vs 56 applicants) and GPA basis (FAQ vs admission page);
+  CEI outside-prerequisite timing (guides vs program page); CWI GEM 5 row and an outdated deadline in its PDF; ISU ABSN
+  advisor-meeting deadline and prerequisite count, LPN-to-RN window and pathology course, RN-BSN selection wording;
+  BYU-Idaho PSYCH 111 and transfer retakes; Boise State GPA wording and RN-BS dual-enrollment timing; LCSC RN-to-BSN
+  statistics timing; NIC PN-to-RN admission terms and credit totals.
+- **Differences per program:** docs/admissions-review/id.md.
