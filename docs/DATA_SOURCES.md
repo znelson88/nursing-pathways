@@ -1807,3 +1807,4 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
     and AASN dates (mixed cohort labels, swapped fall/spring on the paramedic page); Snow LPN-RN lower GPA band (2.80 vs
     2.90); U of U RN-BS nursing GPA (3.0 vs 2.7) and NCLEX timing; Roseman cohort labels and science credit split; WGU
     FNP/PMHNP excluded-state lists and essay length; WGU BSN no longer accepts the HESI A2 (catalog still lists it).
+- **Differences per program:** docs/admissions-review/ut.md.
