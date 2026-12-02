@@ -1854,3 +1854,49 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
     decision/acceptance dates, RN-BSN deadline (June 7 vs June 14, 2027); Blackfeet grade rule (B in math/science vs
     all prerequisites); Touro BSN prerequisite timing.
 - **Differences per program:** docs/admissions-review/mt.md.
+
+## Structured admissions: Wyoming (added 2026-12-02)
+
+- **What:** `WY.admissions` in data/schools/wy.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 16 programs re-read on the schools' own sites in one wave (6 research agents).
+- **Filled:** 16 of 16, no placeholders. Catalog sites were blocked or broken at four schools (catalog.westernwyoming.edu,
+  catalog.ewc.wy.edu and the Casper College catalog returned 403; catalog.lccc.wy.edu had a certificate error; LCCC's
+  current handbook is on SharePoint and returned 403), so those schools were read from program pages, application
+  guides, handbooks and the EWC print catalog PDF. PDFs were read from saved copies with pdftotext.
+- **Corrected during review (not guessed):** LCCC's January window is not tied to a start term (the page's headings
+  contradict each other), so the record says so instead of calling it Fall 2027; Northwest College and Western Wyoming
+  deadlines keep the schools' own rules ("first Friday in March", "January through March 31") without computed
+  calendar dates; exam limits worded "twice" (CWC LPN bridge, Northwest ADN and midpoint entry, Casper LPN bridge) set
+  to see_text; Northwest's "within three attempts" course rule (which grade counts isn't stated) set to see_text.
+- **Spot checks:** Central Wyoming ADN (2.5 cumulative and pre-nursing GPA, C or higher, TEAS twice within 12 months
+  with the highest passing score used and 24-month validity (handbook and TEAS sheet), GPA 40% / TEAS 60% with a
+  60-point minimum, 5-point work-experience bonus, ties by GPA then TEAS, Nov 1, 2026 - Mar 1, 2027, 32 Riverton + 8
+  Jackson seats: match; a second read confirmed the page's "choose one" MATH 1000 or MATH 1400 list), UW Basic BSN
+  (2.75 pre-clinical GPA, C or better with B in CHEM 1000, HESI A2 75% in English/Math/Science, competitive with UW
+  residency as a criterion, Jan 15 - last Thursday of March 5 pm MT, 48-student cap on the major: match; the course list
+  comes from the 2026-27 WyoTAG, not the admission page), UW DNP-FNP (3.0 GPA (the page doesn't say which GPA), no
+  prerequisite courses or exam listed, holistic review with online interview by invitation, July 1 opening, first
+  Friday of October priority then rolling, Wyoming RN license by May 1, $500 seat fee: match). UW is the only
+  university/graduate school in the state, so two of the three checks come from the same research agent.
+- **Flagged for the owner (not removed):** no closures or paused programs.
+  - UW BRAND accelerated BSN: applications now close the second Thursday of October (they used to close in December),
+    so the May 2027 cycle is closed and the next window is Sept 15 - second Thursday of October 2027 for May 2028. The
+    admissions page still mentions a "December application deadline" for TOEFL scores. CHEM 1000 (B or better) is now
+    accepted alongside CHEM 1020.
+  - UW BSN Completion (RN-BSN): the "related coursework" is degree coursework, not admission prerequisites (recorded as none).
+  - Casper College: ADN guide and nursing page list different prerequisites (guide: ENGL 1010, MATH 1400, HLTK 1200,
+    anatomy; page: HMDV 1300, HLTK 1300 or medical terminology, anatomy lab, ENGL 1010, MATH 1400) and GPAs (guide 2.8;
+    page 2.5 before Spring 2026 and 2.8 after Fall 2026); LPN guide was replaced (Sept 2026 file: no TEAS row, 90%
+    NCLEX-PN probability) and its math competency says both 80% and 90%; no next LPN application period is posted.
+  - Eastern Wyoming ADN: no application deadline published; night cohort in odd years (Fall 2027), day cohort in even
+    years; new limit of 3 TEAS retakes a year; CNA bonus wording differs between handbook and web page.
+  - LCCC: application page headings muddle which term the January and August windows feed; LPN advanced placement
+    eligibility worded differently on three pages (PN license only vs LPN or two semesters of nursing school);
+    the LPN bridge now accepts ZOO 2020 or ZOO 2025.
+  - Northwest College: hybrid portal opens Sept 1 (packet) vs Sept 15 (web page); midpoint GPA based on all courses
+    through semester 2 (packet) vs prerequisites only (handbook).
+  - Western Wyoming: nursing page shows "Application Closed" while listing the January - March 31 window (no year).
+  - Northern Wyoming (Gillette): two HESI deadlines (March 1 and February 28).
+  - Central Wyoming: the page's general and transfer prerequisite lists and the handbook show only MATH 1000, while its
+    ADN prerequisite block also offers MATH 1400.
+- **Differences per program:** docs/admissions-review/wy.md.
