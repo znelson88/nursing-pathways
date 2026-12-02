@@ -1808,3 +1808,49 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
     2.90); U of U RN-BS nursing GPA (3.0 vs 2.7) and NCLEX timing; Roseman cohort labels and science credit split; WGU
     FNP/PMHNP excluded-state lists and essay length; WGU BSN no longer accepts the HESI A2 (catalog still lists it).
 - **Differences per program:** docs/admissions-review/ut.md.
+
+## Structured admissions: Montana (added 2026-12-01)
+
+- **What:** `MT.admissions` in data/schools/mt.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 26 programs re-read on the schools' own sites in one wave (6 research agents).
+- **Filled:** 26 of 26, no placeholders. No program page was blocked; catalog.montana.edu and catalog.gfcmsu.edu
+  returned 403 and catalog.msubillings.edu refused connections, so those schools were read from program pages,
+  policies and application packets. PDF packets were read from saved copies with pdftotext. Aaniiih Nakoda's catalog
+  PDF was too large to fetch (its application packet was read).
+- **Newest cycle:** several schools haven't posted their next packet yet, so the newest posted one is used and the
+  deadline says its dates have passed: MSU-Northern ASN (Fall 2026), MSU Billings ASN (Spring 2027), Great Falls ASN
+  (Fall 2026), Helena ASRN (Spring 2027), Missoula ASN (Spring 2027), Blackfeet BSN (2025-26), Aaniiih Nakoda (Fall 2026
+  cohort). Miles CC prints a June 1 deadline with no year.
+- **Corrected during review (not guessed):** MSU-Northern RN-BSN selection set to not_published (the school describes a
+  monthly review, not how applicants are chosen); Missoula ASN seats set to not_published ("18 students each semester"
+  kept in notes rather than multiplied into a yearly figure); Miles CC M 140 College Math for Healthcare categorized as
+  other (below college algebra); MSU Bozeman BSN/ABSN retakes set to see_text (two repeats allowed, the school doesn't
+  say which grade counts); exam attempt limits worded "twice"/"repeated once" (MSUB, FVCC, Salish Kootenai) set to
+  see_text; Missoula's five-year science limit quoted in the prerequisite wording.
+- **Spot checks:** Helena College ASRN (Spring 2027 packet: 2.75 prerequisite GPA, C not C-, 5 years for science and 15
+  for the rest, TEAS 70% with at most 4 attempts and a 5-year limit, 30-50 GPA points + 10-25 TEAS points + extras,
+  58-point preference, ties BIOH 201 then CHMY then veteran, Nov 2, 2026 deadline: match; retake limit changed to
+  see_text because the packet says both "one retake each" and "two retakes ... per prerequisite course"), Montana Tech
+  BSN (Spring 2027 application: TEAS 68% once per semester, 60% select GPA / 40% TEAS, science/math within 5 years and
+  gen ed within 10 unless a prior bachelor's, one repeat with the retake grade used, Nov 1-Dec 1, 2026 3 p.m.: match),
+  MSU DNP-FNP (3.0 preferred not required, research and statistics courses, holistic review, Montana/rural residency and
+  one year of clinical experience preferred, Sep 15-Dec 15 portal: match; no exam in the requirements list).
+- **Flagged for the owner (not removed):** no closures.
+  - Carroll ABSN: the cost page says "Cohort 6 - beginning Summer 2027 (Paused for '26-'27)" while the program page
+    takes Summer 2027 applications through NursingCAS.
+  - Missoula College LPN-to-RN is now the "Transition to RN Bridge Program" (also for paramedics, AEMTs, military medics
+    and medical assistants); the old page returns 404; one window Dec 1, 2026 - Feb 5, 2027; the cohort size and
+    Critical Access Hospital preference are no longer stated.
+  - Blackfeet CC BSN: still on conditional Board of Nursing approval (reconsideration by Feb 28, 2027).
+  - MSU Bozeman BSN/ABSN: the April 2026 policy allows at most 21 outstanding prerequisite credits at application.
+    DNP: the 10/16/2026 policy prefers one year of clinical experience and Montana/rural residency and accepts a compact
+    license (the FNP page still says a Montana license); the Nurse-Midwifery page limits applicants to Montana while
+    the policy lists six clinical states.
+  - MSU-Northern RN-BSN: PSYX 230, STAT 216 and WRIT 350 are curriculum courses, not admission prerequisites.
+  - Conflicts: Missoula ASN (A&P grade B in the packet vs B- on the web; STAT 216 vs 116; corequisite C vs C-;
+    250 vs 200 experience hours); FVCC accreditation end date (June 30, 2026 vs 2036) and form year header; Great Falls
+    class size (30 vs 25) and AAS vs AS; MSU-Northern ASN requires A&P II/Micro to apply and also scores them; MSUB
+    ASN top 24 vs "twentieth spot"; Salish Kootenai BSN NEX minimum (132 on the site, none in the catalog) and
+    decision/acceptance dates, RN-BSN deadline (June 7 vs June 14, 2027); Blackfeet grade rule (B in math/science vs
+    all prerequisites); Touro BSN prerequisite timing.
+- **Differences per program:** docs/admissions-review/mt.md.
