@@ -1900,3 +1900,46 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   - Central Wyoming: the page's general and transfer prerequisite lists and the handbook show only MATH 1000, while its
     ADN prerequisite block also offers MATH 1400.
 - **Differences per program:** docs/admissions-review/wy.md.
+
+## Structured admissions: New Mexico (added 2026-12-02)
+
+- **What:** `NM.admissions` in data/schools/nm.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 40 programs re-read on the schools' own sites in one wave (5 research agents).
+- **Filled:** 40 of 40, no placeholders. Gaps read around rather than guessed: every English hsc.unm.edu page failed with
+  a certificate error, so UNM programs were read from UNM's own Spanish-language copy (es.hsc.unm.edu); catalogs.nmsu.edu
+  (TLS error), catalog.sfcc.edu and catalog.nnmc.edu (403) couldn't be read, so values that only those catalogs give
+  (SFCC 5-year limit and 2.75 science GPA, NNMC RN-BSN 2.0 GPA, NMSU CRNA 3.0) are not confirmed. Mesalands' nursing page
+  loads by script and its old PDFs return 404; only its current application form was readable, so its exam, grades,
+  selection and deadline are `not_published`.
+- **Corrected during review (not guessed):** deadlines keep the schools' own rules without computed calendar dates
+  (Luna "first Friday in June", NNMC "May 30, preceding Friday on weekends", NMHU FNP "January through February", NMSU
+  ABSN "February 1"); NMJC's May 1-20 window comes from requirements still labeled Fall 2026, so the record says the
+  Fall 2027 dates aren't posted; exam limits worded "twice" (UNM-Valencia, SFCC, SENMC) set to see_text.
+- **Spot checks:** San Juan ADN (2.0 overall / 2.75 on the 17 prerequisite credits, C minimum, done by the end of the
+  term before the deadline, 40/50/3/2/3/2 points, Oct 15 - Feb 15 and Jun 15 - Sep 15 windows: match; course list from
+  the school's curriculum PDF; TEAS 58.7% confirmed in the 2026-2028 handbook, which a web-fetch read missed),
+  Western New Mexico BSN (2.75 on 8 selection courses, C or better, 7-year science rule, TEAS 64 / Reading 50 twice per
+  cycle, 40/50/10 weights, Feb 15 - May 15, 2027: match; fixed: courses may still be in progress when applying (done by
+  May 15) so timing is see_text, the page gives no percentage for an A on the first Pathophysiology attempt, and the
+  2-attempt limit covers science courses only), UNM DNP-FNP (3.0 with lower GPAs reviewed individually, no GRE, no
+  prerequisite courses, interview for selected candidates, one year of RN experience: match; fixed: the pages print no
+  year on Aug 15 / Dec 1 / Apr 1, so the four DNP tracks no longer say "Fall 2027").
+- **Flagged for the owner (not removed):** no closures.
+  - UNM PNP-PC: the deadlines page says it admits every two years and "will not admit another cohort until fall 2026",
+    so a Fall 2027 cohort is unclear; Nurse-Midwifery appears on the deadlines page only as a summer certificate.
+  - UNM-Valencia: 2027 cycle "To Be Announced"; its policy PDF (TEAS accepted, 2.75 cumulative, different rubric)
+    contradicts the admissions page (TEAS "no longer accepted"); board status "Full Approval with warning" (3/5/2026).
+  - Luna: board status "full approval with warning"; admission sheet (8/26/2026) requires A&P II and Composition II
+    before applying, while the program page allows two of four courses in Level 1.
+  - Navajo Technical University: the only application cycle named ("August of 2026", for the first Spring 2027 cohort)
+    has likely passed; its new checklist adds a 2.5 GPA and B grades in sciences but words grades inconsistently.
+  - NMSU-Alamogordo: still shows initial board approval and ACEN candidacy; handbook vs apply page prerequisite and HESI
+    attempt conflicts; only dated deadline is May 1, 2024.
+  - GCU Albuquerque ABSN: still "initial approval"; GCU's main ABSN page no longer lists an Albuquerque site.
+  - Other conflicts: SFCC windows (program page vs FAQ) and prerequisites (MATH 1130 no longer listed); Clovis spring
+    deadline (Oct 1 vs Nov 1) and what the 3.0 covers; NMSU BSN fall deadline (April 1 plan vs Feb 1 FAQ) and repeat rule;
+    DACC C- vs C+; UNM-Taos dual-degree opening date (Jan 1 / Apr 1 / Apr 15); UNM-Gallup 2022 guide still posted;
+    NMJC LPN summer term length; ENMU-Roswell stale August 2026 dates.
+  - New details: CNM picks approved ADN/LPN applicants by random lottery when seats are limited; SENMC moved its deadline
+    to the last Monday of May and lets prerequisites be in progress; NNMC and UNM-Taos now publish point rubrics.
+- **Differences per program:** docs/admissions-review/nm.md.
