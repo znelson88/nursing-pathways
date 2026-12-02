@@ -1943,3 +1943,33 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   - New details: CNM picks approved ADN/LPN applicants by random lottery when seats are limited; SENMC moved its deadline
     to the last Monday of May and lets prerequisites be in progress; NNMC and UNM-Taos now publish point rubrics.
 - **Differences per program:** docs/admissions-review/nm.md.
+
+## Structured admissions: Alaska (added 2026-12-02)
+
+- **What:** `AK.admissions` in data/schools/ak.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 8 programs at 2 schools re-read on the schools' own sites in one wave (4 research agents).
+- **Filled:** 8 of 8, no placeholders. Gaps read around rather than guessed: catalog.uaa.alaska.edu (page and PDF) and
+  APU's ADN handbook 2026-27, prerequisite worksheet, RN-to-BSN flyer and catalog all returned 403, so no repeat-course
+  rule could be read for either school (`retakes` is `not_published` everywhere) and nothing was taken from the catalogs.
+- **Notable details:** UAA AAS and BS use an extracted GPA on prerequisites only (2.0 AAS, 3.0 BS), TEAS minimum overall
+  58.7 (highest score in the last 36 months, retake every 21 days) plus a Kira assessment; applications are reviewed and
+  scored with no published rubric, so selection is `competitive`. Fall 2027 for both: applications open mid-January 2027,
+  deadline March 22, 2027. UAA MS (FNP and PMHNP share one criteria list): 3.0 GPA or 3.00+ in three graduate core
+  courses (`see_text`), research methods with a C plus a statistics course (the C isn't clearly stated for statistics,
+  so that grade is `see_text`), no GRE, ranked on nursing GPA, Kira interview, CV and writing sample; priority deadline
+  Jan 4, 2027, secondary Feb 1, 2027. APU ADN: 2.5 cumulative and 3.0 prerequisite GPA, C or higher within 10 years, no
+  entrance exam, interview, May 1 (fall) and October 1 (spring); LPN bridge course titles are now published (the old
+  record left them generic) and NUR 11500 is a program course, not a prerequisite.
+- **Spot checks:** UAA AAS (2.0 extracted GPA, C by the deadline for the five deadline courses, no grade stated for the
+  start-of-program courses, no course age limit, TEAS 58.7 / 36 months / 21 days, reviewed and scored, March 22, 2027:
+  match; fixed: the page says "Communication GER", not "oral communication GER"), UAA BS (3.0 extracted GPA, course
+  lists and timing, TEAS rules, competitive, March 22, 2027, no spring deadline: match), UAA MS-FNP (GPA alternative,
+  research methods C and ambiguous statistics grade, no GRE, ranking factors, Nov 1 / Jan 4 / Feb 1 dates: match).
+- **Flagged for the owner (not removed):** no closures.
+  - UAA BS: page lists "Spring 2027 Site Availability: Anchorage, Fairbanks, Matsu" but no spring application deadline.
+  - UAA AAS: "2027 Site Availability: To be announced."
+  - UAA MS: one year of RN experience is due before clinical coursework (not before applying); out-of-state applicants
+    need an Alaska license before clinicals.
+  - APU RN-to-BSN: 2.5 GPA but APU will "work with" lower GPAs (`see_text`); the applying page mentions an interview
+    that the nursing page doesn't.
+  - APU: the nursing page no longer mentions the Utqiagvik site that the existing record lists; not confirmed either way.
