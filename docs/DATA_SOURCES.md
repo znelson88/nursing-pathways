@@ -2101,3 +2101,39 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
     MSN recommendations (two vs three); Mount Marty DNAP certification timing; Southeast Tech program page vs admission-criteria
     page on who needs 750 hours; USD direct admission "ACT score of 27 higher" vs "27 or higher"; University of Sioux Falls (from
     unverified extracts) accelerated deadlines and LPN-to-BSN GPA 3.0 vs 2.75.
+
+## Structured admissions: Nebraska (added 2026-12-03)
+
+- **What:** `NE.admissions` in data/schools/ne.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 68 programs at 18 schools re-read on the schools' own sites in one wave (7 research agents).
+  Differences per program: docs/admissions-review/ne.md.
+- **Filled:** 67 of 68. One placeholder: Midland University LPN-to-BSN (midlandu.edu returned 403; the catalog page lists no
+  admission requirements for it, so the old 2.75 GPA could not be re-checked). Also blocked but worked around: catalog.unmc.edu
+  (503) and wiki.unmc.edu (403), so UNMC repeat-course rules are not_published; catalog.mpcc.edu (503, then refused);
+  catalog.herzing.edu (403, so the RN-to-MSN AGACNP GPA is not_published); Bryan's accelerated BSN web page (403; read from
+  catalog.bryanhealthcollege.edu); Creighton's freshman-admission catalog page (403).
+- **Notable details:** Nebraska Methodist ABSN now lists the full 43-credit prerequisite list (C- or above, older coursework
+  accepted) and Fall 2027 deadlines 2/1 and 6/1/2027. WNCC LPN-ADN now has a 7-course list (plus 4 if not done in the PN
+  program), HESI LPN-RN 850 plus ATI Critical Thinking 60, received by May 15. Metro CC: up to 64 fall and 40 summer seats; the
+  most recent grade is used. Northeast CC ranks by science GPA 50%, TEAS 40%, other GPA 10% (recorded as points). Central CC:
+  lottery, TEAS 58.7% within 3 years, Jan 25-29, 2027 window. Clarkson CRNA now lists eight prerequisite courses; its
+  Dec 1, 2026 deadline has passed. College of Saint Mary states no letter-grade minimum (only "no more than 1 C-/D/F/W" in 5
+  years). Creighton ABSN: up to 48 Omaha seats, no TEAS/HESI. UNMC graduate GPA 3.0 is a preference (2.5-2.9 provisional);
+  seats first-come, first-qualified.
+- **Review fixes (orchestrator):** removed years the agents had guessed for deadlines printed without a year (UNMC ABSN and
+  RN-to-BSN, Mid-Plains, Metro CC, Nebraska Wesleyan); Midland LPN-to-BSN turned into a placeholder (empty list meant
+  "couldn't verify").
+- **Spot checks:** Central Community College ADN (B in BIOS 2250, C in ENGL 1010 before applying, TEAS 58.7% valid 3 years,
+  most recent score, lottery, Jan 25-29, 2027: match); Nebraska Methodist ABSN (2.75 GPA, C- or above, course list and
+  electives from the 2026-27 packet, older coursework accepted, Fall 2027 deadlines: match); UNMC MSN-FNP (3.0 preferred with
+  2.5-2.9 provisional, no course prerequisites or exam listed, first-come first-qualified, Oct 1 / Jan 15 / Apr 1: match).
+- **Flagged for the owner:** no closures found. Midland LPN-to-BSN may not be actively enrolling (unconfirmed, site blocked).
+  Southeast CC: the ADN checklist still describes direct-entry ADN applications, but its Program Updates sheet says from
+  Fall 2026 every ADN student starts in the PN year (new curriculum pending accreditation). Creighton ABSN pages name only
+  Omaha and Phoenix (no Grand Island). WGU prelicensure BSN: program page lists Nebraska (Omaha), the state licensure page
+  doesn't. Herzing RN-to-MSN FNP page now lists Nebraska as eligible (old note said it wasn't). Nebraska Methodist BSN page
+  says both "No prerequisites" and that required prerequisites must be done before the program starts (the list is from the
+  curriculum sheet, timing see_text). College of Saint Mary ABSN publishes no admission criteria. Other conflicts: Northeast CC
+  deadline Jan 10 vs Feb 1; Nebraska Wesleyan catalog entrance exam vs application page video response; Clarkson CRNA
+  writing/statistics timing (catalog vs CRNA page) and BSN length; UNMC RN-to-BSN waiver wording and graduate experience timing;
+  Bellevue social-sciences prerequisite (FAQ vs program page).
