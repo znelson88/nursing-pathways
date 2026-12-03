@@ -1973,3 +1973,44 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   - APU RN-to-BSN: 2.5 GPA but APU will "work with" lower GPAs (`see_text`); the applying page mentions an interview
     that the nursing page doesn't.
   - APU: the nursing page no longer mentions the Utqiagvik site that the existing record lists; not confirmed either way.
+
+## Structured admissions: Hawaii (added 2026-12-02)
+
+- **What:** `HI.admissions` in data/schools/hi.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 33 programs at 8 schools re-read on the schools' own sites in one wave (4 research agents).
+- **Filled:** 32 of 33. One placeholder: UH Manoa Graduate Entry Program in Nursing (GEPN): its application-information
+  page now shows the Dental Hygiene page and the overview links to no requirements page, so its prerequisites, GPA and
+  grade rules could not be re-checked. No site returned 403. Hawai'i CC pages moved to www.hawaii.hawaii.edu/nursing/*.php
+  (the old RN-general URL returns 404). UH Maui LPN-to-ASN dates that appeared only in a search-index excerpt were not used.
+- **Notable details:** UH Manoa BSN: 3.0 overall and prerequisite GPA, B (not B-) in PHYL lectures/labs, MICR 130 and the
+  FQ course (the old record had C for PHYL 142), TEAS 78% overall plus two of four subject minimums, superscored, valid 3
+  years, at most 6 repeated prerequisite credits (latest grade counts), Hawai'i residents first; Fall 2026: 286 applied,
+  30 accepted; deadline Jan 5, 2027. Hawai'i CC ASN: 2.0 GPA, TEAS 58.7% (Proficient), points out of 194 (coursework 84,
+  TEAS 100, degree/experience/veteran 10), 20 Hilo + 10 Palamanui seats, apply Nov 1, 2026 - Jan 15, 2027. Kaua'i CC
+  LPN-to-RN is a points rubric (minimum 12 points), not space-available only as the old record said. UH Hilo RN-to-BSN
+  and HPU RN-to-BSN now list prerequisite courses (old records had none). HPU BSN: 3.0 / 3.0 GPA, TEAS 70% (highest
+  counts, 3 attempts), one repeat per course (12 credits max); Fall 2027 priority Feb 15, secondary Apr 1, 2027. HPU
+  graduate 3.0 GPA is only "preferred" (`not_published`). Chaminade BSN is direct entry: the record lists only the
+  admission course rules (C in math, chemistry, biology for transfers), not the pre-major courses taken after admission.
+- **Spot checks:** Hawai'i CC ASN (2.0 GPA, course list and C grades, TEAS 58.7 / 3 per year / 30 days, 194 points,
+  Jan 15, 2027 11:59 PM HST, seats: match from the worksheet, checklist and 2026-27 admissions information PDFs; fixed:
+  prerequisite timing set to `see_text`, since the admissions information says done by the end of the Spring before entry
+  while the program page says done before applying), UH Manoa BSN (GPAs, course list, grade rule, 16 credits including
+  one PHYL lecture, one PHYL lab and MICR 130 done at application, TEAS rules, 6 repeat credits, residents first, 286/30,
+  Jan 5, 2027: match), Chaminade MSN-FNP (2.75 GPA, no exam or prerequisites, BSN + RN by end of first semester, Feb 1 /
+  Apr 1, 2027: match).
+- **Flagged for the owner (not removed):**
+  - **UH Manoa GEPN is closing:** "Not Accepting Applications, Permanently Closed, last cohort, Fall 2027". The non-nurse
+    route into UH Manoa's DNP-FNP, AGPCNP and PMHNP goes with it (noted on those records).
+  - UH Maui LPN-to-ASN is still "coming soon" with no dates posted.
+  - Hawai'i CC LPN-to-RN: up to 10 seats in Hilo only if budget and staff allow; a Summer 2027 cohort isn't confirmed.
+  - Kaua'i CC ADN: no Fall 2027 application posted yet (only Fall 2026, deadline passed; How to Enroll still says May 1, 2025).
+  - UH Hilo BSN: the Nov 1, 2026 deadline for Fall 2027 has passed; next is Nov 1, 2027 for Fall 2028. UH Hilo RN-to-BSN
+    is "currently open to students living on Hawai'i's neighbor islands".
+  - HPU MSN/DNP/certificate: CCNE show-cause notice still posted (programs remain accredited; report due Mar 1, 2027).
+  - Chaminade PMHNP: the $32,500 stipend is described as for selected DNP students, so it may not apply to MSN-only students.
+  - Conflicts: Hawai'i CC prerequisite timing (above); UH Hilo RN-to-BSN fall deadline (May 1 priority vs Mar 31); UH
+    Maui BSN tie-break (UHMC GPA vs prerequisite GPA) and LPN-bridge credential (BSN vs ASN wording); Kaua'i CC deadline
+    years; UH Manoa BSN "FS/FQ" grade rule while only FQ is listed; Chaminade BSN C (admissions pages) vs B- (catalog
+    transfer credit); HPU BSN page links an older 7/23/2026 PDF; HPU online DNP "2 years RN work experience" on one page
+    only.
