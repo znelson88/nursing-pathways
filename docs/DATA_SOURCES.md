@@ -2056,3 +2056,48 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
     identical for PN and ADN; NDSU Policy 2.40 "September 20th" vs the Oct 20 Bismarck spring deadline; UND BSN spring course
     completion Aug 15 vs the Jul 1 deadline; Jamestown ADN (catalog 3.0 / TEAS at 2.35 vs accelerated page 2.5 / TEAS at
     2.25) and direct-entry MSN (catalog 3.0 / TEAS above 2.9 vs page 2.85 / TEAS at 2.5) GPA rules.
+
+## Structured admissions: South Dakota (added 2026-12-03)
+
+- **What:** `SD.admissions` in data/schools/sd.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 32 programs at 12 schools re-read on the schools' own sites in one wave (6 research agents).
+  Differences per program: docs/admissions-review/sd.md.
+- **Filled:** 27 of 32. Five placeholders: University of Sioux Falls BSN, accelerated BSN and LPN-to-BSN (every
+  usiouxfalls.edu page and PDF returned 403; bsn.usiouxfalls.edu failed with a TLS error; the agent's search-result extracts
+  are kept only in the review file, unverified); University of South Dakota LPN-to-BSN and RN-to-BSN (admission criteria and
+  prerequisite lists sit in catalog.usd.edu / usd.catalog.acalog.com, both 403, and a help-desk spreadsheet with no reachable
+  download). USD's BSN record is filled, but its prerequisite list holds only the four science courses named on the nursing
+  page (the full list is in the blocked catalog). Also blocked but worked around: northern.edu/degrees/nursing-bsn (403; read
+  from the nursing admission page, FAQ and 2026-27 plans).
+- **Notable details:** Lake Area Tech's 2026-27 catalog names only MATH 103 or 114 as required before the RN year (the old
+  record listed the RN-year courses too); its 2.75 GPA is "preferred", ATI PN Predictor within 3 years, Fall 2027 priority
+  window Sep 1, 2026 - Mar 1, 2027. Western Dakota Tech: HESI LPN-ADN twice per application period, 750 paid LPN hours within
+  3 years. Oglala Lakota: 3.0 overall and prerequisite GPA, Kaplan, tribal enrollment priority, A&P within 4 years. Dakota
+  Wesleyan BSN now lists 10 courses from the 2026-27 catalog (old record had none); its new A.S. has no prerequisites, ranks a
+  holding list by GPA on May 1, and has been an ACEN candidate since Nov 26, 2025. Northern State BSN: 2.7 GPA, C within 2
+  attempts, holistic review with interview, about 32 students twice a year; LPN-to-BSN 3.0 GPA and 1,000 patient-care hours.
+  SDSU: 2.7 GPA now confirmed for the accelerated and online BSNs and 2.5 for the RN-to-BSN (old records had none); Kira
+  Talent interviews. USD BSN: HESI A2 80% cumulative, two attempts per cycle, Apr 1 / Sep 1 with late windows; USD's DNAP
+  handbook gives a 3.0 GPA for full admission (old record said none). Augustana ABSN: at most two prerequisites repeated, once
+  each; NURS 2210 is a major course, not a prerequisite. Mount Marty: 2.80 nursing GPA ranked; DNAP Summer 2028 window
+  April 1 - July 1.
+- **Spot checks:** Western Dakota Tech ADN (five general-education courses with C, completed or in progress at application,
+  HESI LPN-ADN twice per application period, 750 paid LPN hours, Dec 1 / Jul 1 deadlines: match; read from the Spring
+  2026/2027 checklist PDF; fixed: the July 1 deadline carried a guessed year), Northern State BSN (2.7 cumulative GPA, C within
+  2 attempts, no recency limit, no exam for standard admission, holistic review and interview, in-progress courses allowed,
+  about 32 twice a year: match; fixed: an inferred year on the application windows), Mount Marty DNAP (3.0 GPA, chemistry plus
+  statistics or epidemiology, one year critical care, committee review with interviews by invitation, Summer 2027 closed:
+  match; fixed: the window dates carry no year on the page, only "closed until April 1, 2027"). Also removed inferred years from
+  Oglala Lakota's and SDSU's RN-to-BSN and online BSN deadlines.
+- **Flagged for the owner (not removed):**
+  - No closures or pauses found.
+  - Mount Marty RN-to-BSN appears only in the catalog (no web page, GPA, format or deadline); confirm it still admits.
+  - Northern State LPN-to-BSN page still says "Next Start Date: Fall 2026" with no deadline.
+  - Oglala Lakota has posted only 2025-26 documents (Fall 2025 application); the March 1 date has no current-year source.
+  - Conflicts: Oglala Lakota Kaplan cut score 55% (handbook, application) vs 60% (Kaplan info PDF, Nov 2024); Dakota Wesleyan
+    A.S.N. handbook (Feb 1, GPA "greater than 3.0") vs catalog and campus pages (May 1, "3.0 or greater"); SDSU DNP deadlines
+    (program pages: final March 1; Application Deadlines page: Dec 1 / March 1 / April 15); SDSU DNP 1,500 RN hours (before the
+    first clinical course vs for unconditional admission); Mount Marty BSN math (web MTH 150 vs catalog MTH 151); Mount Marty
+    MSN recommendations (two vs three); Mount Marty DNAP certification timing; Southeast Tech program page vs admission-criteria
+    page on who needs 750 hours; USD direct admission "ACT score of 27 higher" vs "27 or higher"; University of Sioux Falls (from
+    unverified extracts) accelerated deadlines and LPN-to-BSN GPA 3.0 vs 2.75.
