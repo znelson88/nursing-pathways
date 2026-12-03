@@ -2014,3 +2014,45 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
     years; UH Manoa BSN "FS/FQ" grade rule while only FQ is listed; Chaminade BSN C (admissions pages) vs B- (catalog
     transfer credit); HPU BSN page links an older 7/23/2026 PDF; HPU online DNP "2 years RN work experience" on one page
     only.
+
+## Structured admissions: North Dakota (added 2026-12-03)
+
+- **What:** `ND.admissions` in data/schools/nd.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 30 programs at 11 schools re-read on the schools' own sites in one wave (5 research agents).
+  Differences per program: docs/admissions-review/nd.md.
+- **Filled:** 25 of 30. Five placeholders: University of Mary accelerated BSN, LPN-to-BSN, RN-to-BSN and BSN-to-DNP FNP
+  (catalog.umary.edu and the online.umary.edu accelerated and RN-to-BSN requirement pages return 403, and the program
+  pages send students to the catalog for requirements); UND RN-to-BSN (the requirements page mentions prerequisites without
+  listing them, the catalog refused connections and the curriculum PDF returns 404). Also blocked but worked around:
+  ndscs.edu/nursing (403; NDSCS read from its 2026-27 catalog), NDSU accelerated and RN-to-BSN overview pages (403; read
+  from the admission pages and the SON Policy Manual), catalog.minotstateu.edu (refused) and catalog.dickinsonstate.edu (403).
+- **Notable details:** Dakota Nursing Program ADN year (Bismarck State, Dakota College at Bottineau, Lake Region, Williston
+  State; 2027-28 checklists posted Nov 2026): only DNP PN students, LPNs and paramedics who finished the LRSC bridge enter;
+  2.50 cumulative and 2.75 nursing GPA, C or better in Comp I, Intro and Developmental Psychology, A&P I/II and
+  Pharmacology (within 7 years), ATI PN Comprehensive Predictor 92%, points rubric; apply Dec 1, 2026 - Mar 5, 2027.
+  NDSU BSN: 2.75 GPA, Kaplan test (no published score), each prerequisite repeatable once (at most 3), second grade
+  counts; Fargo deadline Apr 20, 2027. UND BSN: 2.75 cumulative and UND GPA, TEAS Proficient (2 attempts, within 2 years),
+  Feb 1 / Jul 1. University of Mary BSN now lists 11 required courses (old record had none); its 3.0 is a preference, not a
+  minimum. Minot State BSN: 2.8 support-course GPA, TEAS Proficient, 27-point rubric, guaranteed pathway for ND high school
+  graduates. Dickinson State BSN now publishes criteria in its 2026 handbook (2.5 GPA, 7 courses with C, TEAS Proficient);
+  the old record had none. NDSCS no longer prints deadline dates in its 2026-27 catalog.
+- **Spot checks:** Bismarck State ADN (GPAs, course list, C grades, pharmacology 7-year limit, Predictor 92%, 1-year
+  validity, Dec 1 / Mar 5 / Mar 1 dates: match; fixed: the rubric prints a 62-point total but its rows add to 67, so the
+  maximum is `not_published`, and Predictor attempts set to `see_text` because the advanced-standing checklist says 2 per
+  cycle and the internal one says retest once; applied to all four DNP colleges), Minot State BSN (2.8 support GPA, C
+  grades, 10-year science limit, eight courses with two sciences, TEAS Proficient twice per period, 27-point rubric and
+  tie-break, Feb 1 / Sep 15: match; fixed: Comp I and Comp II are one either/or slot), UND nurse anesthesia DNP (3.0
+  cumulative and science GPA, statistics and organic chemistry/biochemistry, no GRE or CCRN, interview, one year critical
+  care, Jul 15: match; health assessment is not an admission prerequisite, as the research said).
+- **Flagged for the owner (not removed):**
+  - **University of Mary accelerated BSN may have closed or paused:** the 2026-27 undergraduate nursing handbook has no
+    accelerated second-degree section (2024-25 had one) and the program pages return 403. Confirm with the school.
+  - Dickinson State BSN: the page's Aug 1 - Oct 15 window gives no year; Oct 15, 2026 has passed.
+  - NDSU LPN-to-BSN: the Spring 2027 deadlines (Oct 15 / Dec 1, 2026) have passed; next cycle is Spring 2028. NDSU accelerated
+    BSN's application sub-page still says Fall 2026.
+  - NDSCS ADN and LPN-to-RN: the 2026-27 catalog dropped the deadline dates ("confirm with the program").
+  - Conflicts: Dakota Nursing rubric total (62 vs 67) and its course row (lists NURS 120, Comp 2, Public Speaking); Williston
+    State says microbiology is required for the ADN while the DNP outline puts it in Year 2; the DNP FAQ seat counts per site are
+    identical for PN and ADN; NDSU Policy 2.40 "September 20th" vs the Oct 20 Bismarck spring deadline; UND BSN spring course
+    completion Aug 15 vs the Jul 1 deadline; Jamestown ADN (catalog 3.0 / TEAS at 2.35 vs accelerated page 2.5 / TEAS at
+    2.25) and direct-entry MSN (catalog 3.0 / TEAS above 2.9 vs page 2.85 / TEAS at 2.5) GPA rules.
