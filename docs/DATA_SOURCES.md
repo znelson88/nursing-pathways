@@ -2187,7 +2187,7 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
 ## Structured admissions: Oklahoma (added 2026-12-04)
 
 - **What:** `OK.admissions` in data/schools/ok.js, same fields and tooling as the Colorado pilot
-  (docs/REFRESH_ADMISSIONS.md). 88 programs at 31 schools re-read on the schools' own sites in one wave (9 research agents).
+  (docs/REFRESH_ADMISSIONS.md). 88 programs at 32 schools re-read on the schools' own sites in one wave (9 research agents).
   Differences per program: docs/admissions-review/ok.md.
 - **Filled:** 72 of 88. Sixteen placeholders: University of Central Oklahoma BSN, ABSN and RN-BSN (uco.edu 403 on every page,
   catalog.uco.edu certificate error); Oklahoma State BSN and RN-BSN (okstate.edu 403, catalog.okstate.edu refused connections);
