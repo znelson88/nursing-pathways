@@ -1018,3 +1018,607 @@ No substantive differences found. Point values now itemized (Medical Terminology
 
 No substantive differences found; full 54-credit prerequisite list now itemized (adds HIST, GOVT, PSYC 2301/2314, speech, creative arts beyond the existing record's science/stats/ethics/English list). Also requires one letter of recommendation.
 
+## Research of 2026-12-04
+
+### Blinn College: Associate Degree Nursing - Traditional Option (`blinn-adn`)
+
+Existing record lists A&P II as a prerequisite; the current degree plan places BIOL 2402 in the first program semester (co-requisite), though the 5-year limit applies to it. Prerequisite semester also includes PSYC 2301 and ENGL 1301/1302. Ranking scale now quantified (38 points). Repeated courses within 5 years are averaged. Deadline unchanged.
+
+### Blinn College: Associate Degree Nursing - LVN Transition Option (`blinn-adn-lpn-bridge`)
+
+Deadline now confirmed (Fall 2027: Jan 19 - Mar 11, 2027). Existing record lists Pathophysiology as a prerequisite; it is not in the LVN-T degree plan and earns only a bonus ranking point (5-year limit applies if taken). Prerequisite list expanded from the degree plan (PSYC 2301, PSYC 2314, ENGL 1301/1302, RNSG 1301, RNSG 1215). Ranking scale quantified (40 points).
+
+### Blinn College: Associate Degree Nursing - Paramedic-to-RN Option (`blinn-adn-paramedic-bridge`)
+
+Deadline now confirmed (Fall 2027: Jan 19 - Mar 11, 2027). Prerequisite list expanded from the degree plan (PSYC 2301, PSYC 2314, ENGL 1301/1302, RNSG 1301, RNSG 1215). Ranking scale quantified (40 points).
+
+### Central Texas College: Associate Degree Nursing (ADN), AAS (`central-texas-adn`)
+
+The 2025 checklist states no minimum course grade (existing record says C) and does not name a specific science course beyond 'BIOL 2410' (likely a typo; existing record kept it). HESI A2 section minimums (80/80/80, A&P 60) added from the department's HESI info sheet. No other differences confirmed.
+
+### Central Texas College: Associate Degree Nursing - Articulating (ART) track for LVN/Paramedic (`central-texas-adn-lpn-bridge`)
+
+The 2025 checklist states no minimum course grade (existing record says C). HESI A2 section minimums added. Otherwise consistent.
+
+### Temple College: Associate Degree Nursing (ADN), AAS (`temple-college-adn`)
+
+HESI A2 now requires 80 in each of the 3 required sections (not just 80+ to earn points); 2 attempts per academic year; scores valid 2 years. Otherwise consistent with existing record.
+
+### Temple College: ADN Bridging Track (LVN, Paramedic, Medic/Corpsman) (`temple-college-adn-lpn-bridge`)
+
+HESI A2 minimum of 80 in each of 3 sections, 2 attempts per academic year, 2-year validity now confirmed. Point maximum is 12. Otherwise consistent.
+
+### San Antonio College: Nursing Generic A.A.S. (`san-antonio-college-adn`)
+
+Existing record says selection 'points'; the page describes competitive multi-criteria committee review with TEAS points as a minimum (no full published formula). Prerequisite GPA 2.5 also stated (not only science). TEAS section cut-offs now quantified.
+
+### San Antonio College: Career Mobility LVN to RN / Military to RN A.A.S. (`san-antonio-college-adn-lpn-bridge`)
+
+Selection now stated as competitive committee review (existing record null). Otherwise consistent.
+
+### Palo Alto College: Nursing A.A.S. (`palo-alto-adn`)
+
+Added: ranking point sheet (8 categories, up to 3 points each; total not stated, sums to 24); Critical Thinking Assessment (about $20) with minimum score above 60 required; letter of intent scored. Science 5-year limit gets an exemption for science bachelor's holders effective March 2027. Otherwise matches existing record.
+
+### Northeast Lakeview College: Nursing A.A.S. (`northeast-lakeview-adn`)
+
+Points max confirmed at 23 (prereq grades 8, GPA 4, TEAS 8, work experience 3); TEAS scores must be under 1 year old; points use the initial (first) grade for each prerequisite. GPA wording is ambiguous: program page says "minimum GPA of 2.5"; packet ties the 2.5 to prerequisites. Otherwise matches existing record.
+
+### Victoria College: Associate Degree Nursing - Generic Program (`victoria-adn`)
+
+Added detail: TEAS score valid 2 years, three attempts in 12 months with most recent score used; PSYC 2301 7-year limit and BIOL 2420/2401 5-year limit (BIOL 2402 also 5 years, only 2402 needs repeating if both A&P are old). Selection field changed from points to competitive because no point scale is published. Otherwise matches.
+
+### Victoria College: LVN-ADN Transition Program (`victoria-adn-lpn-bridge`)
+
+Same requirements as the generic packet (prereqs, 2.0 VC GPA and 2.25 program-of-study GPA, TEAS 68% valid 2 years, three attempts in 12 months). Selection changed to competitive (no published point scale). Otherwise matches.
+
+### Del Mar College: Registered Nurse Education, AAS (`del-mar-adn`)
+
+Added TEAS minimums (Proficient level or higher, Reading 68.1%, Science 48.9%), 18-month TEAS expiration, up to 4 attempts per Sept-Aug cycle with 28-day wait, and full points table (total not stated; components sum to 30). Otherwise matches the existing record.
+
+### Del Mar College: Registered Nurse Education, LVN/Paramedic to RN Transition, AAS (`del-mar-adn-lpn-bridge`)
+
+Existing record had no details. Now filled from the LVN/Paramedic requirements PDF (Rev Nov 2024): same 4 prerequisites and 2.5 PGPA as generic, TEAS required, points ranking, summer-only admission with Jan 31 deadline, about 20-30 admitted each summer.
+
+### Del Mar College: RN to BSN (`del-mar-rnbsn`)
+
+Added points detail (NGPA up to 10 plus individual course grade points), most-recent-grade rule, and 8-credit-hour rule for applying with courses in progress. No entrance exam listed. Otherwise matches existing record.
+
+### Coastal Bend College: LVN to ADN Program (`coastal-bend-adn`)
+
+Added: TEAS limited to 3 attempts per year and must be taken within one year of the program start date. No change otherwise; still no GPA or TEAS minimum published.
+
+### Laredo College: Nursing, Associate Degree Nursing, Associate of Applied Science (`laredo-adn`)
+
+No substantive change; confirmed 2.5 GPA (prerequisite, institutional, overall), TEAS 65% with one attempt per cycle, 19-point ranking.
+
+### Laredo College: Nursing, Associate Degree Nursing Transition Track (LVN/Paramedic to RN), Associate of Applied Science (`laredo-adn-lpn-bridge`)
+
+Added tie-breaker (TEAS cumulative, then prerequisite GPA, then overall GPA). Prerequisite GPA 2.5 confirmed. Otherwise matches.
+
+### Laredo College: Nursing, Bachelor of Science in Nursing (RN to BSN) (`laredo-rnbsn`)
+
+Prerequisite list now itemized (51-hour core/prerequisite list). No other change.
+
+### South Texas College: Associate Degree Nursing - Traditional RN Track (AAS) (`south-texas-adn`)
+
+Mostly matches the existing record. Add: besides 75% on each HESI section, the average of the three sections must be 75% or higher; HESI may be taken twice per eligibility period (six times per year). RNSG 1209 expires after two years; ENGL 1301/BIOL 2401/2402 have no expiration. Maximum points conflict: guide says 21, current calculation sheet says 23.
+
+### South Texas College: Associate Degree Nursing - LVN/RN Transition and EMT Paramedic to RN Tracks (AAS) (`south-texas-adn-lpn-bridge`)
+
+Matches the existing record; add that the HESI three-section average must also be 75% or higher, the 18-point maximum, and latest-grade-counts for repeated courses.
+
+### South Texas College: Bachelor of Science in Nursing: RN-to-BSN (`south-texas-rnbsn`)
+
+Matches the existing record; guide is now FY 2026-2027 with a 13-point maximum.
+
+### Texas Southmost College: Associate Degree Nursing (AAS) (`texas-southmost-adn`)
+
+Matches the existing record (TEAS 60/60/60/60, English 50; GPA 2.5; C or better). New detail: TEAS twice per calendar year, 30 days apart, valid 12 months before the deadline, most recent score counts. The only posted points rubric is labeled Fall 2019 and scores HESI, so the current point formula is unclear.
+
+### Texas Southmost College: Associate Degree Nursing - LVN to RN Advanced Placement (Summer) (`texas-southmost-adn-lpn-bridge`)
+
+Existing record said the TEAS minimums were listed for ADN applicants; they apply to all applicants. New: checklist requires an employment letter showing at least 6 months of consecutive direct patient care employment and an unencumbered Texas LVN license.
+
+### Texas State Technical College: LVN to RN Transition Nursing Program (Associate Degree Nursing, AAS) (`tstc-adn`)
+
+Matches the existing record (TEAS composite 70 / reading 75, no GPA minimum). New details: TEAS may be taken up to three times per testing period, scores valid one year; full points table published (TSTC graduate within 3 years = 20 points; early-application points).
+
+### Southwest Texas College: School of Registered Nursing - Associate Degree Nursing (AAS) (`southwest-texas-adn`)
+
+Existing record says no ranking criteria are published; the 2026-2027 ADN Student Handbook now publishes an Admission Points system (prerequisite GPA, TEAS score, number of TEAS attempts, prerequisite grades, LVN points), followed by committee review and an in-person interview. TEAS scores valid three years, must be taken in person at SWTX, 30-day wait between attempts.
+
+### Southwest Texas College: School of Registered Nursing - LVN to RN pathway (AAS) (`southwest-texas-adn-lpn-bridge`)
+
+Existing record says selection is an interview only; handbook publishes an Admission Points system (LVNs with 1+ year experience get 2 points). LVN/RN track requires a current Texas LVN license with at least 1 year of LVN work experience (not in existing record). Handbook lists 7 LVN advanced placement credits (webpage summary says 2).
+
+### El Paso Community College: Nursing - Associate of Applied Science (`el-paso-cc-adn`)
+
+Matches the existing record. New details: A&P and RNSG 1301 have a 10-year limit; TEAS valid two years, max four attempts (21 days apart) then a 6-month wait; most recent course grades and TEAS score count.
+
+### El Paso Community College: LVN to RN-Transition Nursing (Associate of Applied Science) (`el-paso-cc-adn-lpn-bridge`)
+
+New requirement not in the existing record: ATI PN Comprehensive Predictor exam with a minimum 90% probability is required for ranking. A&P and RNSG 1301 have a 10-year limit.
+
+### Cisco College: Registered Nursing, AAS (LVN to RN Bridge) (`cisco-adn`)
+
+Existing record lists no GPA, no minimum grades and unpublished HESI minimums. The 2026-27 catalog states C or better in prerequisites, a 3.0 GPA in nursing-related courses and in sciences (2.8 overall and science may be allowed), HESI A2 75% on each component (not absolute), and deadlines Oct 15 (January) / May 31 (August) rather than year-round.
+
+### Ranger College: Associate Degree in Nursing (AAS in Nursing) (`ranger-adn`)
+
+Selection recorded as competitive: the page says a point system is used but publishes no point values. TEAS max attempts is three per academic year (existing record agrees). A&P five-year limit has a TEAS Science 58.7% alternative.
+
+### Ranger College: LVN to RN Bridge Program (`ranger-adn-lpn-bridge`)
+
+Existing record says TEAS 'single attempt'; the page actually says up to three attempts, with the required scores met within a single attempt. Selection recorded as competitive (no published point values).
+
+### Odessa College: Associate Degree Nursing (ADN Traditional Program) (`odessa-adn`)
+
+No substantive change from the existing record. Confirmed HESI A2 78% minimums, 2 attempts per academic year, scores valid 2 years, 2.5 overall GPA, up to 30 seats. Added: point rubric details and A&P repeat rule (average of last 3 attempts within 5 years). Old URL https://www.odessa.edu/programs/Schools/HealthSciences/NursingADN/index.html returns 404; current program page is /programs/schools/healthsciences/nursing/nursing-adn/index.html.
+
+### Odessa College: ADN LVN-RN Transition (`odessa-adn-lpn-bridge`)
+
+No substantive change. Program page notes the Spring 2027 LVN-RN deadline was extended to Oct 31, 2026 (existing record says Oct 1-20).
+
+### Odessa College: RN to BSN Online Program (`odessa-rnbsn`)
+
+No substantive change. Current guide is BSN-Admission-Guide-2026-2027.pdf (existing record cites BSN-Admission-Guide-2026.pdf). Added tie-break and repeat-course rules.
+
+### Midland College: Associate Degree Nursing - Traditional Track (AAS Nursing) (`midland-college-adn`)
+
+Existing record lists PSYC 2314 and Humanities as required prerequisites; the packet makes them strongly recommended (extra points) rather than required to apply. Added: TEAS scores valid two years; TEAS numeric scores not used in ranking; highest grade used for repeated courses; ties broken by overall GPA.
+
+### Midland College: Associate Degree Nursing - LVN-RN Bridge Track (Bridge LVN to Nursing AAS) (`midland-college-adn-lpn-bridge`)
+
+Clarified RNSG 1201: optional points per worksheet/program page (can be taken during the program), though the packet's prerequisite page says bridge students 'must also complete' it - conflicting wording. Added TEAS validity (2 years), highest-grade repeat rule, GPA tie-break.
+
+### Howard College: Registered Nursing (Associate Degree Nursing) - Big Spring (`howard-college-adn`)
+
+Existing record has no minimum grades; the packet requires C or above in all four prerequisites (may be in progress at the deadline with proof of enrollment). Added TEAS Reading 70% minimum and 40-point rubric. Medical terminology is not a prerequisite but may add a point.
+
+### Howard College: Transition LVN to RN - Big Spring (`howard-college-adn-lpn-bridge`)
+
+Existing record has no minimum grades; packet requires C or above (in-progress courses allowed at the deadline and counted as a C for points). Added TEAS Reading 70% minimum and 40-point rubric.
+
+### Howard College: Paramedic to RN Transition (Accelerated Associate Degree Nursing, PM to RN) - Big Spring (`howard-college-adn-paramedic-bridge`)
+
+C-or-above now confirmed from the 2025 PM-to-RN packet itself (previously from a search excerpt). Added TEAS Reading 70% minimum and 40-point rubric.
+
+### Howard College: Registered Nurse (Associate Degree Nursing) - San Angelo (`howard-college-adn-san-angelo`)
+
+Existing record has no selection method; the San Angelo booklet (revised March 2026) publishes a 42-point rubric (A&P I and Micro grades plus TEAS Reading/Math/Science) and a 1-point deduction per repeated prerequisite. TEAS section minimums are read from a scanned (OCR) booklet - verify exact figures.
+
+### Howard College: Transition LVN to RN - San Angelo (`howard-college-adn-san-angelo-lpn-bridge`)
+
+Selection criteria now published (2026): VN program GPA, HESI scores and interview (no point values). HESI attempts: max three per admission cycle, once every 30 days.
+
+### Amarillo College: Associate Degree Nursing - Traditional RN (AAS) (`amarillo-adn`)
+
+Minimum cumulative GPA is now 3.0 (record says 2.0). Points system is now 20 points (record says 40-point system), with points for prerequisite grades, TEAS sections and prior degree/healthcare experience; CNA no longer earns points (it is a requirement), and no separate GPA or critical-thinking points. New TEAS composite minimum of 65%. The new sheet uses TEAS (old sheet referred to HESI A2), and the TEAS page says HESI scores are no longer accepted. Medical Terminology listed as HITT 1205 on the point sheet.
+
+### Amarillo College: Transition LVN to RN (LVN Transition to ADN) (`amarillo-adn-lpn-bridge`)
+
+Point sheet now covers the Transition track: cumulative GPA 3.0 required (record had no GPA), points selection out of 20 (record had none), TEAS composite minimum 65%, one attempt per cycle, valid 12 months. Medical Terminology listed as HITT 1205.
+
+### Clarendon College: Associate Degree in Nursing (ADN Bridge Program, LVN to RN) (`clarendon-adn`)
+
+The 2026-27 catalog adds a cumulative GPA minimum of 2.75, a 3.0 science (BIOL) grade-point requirement, and a ranking point system, and names the HESI A2 (80 or better, max twice per academic year) as the entrance exam, which conflicts with the website's ATI TEAS 58.7% benchmark. Catalog gives course codes BIOL 2301/2101 and 2302/2102. No points rubric is published.
+
+### South Plains College: Associate Degree Nursing (Registered Nurse Program) (`south-plains-adn`)
+
+Prerequisite GPA conflicts between pages: the information packet (linked from the main ADN page) says 2.6, the application-requirements page (and the existing record) says 2.8. New: TEAS may be repeated up to 4 times per testing cycle. Full prerequisite list confirmed as only ENGL 1301, BIOL 2401, BIOL 2402.
+
+### South Plains College: LVN and Paramedic to RN Bridging Transition Program, AAS (`south-plains-adn-lpn-paramedic-bridge`)
+
+Confirmed against the current information packet: GPA 2.7 cumulative and prerequisite, all TEAS sections 58.7, Critical Thinking exam, 1 year LVN/paramedic experience. New: TEAS may be repeated up to 4 times per cycle. The packet contradicts itself on timing (prerequisites 'completed before applying' vs FAQ allowing enrollment at the deadline).
+
+### Covenant School of Nursing (Covenant School of Nursing and Allied Health): RN Program (Diploma in Nursing) (`covenant-diploma`)
+
+No substantive change. Added: TEAS may be taken three times per application period; most recent course grade used in the prerequisite GPA.
+
+### Covenant School of Nursing (Covenant School of Nursing and Allied Health): RN Bridge Track (LVN/LPN or Paramedic to RN) (`covenant-diploma-bridge`)
+
+Deadline now found (record had none): January 2028 cohort, May 3 - Jul 12, 2027. Added: A&P within 10 years applies to both tracks; HESI Fundamentals three attempts per application period, valid one application cycle.
+
+### The University of Texas Health Science Center at Houston (UTHealth Houston) — Cizik School of Nursing: Pacesetter Accelerated BSN (`uthealth-houston-bsn`)
+
+Full 60-hour prerequisite list added (record listed only the 4 sciences). No time limit on prerequisites. Exam scores must be within two years of enrollment; recommended (not minimum) scores TEAS 60%, HESI 85% per section; last attempt counts.
+
+### The University of Texas at Arlington — College of Nursing and Health Innovation: Bachelor of Science in Nursing (BSN) Prelicensure Campus-Based Program (`ut-arlington-bsn`)
+
+Policies document (rev. 11/11/26) now says TEAS minimum is 58.7% in each section by the deadline; TEAS valid 2 years, max 3 attempts per year. Natural sciences must be passed with C by the application deadline (16 hours). Codes added: NURS 3364 (Intro to Professional and Clinical Concepts), PSYC 1315, PSYC 3310, MATH 1308, BIOL 1301. Pathophysiology must be within 3 years of the deadline. Existing record says immunizations and background check by the deadline; the 11/11/26 policies now only 'encourage' them by the deadline and require upload within five business days of acceptance (brochure rev. 5/8/2024 still says 'by the deadline'). Existing note 'Blue Card due by acceptance' is now confirmed in the policies document.
+
+### The University of Texas at Arlington — College of Nursing and Health Innovation: Bachelor of Science in Nursing (AO BSN) Prelicensure Accelerated Online Program (`ut-arlington-bsn-online`)
+
+Additional considerations for AO do not include First-Time Freshman or ROTC (existing record implied same as campus). All 22 prerequisite courses (not just starred) must be done before starting. TEAS: 58.7% in each section, valid 2 years, max 3 attempts per year. Policies (rev. 11/11/26) state there is no summer start for AO. Brochure still rev. 3/2024.
+
+### The University of Texas at Arlington — College of Nursing and Health Innovation: Psychiatric/Mental Health Nurse Practitioner MSN (`ut-arlington-pmhnp`)
+
+Could not verify any existing admission values: the program page only says "Specific program admission requirements can be found in the University Catalog", and catalog.uta.edu (https://catalog.uta.edu/nursing/graduate/np-mental-health-msn/, including its PDF) refused connections (ECONNREFUSED) on 2026-12-04. The existing GPA/GRE/experience values came from search excerpts and remain unverified.
+
+### The University of Texas at Arlington — College of Nursing and Health Innovation: Neonatal Nurse Practitioner (NNP) MSN (`ut-arlington-nnp`)
+
+Could not verify any existing admission values: the program page only says "Specific program admission requirements can be found in the University Catalog", and catalog.uta.edu (https://catalog.uta.edu/nursing/graduate/np-neonatal-msn/, including its PDF) refused connections (ECONNREFUSED) on 2026-12-04. The existing GPA/GRE/experience values came from search excerpts and remain unverified.
+
+### The University of Texas at Austin — School of Nursing: Bachelor of Science in Nursing (BSN) (`ut-austin-bsn`)
+
+Existing record lacks the internal-transfer route: 24 UT credit hours, CH 301, SDS 302 and BIO 311C with C- or better, preference for UT and science GPA 3.0+, limit of two internal-transfer attempts, deadlines Dec 1 (spring) / May 1 (fall). External-transfer prerequisites (Biology, Chemistry, Statistics, no lab) and exam-free admission unchanged.
+
+### The University of Texas at Austin — School of Nursing: Alternate Entry Master of Science in Nursing (AE-MSN) — Leadership in Diverse Settings (LeaDs) (`ut-austin-demsn`)
+
+No change in requirements. Program starts each summer (existing record did not state the start term).
+
+### The University of Texas at San Antonio — School of Nursing (formerly UT Health San Antonio): Bachelor of Science in Nursing: Traditional Track (`ut-san-antonio-bsn`)
+
+Existing record split English Composition into one row and omitted the 3-hour college-level elective; both added. New detail: TEAS must be version 7, unlimited attempts, highest score considered. Otherwise unchanged (3.0 prerequisite GPA, TEAS 65, C or higher, 51 of 60 hours before applying).
+
+### The University of Texas at San Antonio — School of Nursing (formerly UT Health San Antonio): Bachelor of Science in Nursing: Accelerated Track (`ut-san-antonio-absn`)
+
+Existing record combined English Composition I & II and omitted the elective; both added. Confirmed TEAS not required. Otherwise unchanged.
+
+### The University of Texas at El Paso — College of Nursing: Traditional Bachelor of Science in Nursing with Flexible Option (`utep-bsn`)
+
+Core requirements match the existing record (3.00 overall, 3.20 pre-professional GPA, TEAS 68/65/55). New details: TEAS valid 5 years, up to 4 attempts in 12 months, all three scores must come from one attempt; PPC GPA uses the highest grade per course; PPC retakes limited to 2 attempts; PPCs do not expire; transfer students need a 3.00 overall GPA to declare nursing. The existing record gives a C minimum for MATH 1320 and A&P I/II; the packet states an explicit C minimum only for BIOL 1305-1107 (as a prerequisite to other courses) plus a C-or-better rule for courses used toward the core, so those are marked see_text. Chemistry may be CHEM 1307-1107 or CHEM 1305-1105.
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Family Nurse Practitioner with Primary Care Focus (`utep-fnp`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (FNP- Two years of medical surgical experience, recent pediatrics is highly recommended ER does not count as medical surgical experience.). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Adult/Gerontology Acute Care Nurse Practitioner (`utep-agacnp`)
+
+Matches the existing record (BSN, 3.0 GPA, 2-3 years ICU/CCU). The graduate how-to-apply page adds that only qualified applicants are invited to an interview and that GRE and letters of recommendation are not required; it says ER does not count (the program page also excludes Endoscopy, PACU, OR and Cath Lab).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Neonatal Nurse Practitioner (`utep-nnp`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (NNP- Two years RN nursing experience working with critically ill neonates and infants). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Pediatric Acute Care Nurse Practitioner (PNP-AC) (`utep-pnp-ac`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (PNP-AC- One to two years pediatric critical care experience.). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Pediatric Primary Care Nurse Practitioner (PNP-PC) (`utep-pnp-pc`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (PNP-PC- One to two years nursing experience (pediatric preferred).). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Psychiatric Mental Health Nurse Practitioner (Across the Lifespan) (`utep-pmhnp`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (PMHNP-One to two years nursing experience (psychiatric nursing experience preferred, not required).). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at Tyler — School of Nursing: Bachelor of Science in Nursing (pre-licensure BSN) (`ut-tyler-bsn`)
+
+Adds a cumulative GPA minimum of 3.0 (2026-27 catalog) to the existing 3.0 core and 3.0 prerequisite GPA. The catalog's C-or-better rule covers nursing SCIENCE prerequisites; no minimum grade is published for psychology, lifespan, statistics or ethics on current pages, so those rows are not_published (existing record listed C for all). Repeat rule added: two attempts per pre-clinical science course.
+
+### The University of Texas at Tyler — School of Nursing: MSN – Family Nurse Practitioner (FNP) (`ut-tyler-fnp`)
+
+Existing record lists no prerequisites; the program page requires an undergraduate statistics course with a C or better.
+
+### The University of Texas Permian Basin — School of Nursing: Bachelor of Science in Nursing (pre-licensure BSN) (`utpb-bsn`)
+
+TEAS details added: scores must be under two years old, two attempts per application period, 30-day wait. 2026-27 catalog deadlines are now March 15 (Fall) / October 15 (Spring), not March 1 / August 1 as in the 2025-26 catalog the existing record cites. Full prerequisite list now taken from the 2026-27 degree map and catalog.
+
+### The University of Texas Permian Basin — School of Nursing: Nursing, RN to BSN (Online Track) (`utpb-rnbsn`)
+
+Start dates are now published (existing record said dates not listed). The 2.25 catalog figure is a GPA for degree courses, not an admission minimum; the 2.5 admission minimum is from the program page.
+
+### The University of Texas Rio Grande Valley — School of Nursing: Nursing, Bachelor of Science in Nursing (`utrgv-bsn`)
+
+Updated from the 2025-26 to the 2026-27 catalog. Ranking formula now published (Science GPA 40%, Strategic GPA 20%, HESI cumulative 20%, HESI Critical Thinking 20%). Deadlines now known (existing record had none). The math quiz requirement in the existing record is not in the 2026-27 catalog. HESI rules added: twice per academic year, scores valid one year. Repeated courses: highest grade used.
+
+### The University of Texas Rio Grande Valley — School of Nursing: Nursing, Bachelor of Science in Nursing (Second Degree) (`utrgv-absn`)
+
+Updated to the 2026-27 catalog. Ranking formula and deadlines now published. Math quiz not in the 2026-27 catalog. Admission courses now also include ENGL 1301/1302, HIST, POLS, HRPT 2303, NUTR 2351 within 63 hours. HESI limits added (twice per academic year, valid one year). Repeated courses: highest grade used.
+
+### The University of Texas Rio Grande Valley — School of Nursing: Nursing (RN to BSN), Bachelor of Science in Nursing — Accelerated Online (`utrgv-rnbsn`)
+
+Existing record lists no prerequisites; the 2026-27 catalog lists the same science/social-science prerequisites as the BSN with a minimum C, plus 59 hours of RN-to-BSN prerequisites. Deadlines now published.
+
+### The University of Texas Medical Branch at Galveston — School of Nursing: BSN Traditional (`utmb-bsn`)
+
+No substantive change. Prerequisite list expanded to the full 60-hour table (adds English I/II, U.S. History I/II, U.S./Texas Government, Creative Arts, Language/Philosophy/Culture). TEAS 70-per-section figure is "competitive", not a minimum.
+
+### The University of Texas Medical Branch at Galveston — School of Nursing: RN-BSN (`utmb-rnbsn`)
+
+Existing record lists no prerequisites; the page lists the same 60-hour prerequisite table as the traditional BSN (5 sciences, psych, soc, lifespan, statistics, English I/II, history, government, creative arts, LPC, 5-9 free elective hours). No minimum course grade stated.
+
+## Research of 2026-12-04
+
+### Blinn College: Associate Degree Nursing - Traditional Option (`blinn-adn`)
+
+Existing record lists A&P II as a prerequisite; the current degree plan places BIOL 2402 in the first program semester (co-requisite), though the 5-year limit applies to it. Prerequisite semester also includes PSYC 2301 and ENGL 1301/1302. Ranking scale now quantified (38 points). Repeated courses within 5 years are averaged. Deadline unchanged.
+
+### Blinn College: Associate Degree Nursing - LVN Transition Option (`blinn-adn-lpn-bridge`)
+
+Deadline now confirmed (Fall 2027: Jan 19 - Mar 11, 2027). Existing record lists Pathophysiology as a prerequisite; it is not in the LVN-T degree plan and earns only a bonus ranking point (5-year limit applies if taken). Prerequisite list expanded from the degree plan (PSYC 2301, PSYC 2314, ENGL 1301/1302, RNSG 1301, RNSG 1215). Ranking scale quantified (40 points).
+
+### Blinn College: Associate Degree Nursing - Paramedic-to-RN Option (`blinn-adn-paramedic-bridge`)
+
+Deadline now confirmed (Fall 2027: Jan 19 - Mar 11, 2027). Prerequisite list expanded from the degree plan (PSYC 2301, PSYC 2314, ENGL 1301/1302, RNSG 1301, RNSG 1215). Ranking scale quantified (40 points).
+
+### Central Texas College: Associate Degree Nursing (ADN), AAS (`central-texas-adn`)
+
+The 2025 checklist states no minimum course grade (existing record says C) and does not name a specific science course beyond 'BIOL 2410' (likely a typo; existing record kept it). HESI A2 section minimums (80/80/80, A&P 60) added from the department's HESI info sheet. No other differences confirmed.
+
+### Central Texas College: Associate Degree Nursing - Articulating (ART) track for LVN/Paramedic (`central-texas-adn-lpn-bridge`)
+
+The 2025 checklist states no minimum course grade (existing record says C). HESI A2 section minimums added. Otherwise consistent.
+
+### Temple College: Associate Degree Nursing (ADN), AAS (`temple-college-adn`)
+
+HESI A2 now requires 80 in each of the 3 required sections (not just 80+ to earn points); 2 attempts per academic year; scores valid 2 years. Otherwise consistent with existing record.
+
+### Temple College: ADN Bridging Track (LVN, Paramedic, Medic/Corpsman) (`temple-college-adn-lpn-bridge`)
+
+HESI A2 minimum of 80 in each of 3 sections, 2 attempts per academic year, 2-year validity now confirmed. Point maximum is 12. Otherwise consistent.
+
+### San Antonio College: Nursing Generic A.A.S. (`san-antonio-college-adn`)
+
+Existing record says selection 'points'; the page describes competitive multi-criteria committee review with TEAS points as a minimum (no full published formula). Prerequisite GPA 2.5 also stated (not only science). TEAS section cut-offs now quantified.
+
+### San Antonio College: Career Mobility LVN to RN / Military to RN A.A.S. (`san-antonio-college-adn-lpn-bridge`)
+
+Selection now stated as competitive committee review (existing record null). Otherwise consistent.
+
+### Palo Alto College: Nursing A.A.S. (`palo-alto-adn`)
+
+Added: ranking point sheet (8 categories, up to 3 points each; total not stated, sums to 24); Critical Thinking Assessment (about $20) with minimum score above 60 required; letter of intent scored. Science 5-year limit gets an exemption for science bachelor's holders effective March 2027. Otherwise matches existing record.
+
+### Northeast Lakeview College: Nursing A.A.S. (`northeast-lakeview-adn`)
+
+Points max confirmed at 23 (prereq grades 8, GPA 4, TEAS 8, work experience 3); TEAS scores must be under 1 year old; points use the initial (first) grade for each prerequisite. GPA wording is ambiguous: program page says "minimum GPA of 2.5"; packet ties the 2.5 to prerequisites. Otherwise matches existing record.
+
+### Victoria College: Associate Degree Nursing - Generic Program (`victoria-adn`)
+
+Added detail: TEAS score valid 2 years, three attempts in 12 months with most recent score used; PSYC 2301 7-year limit and BIOL 2420/2401 5-year limit (BIOL 2402 also 5 years, only 2402 needs repeating if both A&P are old). Selection field changed from points to competitive because no point scale is published. Otherwise matches.
+
+### Victoria College: LVN-ADN Transition Program (`victoria-adn-lpn-bridge`)
+
+Same requirements as the generic packet (prereqs, 2.0 VC GPA and 2.25 program-of-study GPA, TEAS 68% valid 2 years, three attempts in 12 months). Selection changed to competitive (no published point scale). Otherwise matches.
+
+### Del Mar College: Registered Nurse Education, AAS (`del-mar-adn`)
+
+Added TEAS minimums (Proficient level or higher, Reading 68.1%, Science 48.9%), 18-month TEAS expiration, up to 4 attempts per Sept-Aug cycle with 28-day wait, and full points table (total not stated; components sum to 30). Otherwise matches the existing record.
+
+### Del Mar College: Registered Nurse Education, LVN/Paramedic to RN Transition, AAS (`del-mar-adn-lpn-bridge`)
+
+Existing record had no details. Now filled from the LVN/Paramedic requirements PDF (Rev Nov 2024): same 4 prerequisites and 2.5 PGPA as generic, TEAS required, points ranking, summer-only admission with Jan 31 deadline, about 20-30 admitted each summer.
+
+### Del Mar College: RN to BSN (`del-mar-rnbsn`)
+
+Added points detail (NGPA up to 10 plus individual course grade points), most-recent-grade rule, and 8-credit-hour rule for applying with courses in progress. No entrance exam listed. Otherwise matches existing record.
+
+### Coastal Bend College: LVN to ADN Program (`coastal-bend-adn`)
+
+Added: TEAS limited to 3 attempts per year and must be taken within one year of the program start date. No change otherwise; still no GPA or TEAS minimum published.
+
+### Laredo College: Nursing, Associate Degree Nursing, Associate of Applied Science (`laredo-adn`)
+
+No substantive change; confirmed 2.5 GPA (prerequisite, institutional, overall), TEAS 65% with one attempt per cycle, 19-point ranking.
+
+### Laredo College: Nursing, Associate Degree Nursing Transition Track (LVN/Paramedic to RN), Associate of Applied Science (`laredo-adn-lpn-bridge`)
+
+Added tie-breaker (TEAS cumulative, then prerequisite GPA, then overall GPA). Prerequisite GPA 2.5 confirmed. Otherwise matches.
+
+### Laredo College: Nursing, Bachelor of Science in Nursing (RN to BSN) (`laredo-rnbsn`)
+
+Prerequisite list now itemized (51-hour core/prerequisite list). No other change.
+
+### South Texas College: Associate Degree Nursing - Traditional RN Track (AAS) (`south-texas-adn`)
+
+Mostly matches the existing record. Add: besides 75% on each HESI section, the average of the three sections must be 75% or higher; HESI may be taken twice per eligibility period (six times per year). RNSG 1209 expires after two years; ENGL 1301/BIOL 2401/2402 have no expiration. Maximum points conflict: guide says 21, current calculation sheet says 23.
+
+### South Texas College: Associate Degree Nursing - LVN/RN Transition and EMT Paramedic to RN Tracks (AAS) (`south-texas-adn-lpn-bridge`)
+
+Matches the existing record; add that the HESI three-section average must also be 75% or higher, the 18-point maximum, and latest-grade-counts for repeated courses.
+
+### South Texas College: Bachelor of Science in Nursing: RN-to-BSN (`south-texas-rnbsn`)
+
+Matches the existing record; guide is now FY 2026-2027 with a 13-point maximum.
+
+### Texas Southmost College: Associate Degree Nursing (AAS) (`texas-southmost-adn`)
+
+Matches the existing record (TEAS 60/60/60/60, English 50; GPA 2.5; C or better). New detail: TEAS twice per calendar year, 30 days apart, valid 12 months before the deadline, most recent score counts. The only posted points rubric is labeled Fall 2019 and scores HESI, so the current point formula is unclear.
+
+### Texas Southmost College: Associate Degree Nursing - LVN to RN Advanced Placement (Summer) (`texas-southmost-adn-lpn-bridge`)
+
+Existing record said the TEAS minimums were listed for ADN applicants; they apply to all applicants. New: checklist requires an employment letter showing at least 6 months of consecutive direct patient care employment and an unencumbered Texas LVN license.
+
+### Texas State Technical College: LVN to RN Transition Nursing Program (Associate Degree Nursing, AAS) (`tstc-adn`)
+
+Matches the existing record (TEAS composite 70 / reading 75, no GPA minimum). New details: TEAS may be taken up to three times per testing period, scores valid one year; full points table published (TSTC graduate within 3 years = 20 points; early-application points).
+
+### Southwest Texas College: School of Registered Nursing - Associate Degree Nursing (AAS) (`southwest-texas-adn`)
+
+Existing record says no ranking criteria are published; the 2026-2027 ADN Student Handbook now publishes an Admission Points system (prerequisite GPA, TEAS score, number of TEAS attempts, prerequisite grades, LVN points), followed by committee review and an in-person interview. TEAS scores valid three years, must be taken in person at SWTX, 30-day wait between attempts.
+
+### Southwest Texas College: School of Registered Nursing - LVN to RN pathway (AAS) (`southwest-texas-adn-lpn-bridge`)
+
+Existing record says selection is an interview only; handbook publishes an Admission Points system (LVNs with 1+ year experience get 2 points). LVN/RN track requires a current Texas LVN license with at least 1 year of LVN work experience (not in existing record). Handbook lists 7 LVN advanced placement credits (webpage summary says 2).
+
+### El Paso Community College: Nursing - Associate of Applied Science (`el-paso-cc-adn`)
+
+Matches the existing record. New details: A&P and RNSG 1301 have a 10-year limit; TEAS valid two years, max four attempts (21 days apart) then a 6-month wait; most recent course grades and TEAS score count.
+
+### El Paso Community College: LVN to RN-Transition Nursing (Associate of Applied Science) (`el-paso-cc-adn-lpn-bridge`)
+
+New requirement not in the existing record: ATI PN Comprehensive Predictor exam with a minimum 90% probability is required for ranking. A&P and RNSG 1301 have a 10-year limit.
+
+### Cisco College: Registered Nursing, AAS (LVN to RN Bridge) (`cisco-adn`)
+
+Existing record lists no GPA, no minimum grades and unpublished HESI minimums. The 2026-27 catalog states C or better in prerequisites, a 3.0 GPA in nursing-related courses and in sciences (2.8 overall and science may be allowed), HESI A2 75% on each component (not absolute), and deadlines Oct 15 (January) / May 31 (August) rather than year-round.
+
+### Ranger College: Associate Degree in Nursing (AAS in Nursing) (`ranger-adn`)
+
+Selection recorded as competitive: the page says a point system is used but publishes no point values. TEAS max attempts is three per academic year (existing record agrees). A&P five-year limit has a TEAS Science 58.7% alternative.
+
+### Ranger College: LVN to RN Bridge Program (`ranger-adn-lpn-bridge`)
+
+Existing record says TEAS 'single attempt'; the page actually says up to three attempts, with the required scores met within a single attempt. Selection recorded as competitive (no published point values).
+
+### Odessa College: Associate Degree Nursing (ADN Traditional Program) (`odessa-adn`)
+
+No substantive change from the existing record. Confirmed HESI A2 78% minimums, 2 attempts per academic year, scores valid 2 years, 2.5 overall GPA, up to 30 seats. Added: point rubric details and A&P repeat rule (average of last 3 attempts within 5 years). Old URL https://www.odessa.edu/programs/Schools/HealthSciences/NursingADN/index.html returns 404; current program page is /programs/schools/healthsciences/nursing/nursing-adn/index.html.
+
+### Odessa College: ADN LVN-RN Transition (`odessa-adn-lpn-bridge`)
+
+No substantive change. Program page notes the Spring 2027 LVN-RN deadline was extended to Oct 31, 2026 (existing record says Oct 1-20).
+
+### Odessa College: RN to BSN Online Program (`odessa-rnbsn`)
+
+No substantive change. Current guide is BSN-Admission-Guide-2026-2027.pdf (existing record cites BSN-Admission-Guide-2026.pdf). Added tie-break and repeat-course rules.
+
+### Midland College: Associate Degree Nursing - Traditional Track (AAS Nursing) (`midland-college-adn`)
+
+Existing record lists PSYC 2314 and Humanities as required prerequisites; the packet makes them strongly recommended (extra points) rather than required to apply. Added: TEAS scores valid two years; TEAS numeric scores not used in ranking; highest grade used for repeated courses; ties broken by overall GPA.
+
+### Midland College: Associate Degree Nursing - LVN-RN Bridge Track (Bridge LVN to Nursing AAS) (`midland-college-adn-lpn-bridge`)
+
+Clarified RNSG 1201: optional points per worksheet/program page (can be taken during the program), though the packet's prerequisite page says bridge students 'must also complete' it - conflicting wording. Added TEAS validity (2 years), highest-grade repeat rule, GPA tie-break.
+
+### Howard College: Registered Nursing (Associate Degree Nursing) - Big Spring (`howard-college-adn`)
+
+Existing record has no minimum grades; the packet requires C or above in all four prerequisites (may be in progress at the deadline with proof of enrollment). Added TEAS Reading 70% minimum and 40-point rubric. Medical terminology is not a prerequisite but may add a point.
+
+### Howard College: Transition LVN to RN - Big Spring (`howard-college-adn-lpn-bridge`)
+
+Existing record has no minimum grades; packet requires C or above (in-progress courses allowed at the deadline and counted as a C for points). Added TEAS Reading 70% minimum and 40-point rubric.
+
+### Howard College: Paramedic to RN Transition (Accelerated Associate Degree Nursing, PM to RN) - Big Spring (`howard-college-adn-paramedic-bridge`)
+
+C-or-above now confirmed from the 2025 PM-to-RN packet itself (previously from a search excerpt). Added TEAS Reading 70% minimum and 40-point rubric.
+
+### Howard College: Registered Nurse (Associate Degree Nursing) - San Angelo (`howard-college-adn-san-angelo`)
+
+Existing record has no selection method; the San Angelo booklet (revised March 2026) publishes a 42-point rubric (A&P I and Micro grades plus TEAS Reading/Math/Science) and a 1-point deduction per repeated prerequisite. TEAS section minimums are read from a scanned (OCR) booklet - verify exact figures.
+
+### Howard College: Transition LVN to RN - San Angelo (`howard-college-adn-san-angelo-lpn-bridge`)
+
+Selection criteria now published (2026): VN program GPA, HESI scores and interview (no point values). HESI attempts: max three per admission cycle, once every 30 days.
+
+### Amarillo College: Associate Degree Nursing - Traditional RN (AAS) (`amarillo-adn`)
+
+Minimum cumulative GPA is now 3.0 (record says 2.0). Points system is now 20 points (record says 40-point system), with points for prerequisite grades, TEAS sections and prior degree/healthcare experience; CNA no longer earns points (it is a requirement), and no separate GPA or critical-thinking points. New TEAS composite minimum of 65%. The new sheet uses TEAS (old sheet referred to HESI A2), and the TEAS page says HESI scores are no longer accepted. Medical Terminology listed as HITT 1205 on the point sheet.
+
+### Amarillo College: Transition LVN to RN (LVN Transition to ADN) (`amarillo-adn-lpn-bridge`)
+
+Point sheet now covers the Transition track: cumulative GPA 3.0 required (record had no GPA), points selection out of 20 (record had none), TEAS composite minimum 65%, one attempt per cycle, valid 12 months. Medical Terminology listed as HITT 1205.
+
+### Clarendon College: Associate Degree in Nursing (ADN Bridge Program, LVN to RN) (`clarendon-adn`)
+
+The 2026-27 catalog adds a cumulative GPA minimum of 2.75, a 3.0 science (BIOL) grade-point requirement, and a ranking point system, and names the HESI A2 (80 or better, max twice per academic year) as the entrance exam, which conflicts with the website's ATI TEAS 58.7% benchmark. Catalog gives course codes BIOL 2301/2101 and 2302/2102. No points rubric is published.
+
+### South Plains College: Associate Degree Nursing (Registered Nurse Program) (`south-plains-adn`)
+
+Prerequisite GPA conflicts between pages: the information packet (linked from the main ADN page) says 2.6, the application-requirements page (and the existing record) says 2.8. New: TEAS may be repeated up to 4 times per testing cycle. Full prerequisite list confirmed as only ENGL 1301, BIOL 2401, BIOL 2402.
+
+### South Plains College: LVN and Paramedic to RN Bridging Transition Program, AAS (`south-plains-adn-lpn-paramedic-bridge`)
+
+Confirmed against the current information packet: GPA 2.7 cumulative and prerequisite, all TEAS sections 58.7, Critical Thinking exam, 1 year LVN/paramedic experience. New: TEAS may be repeated up to 4 times per cycle. The packet contradicts itself on timing (prerequisites 'completed before applying' vs FAQ allowing enrollment at the deadline).
+
+### Covenant School of Nursing (Covenant School of Nursing and Allied Health): RN Program (Diploma in Nursing) (`covenant-diploma`)
+
+No substantive change. Added: TEAS may be taken three times per application period; most recent course grade used in the prerequisite GPA.
+
+### Covenant School of Nursing (Covenant School of Nursing and Allied Health): RN Bridge Track (LVN/LPN or Paramedic to RN) (`covenant-diploma-bridge`)
+
+Deadline now found (record had none): January 2028 cohort, May 3 - Jul 12, 2027. Added: A&P within 10 years applies to both tracks; HESI Fundamentals three attempts per application period, valid one application cycle.
+
+### The University of Texas Health Science Center at Houston (UTHealth Houston) — Cizik School of Nursing: Pacesetter Accelerated BSN (`uthealth-houston-bsn`)
+
+Full 60-hour prerequisite list added (record listed only the 4 sciences). No time limit on prerequisites. Exam scores must be within two years of enrollment; recommended (not minimum) scores TEAS 60%, HESI 85% per section; last attempt counts.
+
+### The University of Texas at Arlington — College of Nursing and Health Innovation: Bachelor of Science in Nursing (BSN) Prelicensure Campus-Based Program (`ut-arlington-bsn`)
+
+Policies document (rev. 11/11/26) now says TEAS minimum is 58.7% in each section by the deadline; TEAS valid 2 years, max 3 attempts per year. Natural sciences must be passed with C by the application deadline (16 hours). Codes added: NURS 3364 (Intro to Professional and Clinical Concepts), PSYC 1315, PSYC 3310, MATH 1308, BIOL 1301. Pathophysiology must be within 3 years of the deadline. Existing record says immunizations and background check by the deadline; the 11/11/26 policies now only 'encourage' them by the deadline and require upload within five business days of acceptance (brochure rev. 5/8/2024 still says 'by the deadline'). Existing note 'Blue Card due by acceptance' is now confirmed in the policies document.
+
+### The University of Texas at Arlington — College of Nursing and Health Innovation: Bachelor of Science in Nursing (AO BSN) Prelicensure Accelerated Online Program (`ut-arlington-bsn-online`)
+
+Additional considerations for AO do not include First-Time Freshman or ROTC (existing record implied same as campus). All 22 prerequisite courses (not just starred) must be done before starting. TEAS: 58.7% in each section, valid 2 years, max 3 attempts per year. Policies (rev. 11/11/26) state there is no summer start for AO. Brochure still rev. 3/2024.
+
+### The University of Texas at Arlington — College of Nursing and Health Innovation: Psychiatric/Mental Health Nurse Practitioner MSN (`ut-arlington-pmhnp`)
+
+Could not verify any existing admission values: the program page only says "Specific program admission requirements can be found in the University Catalog", and catalog.uta.edu (https://catalog.uta.edu/nursing/graduate/np-mental-health-msn/, including its PDF) refused connections (ECONNREFUSED) on 2026-12-04. The existing GPA/GRE/experience values came from search excerpts and remain unverified.
+
+### The University of Texas at Arlington — College of Nursing and Health Innovation: Neonatal Nurse Practitioner (NNP) MSN (`ut-arlington-nnp`)
+
+Could not verify any existing admission values: the program page only says "Specific program admission requirements can be found in the University Catalog", and catalog.uta.edu (https://catalog.uta.edu/nursing/graduate/np-neonatal-msn/, including its PDF) refused connections (ECONNREFUSED) on 2026-12-04. The existing GPA/GRE/experience values came from search excerpts and remain unverified.
+
+### The University of Texas at Austin — School of Nursing: Bachelor of Science in Nursing (BSN) (`ut-austin-bsn`)
+
+Existing record lacks the internal-transfer route: 24 UT credit hours, CH 301, SDS 302 and BIO 311C with C- or better, preference for UT and science GPA 3.0+, limit of two internal-transfer attempts, deadlines Dec 1 (spring) / May 1 (fall). External-transfer prerequisites (Biology, Chemistry, Statistics, no lab) and exam-free admission unchanged.
+
+### The University of Texas at Austin — School of Nursing: Alternate Entry Master of Science in Nursing (AE-MSN) — Leadership in Diverse Settings (LeaDs) (`ut-austin-demsn`)
+
+No change in requirements. Program starts each summer (existing record did not state the start term).
+
+### The University of Texas at San Antonio — School of Nursing (formerly UT Health San Antonio): Bachelor of Science in Nursing: Traditional Track (`ut-san-antonio-bsn`)
+
+Existing record split English Composition into one row and omitted the 3-hour college-level elective; both added. New detail: TEAS must be version 7, unlimited attempts, highest score considered. Otherwise unchanged (3.0 prerequisite GPA, TEAS 65, C or higher, 51 of 60 hours before applying).
+
+### The University of Texas at San Antonio — School of Nursing (formerly UT Health San Antonio): Bachelor of Science in Nursing: Accelerated Track (`ut-san-antonio-absn`)
+
+Existing record combined English Composition I & II and omitted the elective; both added. Confirmed TEAS not required. Otherwise unchanged.
+
+### The University of Texas at El Paso — College of Nursing: Traditional Bachelor of Science in Nursing with Flexible Option (`utep-bsn`)
+
+Core requirements match the existing record (3.00 overall, 3.20 pre-professional GPA, TEAS 68/65/55). New details: TEAS valid 5 years, up to 4 attempts in 12 months, all three scores must come from one attempt; PPC GPA uses the highest grade per course; PPC retakes limited to 2 attempts; PPCs do not expire; transfer students need a 3.00 overall GPA to declare nursing. The existing record gives a C minimum for MATH 1320 and A&P I/II; the packet states an explicit C minimum only for BIOL 1305-1107 (as a prerequisite to other courses) plus a C-or-better rule for courses used toward the core, so those are marked see_text. Chemistry may be CHEM 1307-1107 or CHEM 1305-1105.
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Family Nurse Practitioner with Primary Care Focus (`utep-fnp`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (FNP- Two years of medical surgical experience, recent pediatrics is highly recommended ER does not count as medical surgical experience.). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Adult/Gerontology Acute Care Nurse Practitioner (`utep-agacnp`)
+
+Matches the existing record (BSN, 3.0 GPA, 2-3 years ICU/CCU). The graduate how-to-apply page adds that only qualified applicants are invited to an interview and that GRE and letters of recommendation are not required; it says ER does not count (the program page also excludes Endoscopy, PACU, OR and Cath Lab).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Neonatal Nurse Practitioner (`utep-nnp`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (NNP- Two years RN nursing experience working with critically ill neonates and infants). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Pediatric Acute Care Nurse Practitioner (PNP-AC) (`utep-pnp-ac`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (PNP-AC- One to two years pediatric critical care experience.). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Pediatric Primary Care Nurse Practitioner (PNP-PC) (`utep-pnp-pc`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (PNP-PC- One to two years nursing experience (pediatric preferred).). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at El Paso — College of Nursing: MSN Nurse Practitioner – Psychiatric Mental Health Nurse Practitioner (Across the Lifespan) (`utep-pmhnp`)
+
+Existing record has no GPA or experience rule; the College of Nursing graduate how-to-apply page states a BSN with a minimum 3.0 GPA for NP applicants and a track-specific experience rule (PMHNP-One to two years nursing experience (psychiatric nursing experience preferred, not required).). Selection is by interview of qualified applicants (limited seats).
+
+### The University of Texas at Tyler — School of Nursing: Bachelor of Science in Nursing (pre-licensure BSN) (`ut-tyler-bsn`)
+
+Adds a cumulative GPA minimum of 3.0 (2026-27 catalog) to the existing 3.0 core and 3.0 prerequisite GPA. The catalog's C-or-better rule covers nursing SCIENCE prerequisites; no minimum grade is published for psychology, lifespan, statistics or ethics on current pages, so those rows are not_published (existing record listed C for all). Repeat rule added: two attempts per pre-clinical science course.
+
+### The University of Texas at Tyler — School of Nursing: MSN – Family Nurse Practitioner (FNP) (`ut-tyler-fnp`)
+
+Existing record lists no prerequisites; the program page requires an undergraduate statistics course with a C or better.
+
+### The University of Texas Permian Basin — School of Nursing: Bachelor of Science in Nursing (pre-licensure BSN) (`utpb-bsn`)
+
+TEAS details added: scores must be under two years old, two attempts per application period, 30-day wait. 2026-27 catalog deadlines are now March 15 (Fall) / October 15 (Spring), not March 1 / August 1 as in the 2025-26 catalog the existing record cites. Full prerequisite list now taken from the 2026-27 degree map and catalog.
+
+### The University of Texas Permian Basin — School of Nursing: Nursing, RN to BSN (Online Track) (`utpb-rnbsn`)
+
+Start dates are now published (existing record said dates not listed). The 2.25 catalog figure is a GPA for degree courses, not an admission minimum; the 2.5 admission minimum is from the program page.
+
+### The University of Texas Rio Grande Valley — School of Nursing: Nursing, Bachelor of Science in Nursing (`utrgv-bsn`)
+
+Updated from the 2025-26 to the 2026-27 catalog. Ranking formula now published (Science GPA 40%, Strategic GPA 20%, HESI cumulative 20%, HESI Critical Thinking 20%). Deadlines now known (existing record had none). The math quiz requirement in the existing record is not in the 2026-27 catalog. HESI rules added: twice per academic year, scores valid one year. Repeated courses: highest grade used.
+
+### The University of Texas Rio Grande Valley — School of Nursing: Nursing, Bachelor of Science in Nursing (Second Degree) (`utrgv-absn`)
+
+Updated to the 2026-27 catalog. Ranking formula and deadlines now published. Math quiz not in the 2026-27 catalog. Admission courses now also include ENGL 1301/1302, HIST, POLS, HRPT 2303, NUTR 2351 within 63 hours. HESI limits added (twice per academic year, valid one year). Repeated courses: highest grade used.
+
+### The University of Texas Rio Grande Valley — School of Nursing: Nursing (RN to BSN), Bachelor of Science in Nursing — Accelerated Online (`utrgv-rnbsn`)
+
+Existing record lists no prerequisites; the 2026-27 catalog lists the same science/social-science prerequisites as the BSN with a minimum C, plus 59 hours of RN-to-BSN prerequisites. Deadlines now published.
+
+### The University of Texas Medical Branch at Galveston — School of Nursing: BSN Traditional (`utmb-bsn`)
+
+No substantive change. Prerequisite list expanded to the full 60-hour table (adds English I/II, U.S. History I/II, U.S./Texas Government, Creative Arts, Language/Philosophy/Culture). TEAS 70-per-section figure is "competitive", not a minimum.
+
+### The University of Texas Medical Branch at Galveston — School of Nursing: RN-BSN (`utmb-rnbsn`)
+
+Existing record lists no prerequisites; the page lists the same 60-hour prerequisite table as the traditional BSN (5 sciences, psych, soc, lifespan, statistics, English I/II, history, government, creative arts, LPC, 5-9 free elective hours). No minimum course grade stated.
+
