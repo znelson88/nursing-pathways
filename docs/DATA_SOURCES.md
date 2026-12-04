@@ -2183,3 +2183,48 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   timing and length; WSU Tech science time limit and bridge start terms; Ottawa points table 22 vs 27; MNU NursingCAS and
   deadlines (catalog excerpt vs program pages); Saint Mary residency-state list; Baker ABSN 10-year rule scope; Pittsburg State
   BSN TEAS 65% vs "national benchmark"; Newman DNAP interview timing.
+
+## Structured admissions: Oklahoma (added 2026-12-04)
+
+- **What:** `OK.admissions` in data/schools/ok.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 88 programs at 32 schools re-read on the schools' own sites in one wave (9 research agents).
+  Differences per program: docs/admissions-review/ok.md.
+- **Filled:** 72 of 88. Sixteen placeholders: University of Central Oklahoma BSN, ABSN and RN-BSN (uco.edu 403 on every page,
+  catalog.uco.edu certificate error); Oklahoma State BSN and RN-BSN (okstate.edu 403, catalog.okstate.edu refused connections);
+  OSU-Oklahoma City ADN and LPN bridge (osuokc.edu 403); Rogers State BSN, bridge and RN-BSN (rsu.edu 403); NEO ADN and LPN bridge
+  (neo.edu 403); OSU Institute of Technology ADN and LPN bridge (osuit.edu 403, go.osuit.edu certificate error); Tulsa CC
+  traditional ADN (information sheet over 10 MB, catalog 403; the course list was visible only in a search excerpt); University of
+  Tulsa ABSN (the program page no longer lists prerequisites and bulletin.utulsa.edu had a certificate error; course list visible
+  only in a search excerpt). Also blocked but worked around: catalog.nsuok.edu (403; NSU read from its program pages).
+- **Notable details:** OU BSN, ABSN and LPN-BSN: 60 prerequisite hours, C or better (C- does not count), 2.5 overall and science GPA,
+  no exam, and the college "accepts all applicants who satisfy the undergraduate admission criteria"; the LPN-BSN HESI was dropped
+  from Fall 2026. Rose State: 2.5 prerequisite GPA, Accuplacer 250 on each section within 3 years, 125-point rubric (Beginning
+  Track) and 89 points (Career Ladder). NWOSU BSN: TEAS composite 68% and Science 58%, science courses repeatable only once.
+  Langston: science/math GPA 2.5, TEAS 65 (two attempts), at least 12 admission points (scale not published). Western Oklahoma:
+  HESI A2 Reading 82 and Math 74, 2.25 GPA. Northern Oklahoma: HESI A2 75% composite and 2.5 retention GPA (old record said no
+  minimum GPA). Seminole State ADN points now include HESI A2 subscores. ECU now requires the eight core courses finished at
+  application and has no entrance exam. Connors' support courses are strongly recommended (they earn points), not required.
+  NWOSU BSN-to-DNP: 2.75 overall and 3.0 last-60-hours GPA. ORU DNP-FNP criteria found on the graduate application checklist.
+- **Review fixes (orchestrator):** sixteen programs turned into placeholders (above), including two where only a search excerpt
+  showed the prerequisite list; exam/retake values written in words set to see_text (Seminole State LPN bridge "twice in a
+  6-month period", OKWU BSN and LPN-BSN retake counting); OCCC Career Ladder points wording trimmed so the 26-point total is
+  readable; Rose State deadline years removed (the page prints none).
+- **Spot checks:** Rose State Beginning Track ADN (course list with C by program start, Accuplacer 250 on Writing/Reading/Math 1
+  within 3 years, 125 total points with the 18-hour residence point, 2.5 minimum prerequisite GPA, highest grade counts, Feb 1 -
+  Apr 1 / Jul 1 - Sep 1 with no year: match after removing deadline years; points sheet and advisement PDF read from their text);
+  NWOSU traditional BSN (14 prerequisites with C before the junior nursing courses, RGPA 2.50 and science GPA 2.5, TEAS 68%/58%,
+  science repeat once with withdrawals counting, Oct 1 - Feb 1 cycle: match); OU BSN-to-DNP FNP (3.0 GPA, no exam listed,
+  interviews for the most qualified, Fall 2027 NursingCAS Nov 1, 2026 - Feb 1, 2027, verified by Feb 22: match).
+- **Flagged for the owner:** no closures of listed programs. The University of Tulsa paused new RN-BSN admissions (May 2026) and
+  its RN-to-BSN/RN-to-MSN pathways are "Not accepting applications" (neither is listed on the site). TU ABSN now accepts only
+  residents within 90 miles of Tulsa. NSU pre-licensure BSN has provisional Oklahoma Board of Nursing approval; SWOSU LPN-BSN shows
+  conditional approval on the Board roster while SWOSU says "approved"; Langston lists "Full Approval with Warning" (Langston) and
+  "Conditional Approval" (Tulsa). OU NNP has no deadline posted (status unclear). ORU RN-BSN is not linked from the nursing page and
+  shows no start dates. OKWU BSN says Fall 2026 is closed with 2027 dates not yet posted. Conflicts: OCU BSN and LPN-BSN deadline
+  (Aug 1 vs July 1); OBU LPN-BSN three sets of dates; OBU BSN window moved to Mar 1-31 / Jul 1-15; Carl Albert LPN page "closed" vs
+  packet Sep 1 - Jan 15, and math/psychology/nutrition timing; Northern Oklahoma deadlines, exam scope and bridge course code;
+  Seminole LPN bridge course timing (catalog vs page); Redlands handbook prerequisites vs page and summer vs fall start; Rose State
+  HSNS 1214 recency (one vs two years); Western Oklahoma LPN course timing; MACU chemistry course code; ECU spring deadline (Aug 1
+  vs Sep 1) and LPN partner-school rule; Langston fall deadline (Mar 1 vs Mar 25); NWOSU statistics course code and TEAS retake
+  wording; OKWU LPN-BSN GPA (2.75 vs 3.0), accrediting body and challenge credits; OU RN-BSN 60 hours before admission vs before
+  graduation; Southeastern RN-BSN licensure timing; Oklahoma Christian online track's 62 prerequisite hours.
