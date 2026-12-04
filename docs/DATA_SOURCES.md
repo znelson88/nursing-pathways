@@ -2137,3 +2137,49 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   deadline Jan 10 vs Feb 1; Nebraska Wesleyan catalog entrance exam vs application page video response; Clarkson CRNA
   writing/statistics timing (catalog vs CRNA page) and BSN length; UNMC RN-to-BSN waiver wording and graduate experience timing;
   Bellevue social-sciences prerequisite (FAQ vs program page).
+
+## Structured admissions: Kansas (added 2026-12-03)
+
+- **What:** `KS.admissions` in data/schools/ks.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 81 programs at 37 schools re-read on the schools' own sites in one wave (8 research agents).
+  Differences per program: docs/admissions-review/ks.md.
+- **Filled:** 74 of 81. Seven placeholders: Johnson County CC ADN and LPN-RN bridge (jccc.edu 403 on every page,
+  catalog.jccc.edu 503); Bethel College BSN (every bethelks.edu page 403; the old 2.75 GPA, 46 seats and deadlines could not be
+  re-checked); Wichita State RN-BSN (page defers to catalog.wichita.edu, which returned 503); Pittsburg State RN-BSN (pages list
+  no GPA, prerequisites or deadline; handbook not checked); Fort Hays State on-campus and hybrid BSN (prerequisite list only in
+  catalog.fhsu.edu, 403). Also blocked but worked around: catalog.ku.edu (403), catalog.butlercc.edu (403, handbook behind a
+  SharePoint login), catalog.washburn.edu (503), catalog.mnu.edu (403, MNU read from its Feb 2025 direct-admit policy and
+  program pages), catalog.newmanu.edu (403). Colby's ADN points-sheet PDF now returns 404, so Colby selection is see_text.
+- **Notable details:** KU BSN: 2.75 GPA, no exam, rubric about two-thirds academic and one-third holistic, Fall 2027 final
+  deadline Dec 15, 2026. KU CRNA: applications close June 15 (settles the old Jun 15 vs Jul 15 conflict), up to 36 seats, GRE not
+  required. Wichita State BSN: points rubric (GPA x10, sciences up to 40, experience, essay), Fall 2027 window Dec 1 - Jan 15.
+  Emporia State BSN: new policy approved 9/25/26 (open Dec 2, priority Feb 1, through May 1; up to 50 per cycle; GPA plus
+  written interview; new cultural-awareness and arts/humanities courses; Priority Admission Option at 3.5 GPA). Neosho ADN now
+  names the HESI A2 (70%, once per application year). Cloud County publishes a points rubric (policy rev. 10/25). Fort Scott
+  now requires TEAS 60%. Hesston ranks applicants (max 56 each fall; current Hesston students first); its 2.50 is a
+  prerequisite GPA. Barclay TEAS 58.7%, 5-year science limit, 18 seats. Newman DNAP window June 1 - Aug 31 for the following May
+  cohort.
+- **Review fixes (orchestrator):** removed years the agents had added to deadlines printed without a year (Butler, Fort Scott,
+  KCKCC, Washburn Tech, Hesston, Southwestern, WSU Tech bridge, KWU, Emporia State BSN and RN-BSN, Newman DNAP); exam/retake
+  rules written in words ("once", "within the year prior", "one retake") set to see_text instead of numbers (Cloud County,
+  Neosho, Seward, Pittsburg State, Fort Scott); seven programs turned into placeholders (above).
+- **Spot checks:** KCKCC ADN (2.5 GPA in program-required courses, TEAS 60.0 with at most three attempts, C or better, rubric
+  items, ties by TEAS then GPA, Jan 31 / Jul 31 at 4pm with no years: match); Emporia State BSN (2.5 GPA on the 60 prerequisite
+  hours, C minimum, in progress allowed until the semester starts, course list, no exam, up to 50 per cycle: match; deadline years
+  removed); Newman DNAP (3.0 overall or 3.2 last 60 hours, statistics, no GRE, 20-25 seats from about 200 applications, no
+  prerequisite time limit: match; deadline years removed and prerequisites set to "before the program starts").
+- **Flagged for the owner:** no closures or paused programs found. KU nurse-midwifery program page lists its midwifery
+  accreditation as "Continued Accreditation-On Probation". Southwestern College BSN says "fully approved" while the KSBN roster
+  shows initial approval; first CCNE accreditation still pending (visit Sept 21-23, 2026). Seward ADN still under conditional
+  KSBN approval. Washburn Tech ADN is a candidate for initial accreditation. Fort Scott calls its KSBN approval both "Full" and
+  "conditionally approved". Saint Mary traditional BSN page still advertises the Fall 2026 cycle; Dodge City portal still shows
+  only Fall 2026; Coffeyville 2027 dates not posted. Washburn LPN-BSN prerequisites "under review". Newman LPN-to-BSN has no
+  dedicated page (the prerequisite list comes from the shared BSN apply page and fact sheet). Conflicts: KU BSN seats (180 vs
+  210 a year in Kansas City); KU DNP program pages still show June 1, 2026 vs May 1, 2027 on the admissions page; Wichita State
+  DNP GPA 3.5 vs 3.0 and K-State pathway deadlines Jan 15/Aug 15 vs Feb 1/Sep 1; Washburn LPN-BSN dates and credit hours;
+  Highland deadline, seats and course options (packet vs page); Labette Mar 3 vs Mar 4, 2027; Butler TEAS benchmark vs 65.6%;
+  Barton math competency scores and ADN prerequisite GPA; Colby corequisite; Dodge City deadline; Hutchinson online bridge TEAS
+  attempt window; Seward closing time and math rule; Manhattan Tech math course, timing and stale bridge page; Salina Tech
+  timing and length; WSU Tech science time limit and bridge start terms; Ottawa points table 22 vs 27; MNU NursingCAS and
+  deadlines (catalog excerpt vs program pages); Saint Mary residency-state list; Baker ABSN 10-year rule scope; Pittsburg State
+  BSN TEAS 65% vs "national benchmark"; Newman DNAP interview timing.
