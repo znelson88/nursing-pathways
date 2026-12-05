@@ -2228,3 +2228,52 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   vs Sep 1) and LPN partner-school rule; Langston fall deadline (Mar 1 vs Mar 25); NWOSU statistics course code and TEAS retake
   wording; OKWU LPN-BSN GPA (2.75 vs 3.0), accrediting body and challenge credits; OU RN-BSN 60 hours before admission vs before
   graduation; Southeastern RN-BSN licensure timing; Oklahoma Christian online track's 62 prerequisite hours.
+
+## Structured admissions: Texas (added 2026-12-04)
+
+- **What:** `TX.admissions` in data/schools/tx.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 325 programs at 112 schools re-read on the schools' own sites in three waves on 2026-12-04
+  (10 research agents per wave). Differences per program: docs/admissions-review/tx.md.
+- **Filled:** 308 of 325. Seventeen placeholders: Tyler JC ADN, LVN and paramedic bridges (tjc.edu and catalog 403); St. Edward's BSN,
+  ABSN and RN-BSN (prerequisite lists only in unreadable Box degree plans); Wayland BSN and LVN-BSN (catalog 403, no course list
+  elsewhere); ACU BSN (catalog 403); Tarrant Fast Track ADN (page "being updated"); Central Texas College ADN and LVN bridge
+  (ctcd.edu nursing pages and catalog 403); UT Arlington PMHNP and NNP (catalog.uta.edu refused connections); Sul Ross BSN
+  (catalog.sulross.edu 403, admission requirements PDF 404); Texas Wesleyan nurse anesthesia (every txwes.edu page 403);
+  Texas A&M-Central Texas RN-BSN (tamuct.edu and catalog 403).
+- **Wave 3 (Angelo State through WTAMU, 104 programs):** 101 filled, 3 placeholders (Sul Ross BSN, Texas Wesleyan CRNA,
+  A&M-Central Texas RN-BSN). Also blocked but worked around: catalog.tamucc.edu, catalog.tamut.edu, catalog.pvamu.edu and
+  catalog.tarleton.edu (refused connections; read from program pages, handbooks and advising PDFs), catalog.unthsc.edu and
+  catalog.shsu.edu (403/refused; program pages used). Prairie View's pages were read through the college's public WordPress page
+  data because the normal fetch returned only titles.
+- **Notable details (wave 3):** Baylor's undergraduate policies apply to every applicant (3.0 prerequisite, 2.75 science and
+  overall GPA, HESI A2 80 Math and English, three attempts); TTUHSC traditional BSN GPA is only "preferred" (no exam); TAMU-CC
+  moves to TEAS (total 60, Reading 77) with HESI accepted for Fall 2027 only if dated before Sept 1, 2026; Sam Houston BSN and
+  LVN-BSN TEAS 70 overall and 55 per section, prerequisites finished and graded by the deadline, lab sciences within 7 years
+  (LVN-BSN exempt); Texas State BSN counts only the first two TEAS attempts and moves to HESI for Fall 2028; UH says no specific
+  TEAS score is required (80+ encouraged); Prairie View TEAS Science minimum now 55%; Texas A&M undergraduate applicants with two
+  prerequisite failures in five years are ineligible and invited applicants take Kira Talent; TCU CRNA adds Kira Talent and
+  shadowing/work-history forms (deadline May 15, 2027); Texas A&M-Victoria RN-BSN now publishes 2.5 overall and science GPA.
+- **Review fixes (orchestrator):** three programs turned into placeholders (above; Sul Ross because its prerequisite list could not
+  be read); deadline years removed from 28 records where the school's page prints dates without a year (TTUHSC RN-BSN, TTUHSC El
+  Paso, Texas A&M, Prairie View, WTAMU, Midwestern State, Angelo State, UH, SFA RN-BSN, LCU, BCM, East Texas A&M FNP); the TAMIU
+  BSN deadline is the school's wording ("the Monday after Fall Commencement"), not a computed date; repeat-course counting set to
+  see_text where the school gives an attempt limit but not how repeats count (TAMUT, Sam Houston BSN and LVN-BSN, Lamar, Texas
+  State).
+- **Spot checks (wave 3):** Sam Houston LVN-to-BSN (no two-year ADN in this wave; checked against the application page, FAQ and the
+  information-session PDF: 3.0 overall and prerequisite GPA, nine prerequisites with C completed and graded by application, TEAS
+  70/55 with no attempt limit and one score report, 2-year validity, Jan 1 - Apr 1 / Jun 1 - Sep 1: match); TAMU-CC BSN (2.65
+  last-60-hours and science GPA, 5-year science limit, NURS 2322/3300 valid 2 years and taken at TAMU-CC, TEAS 60/Reading 77, Dec 1
+  and Feb 15 deadlines, course list from the June 2025 sequencing PDF: match); Texas A&M-Victoria RN-BSN (2.5/2.5 GPA, 2.0 ADN GPA,
+  prerequisite hours, no D/F unless retaken, two repeats at most: match after removing English Composition rows and course codes
+  that came from the Concurrent Enrollment page). Prairie View LVN-BSN was tried first but its server timed out.
+- **Flagged for the owner (wave 3):** UNT Health Science Center RN-to-BSN says "This degree program is no longer accepting
+  applications" (kept on the site; the record says so); Sul Ross BSN shows no 2027 cycle (newest was Spring 2026); TAMIU FNP and
+  all six Baylor DNP tracks show only passed deadlines; Tarleton Fall 2027 BSN dates not posted; Tarleton LVN-BSN advising guide
+  still lists Waco; LCU RN-BSN page still says accreditation "through 2024". Conflicts: TCU BSN (checklist 2.5 GPA and TEAS 58.7
+  vs admission page "recommended" levels) and ABSN start (June vs August); TTUHSC (FNP experience under an ACPNP heading,
+  BSN-DNP PMHNP GPA "minimum" and "preferred", AGACNP experience wording); TAMIU BSN (handbook HESI 75 vs admissions page no
+  minimum); WTAMU BSN prerequisites (program page vs 2026-27 checklist) and FNP/PMHNP GPA and license wording; TWU BSN GPA and
+  RN-BSN deadlines; Sul Ross TEAS minimums; Midwestern State MSN deadline (Apr 1 vs Apr 15); Angelo State FNP fall window opens
+  after its deadline; UH RN-BSN ADN completion date; Lamar RN-BSN conditional GPA band; Texas State FNP/PMHNP statistics level
+  and fall deadline; Prairie View FAQ still names HESI A2.
+- Waves 1 and 2 details are in the docs/STATE_QUEUE.md Texas row (and the per-program review file).
