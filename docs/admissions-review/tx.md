@@ -644,3 +644,873 @@ No substantive change. Prerequisite list expanded to the full 60-hour table (add
 
 Existing record lists no prerequisites; the page lists the same 60-hour prerequisite table as the traditional BSN (5 sciences, psych, soc, lifespan, statistics, English I/II, history, government, creative arts, LPC, 5-9 free elective hours). No minimum course grade stated.
 
+## Research of 2026-12-04
+
+### Texas Tech University Health Sciences Center — School of Nursing: Traditional Bachelor of Science in Nursing (`ttuhsc-bsn`)
+
+Course list now itemized with TCCNS codes (19 non-nursing prerequisites incl. Texas Core, statistics, nutrition, psychology, lifespan, Intro to Nursing HUSC 3221, and Communication in Nursing or Medical Terminology). GPA 3.0 cumulative/science confirmed as preferred, not required. Otherwise consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: Second Degree BSN (`ttuhsc-absn`)
+
+Prerequisite list itemized (55 credits with TCCNS codes; unlike the traditional BSN it does not list Intro to Nursing or Communication in Nursing). Cumulative and science GPA minimum 2.5 confirmed. No deadline changes.
+
+### Texas Tech University Health Sciences Center — School of Nursing: Veteran to BSN (VBSN) (`ttuhsc-bsn-veteran`)
+
+Selection confirmed as competitive ranking using a point system (sheet not published). Prerequisite table lists 59 hours though text says 60. Otherwise consistent.
+
+### Texas Tech University Health Sciences Center — School of Nursing: RN to BSN (`ttuhsc-rnbsn`)
+
+Prerequisite list itemized (54 hours: English, statistics, A&P I/II, microbiology, Texas Core, psychology, lifespan, nutrition, 6 hours electives). No chemistry or pathophysiology listed for RN-BSN.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Family Nurse Practitioner (`ttuhsc-fnp`)
+
+None material; existing record matches (3.0 GPA, C in research and statistics, Fall Nov 1-Feb 15 / Spring May 1-Aug 1). The one-year RN-experience rule appears under a mislabeled 'MSN ACPNP Track Specific' heading.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Adult-Gerontology Acute Care Nurse Practitioner (`ttuhsc-agacnp`)
+
+None material; page and degree-plan footnote word the experience rule slightly differently (ICU/flight/ED vs acute care/ICU/ER within 5 years).
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Pediatric Primary Care Nurse Practitioner (`ttuhsc-pnp`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Pediatric Acute Care Nurse Practitioner (`ttuhsc-pnp-acute`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Nurse Midwifery (`ttuhsc-cnm`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Psychiatric Mental Health Nurse Practitioner (`ttuhsc-pmhnp`)
+
+None; consistent with existing record (spring-only, May 1 - Aug 1).
+
+### Texas Tech University Health Sciences Center — School of Nursing: BSN to DNP Family Nurse Practitioner (`ttuhsc-fnp-dnp`)
+
+None; consistent with existing record (3.0 preferred, 2 years RN experience, Sep 1 - Jan 15).
+
+### Texas Tech University Health Sciences Center — School of Nursing: BSN to DNP Psychiatric Mental Health Nurse Practitioner (`ttuhsc-pmhnp-dnp`)
+
+None; page still lists 3.0 as both minimum and preferred (conflict persists).
+
+### Texas Tech University Health Sciences Center El Paso (Texas Tech Health El Paso) — Gayle Greve Hunt School of Nursing: Accelerated B.S.N. (`ttuhsc-el-paso-bsn`)
+
+No substantive change. Prerequisite list now also includes the Language/Philosophy/Culture and Visual/Performing Arts core electives (55 hours total). In-progress courses are counted as a C for review.
+
+### Texas Tech University Health Sciences Center El Paso (Texas Tech Health El Paso) — Gayle Greve Hunt School of Nursing: R.N. to B.S.N. (`ttuhsc-el-paso-rnbsn`)
+
+No change to GPA, deadlines or fees. Prerequisite course list (52 hours) now captured; existing record listed none.
+
+### Texas A&M University College of Nursing: Traditional BSN (`texas-am-bsn`)
+
+No substantive change. Page now states that two prerequisite course failures in the past five years make an applicant ineligible, and lists Kira Talent assessments; GOVT 2305/2306 are explicit prerequisites. Note the page lists 25 hours of nursing science courses while saying 12 of them must be done by the deadline.
+
+### Texas A&M University College of Nursing: Second-Degree BSN (`texas-am-absn`)
+
+Prerequisite table now includes "Zoology, Biology, Physics or Chemistry II" (BIOL 1413, BIOL 1406/1407, PHYS 1401/1402, or CHEM 1412), GOVT 2305/2306 and core courses (59 hours), not in the existing record. Chemistry code is CHEM 1405/1105 or 1411. New: two prerequisite failures in five years makes an applicant ineligible. The page no longer says letters of recommendation are not accepted.
+
+### Texas A&M University College of Nursing: RN-BSN (`texas-am-rnbsn`)
+
+Prerequisite course list now captured (existing record listed none). New: two prerequisite failures in five years makes an applicant ineligible; Kira Talent assessment for invited applicants.
+
+### Texas A&M University-Corpus Christi College of Nursing and Health Sciences: Bachelor of Science in Nursing (pre-licensure; Traditional and eLine tracks) (`tamucc-bsn`)
+
+Prerequisite list now captured from the course-sequencing PDF (existing record had none). For Fall 2027, TEAS is effectively the exam (HESI only if dated before Sept 1, 2026); minimums unchanged.
+
+### Texas A&M University-Corpus Christi College of Nursing and Health Sciences: Family Nurse Practitioner, MSN (`tamucc-fnp`)
+
+GPA now sourced from the MSN Student Handbook (last updated July 2026) rather than search excerpts: 3.00 with conditional admission below that by waiver; university graduate minimum last-60-hour GPA 2.5. Handbook confirms a 10-panel drug screen upon admission, while the program page still says five-panel.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: Bachelor of Science in Nursing (`tamiu-bsn`)
+
+Handbook admission policy (effective 05/16/2024) states HESI A2 minimums of 75 (A&P, overall, Reading) and a two-attempts-per-cycle limit; the existing record says no minimum (the bsn.shtml page still lists none). New: Pathophysiology within 5 years of admission; repeated science courses are averaged. Prerequisite list now captured.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: RN to BSN Online (`tamiu-rnbsn`)
+
+Nutrition (NURS 2320) and Pathophysiology (NURS 2321) before admission now listed from the catalog degree plan; existing record listed no prerequisites.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: Master of Science in Nursing - Family Nurse Practitioner (MSN-FNP) (`tamiu-fnp`)
+
+Online FNP page now shows a dated deadline (Spring I 2027: 12/1/26, passed). Requirements otherwise unchanged.
+
+### Texas A&M University-Texarkana: Traditional BSN (`tamut-bsn`)
+
+Existing record notes a possible HESI A2 (from a search summary); the current admissions page and the 11/2026 handbook list no entrance exam (the old traditional-bsn admissions URL that mentioned HESI now returns 404). New detail: max 2 attempts per prerequisite within the last 5 years; faculty interview required; handbook says decisions use an approved (unpublished) rubric.
+
+### Texas A&M University-Texarkana: A.D.N. to B.S.N. (RN-BSN) (`tamut-rnbsn`)
+
+GPA now known: minimum 2.0 (handbook, revised 11/2026); existing record had no GPA.
+
+### East Texas A&M University School of Nursing: Nursing (BSN) (`east-texas-am-bsn`)
+
+Stats code shown as "MATH 1342, 453"; lifespan also accepts PSY 322; nutrition also accepts HHPH 331. GPA wording is ambiguous ("an overall GPA of 3.0") rather than clearly a prerequisite GPA as the existing record states. Otherwise matches.
+
+### Prairie View A&M University College of Nursing: Generic BSN (`prairie-view-bsn`)
+
+Current requirements page (updated Sept 2026) replaces the 2022 sheet: TEAS Science minimum is now 55% (2022 sheet: 54%); TEAS valid 2 years and highest section score across 2 attempts is accepted; NursingCAS fee $65 (old record: $60 processing fee). The 5-year science / 10-year support-course time limits now appear only in the FAQ and the 2022 sheet, not on the current requirements page. Seats ~75/semester newly found.
+
+### Prairie View A&M University College of Nursing: LVN-BSN (`prairie-view-bsn-lvn-bridge`)
+
+Existing record had no prerequisite rows; current pages say LVN-BSN applicants meet the same lower-division prerequisites as generic BSN. TEAS Science minimum now 55%. Seats ~20/semester newly found. Advanced-placement hours (NLN exams) not confirmed on current pages.
+
+### Prairie View A&M University College of Nursing: Online RN-BSN (`prairie-view-rnbsn`)
+
+GPA 2.75 now confirmed on the current requirements page (existing record flagged a 2.75 vs 3.0 conflict; 3.0 came from the old 2022 sheet). Seats ~15 newly found.
+
+### Prairie View A&M University College of Nursing: Family Nurse Practitioner, MSN (`prairie-view-fnp`)
+
+Graduate deadlines found (Fall May 1, Spring Oct 1, Summer Mar 1); existing record had none. GPA could not be verified: the FNP admission criteria are only in catalog.pvamu.edu, which refused connections, so the existing GPA text (3.0 regular / 2.75 last 60 hours conditional) rests on search excerpts only.
+
+### Tarleton State University College of Nursing: Traditional BSN (`tarleton-bsn`)
+
+Prerequisite list added (existing record had none): taken from the 2026-2027 Traditional BSN advising guide (updated 9/3/2026), which marks all listed pre-nursing courses, including the whole Texas core, as nursing prerequisites. GPA/HESI/attempt rules unchanged. A separate 2026-2027 "Traditional BSN - Fort Worth" advising guide exists, which supports a Fort Worth offering (the criteria page itself gives only the Stephenville address).
+
+### Tarleton State University College of Nursing: LVN-BSN Track (`tarleton-bsn-lvn-bridge`)
+
+Prerequisite list added from the 2026-2027 LVN to BSN advising guide (updated 9/3/2026). Note: that guide says "Degree Offered: Waco and Fort Worth", while the existing record called the Waco site superseded and lists the track as hybrid at North Central Texas clinical sites - location needs checking.
+
+### Tarleton State University College of Nursing: RN-BSN Track (`tarleton-rnbsn`)
+
+Existing record had no GPA or prerequisites: criteria page sets a 2.5 GPA on general education courses and on ADN nursing core courses, and requires a basic statistics course (C or better).
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Pre-Licensure Nursing to BSN (Basic and Transfer Students) (`wtamu-bsn`)
+
+Conflict between sources: the 2026-2027 Pre-Nursing degree checklist (5/27/2026) lists HSCI 2330 Health Promotion, NURS 3304, NURS 3310 and NURS 3350/3350L, and CHEM 1305 or 1411; the program page lists NURS 2330, NURS 2350 (or 3350 in Step 3), NURS 3304, NURS 3310 and CHEM 1405 or 1411. Existing record used the program-page version (CHEM 1405, NURS 2330/2350); this record follows the newer checklist. Existing record omitted the speech (COMM) requirement and NURS 3304/3310 as prerequisites.
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Pre-Licensure Nursing to BSN — LVN track (`wtamu-bsn-lvn-bridge`)
+
+Same prerequisite conflict as the basic track (checklist vs program page). The 2026-2027 checklist says LVNs receive credit for NURS 3350 (the program page says NURS 2350 in one place, 3350 in another; existing record says 2350).
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Family Nurse Practitioner (FNP) MSN (`wtamu-fnp`)
+
+GPA wording differs slightly: program page states 3.0 on the last 60 hours; Graduate School page says overall undergraduate GPA 3.0 with no grade below C in last 60 hours - recorded as see_text.
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Psychiatric Mental Health Nurse Practitioner (MSN) (`wtamu-pmhnp`)
+
+GPA wording differs slightly between program page (3.0 on last 60 hours) and Graduate School page (overall undergraduate 3.0, no grade below C in last 60 hours) - recorded as see_text.
+
+### UNT Health Fort Worth College of Nursing (University of North Texas Health Science Center): RN to BSN (`unthsc-rnbsn`)
+
+PROGRAM CLOSED TO APPLICANTS: program page now says "This degree program is no longer accepting applications" (no date or reason); not listed on the College of Nursing programs page or the deadlines page. Prerequisite list now includes Chemistry (3 SCH) and no statistics (search excerpts show an older list with statistics instead of chemistry).
+
+### Texas Woman's University College of Nursing: Bachelor of Science in Nursing (BSN) (`twu-bsn`)
+
+TEAS minimum is now confirmed on TWU's own TEAS page and advising page: 64% in every section in the same attempt, max 2 attempts per cycle, scores valid 12 months (existing record treated 64 as an unverified search excerpt). Prerequisite list adds codes and the full lower-division list (English, General Psychology, History, Government needed before starting). Advising page also says a 3.0 cumulative GPA is required, while the BSN page says only the prerequisite GPA counts.
+
+### Texas Woman's University College of Nursing: RN-BSN Program (`twu-rnbsn`)
+
+Prerequisite list expanded (nutrition, developmental psychology, statistics, with codes). Deadline conflict: TWU advising page lists Apr 1/Aug 1/Feb 1 deadlines vs program page priority dates Jul 1/Nov 1/Mar 15 (existing record).
+
+### Sul Ross State University Department of Nursing: Bachelor of Science in Nursing (BSN) (`sul-ross-bsn`)
+
+Existing record had no admission data. Now: cumulative GPA 2.5, "B" average in science courses, TEAS required, interviews; past cohorts were Summer (Jan 31 deadline) and Spring 2026 (Dec 1, 2025 deadline). Prerequisite courses not listed on any readable page: catalog.sulross.edu returned 403 (not bypassed), and the BSN admission requirements PDF (rev. 01.09.24) returned 404. sulross.edu/nursing/ shows only an event page. Applicants must be admitted to Sul Ross first; apply by sending the departmental application to the nursing department. Texas BON roster shows CONDITIONAL approval (existing record). Science "B" average recorded as see_text rather than 3.0.
+
+### Sul Ross State University Department of Nursing: RN to BSN Completion Program (`sul-ross-rnbsn`)
+
+Existing record said requirements not stated; the RN to BSN requirements PDF (rev. 5/23/25) gives cumulative GPA 2.5 and an unencumbered RN license (Texas or compact), or enrollment in an ADN program for dual-enrollment conditional acceptance.
+
+### Sam Houston State University School of Nursing: Pre-Nursing to BSN (Pre-Licensure BSN) (`sam-houston-bsn`)
+
+Deadline conflict resolved: the current SHSU application page says Fall entry deadline Apr 1 (not Feb 1). Added: TEAS has no attempt limit (1 profile uploaded); attending an information session is required; Texas core must be complete before starting (from Fall 2025 application).
+
+### Sam Houston State University School of Nursing: Online Registered Nurse to BSN (RN-BSN) (`sam-houston-rnbsn`)
+
+Prerequisite courses (BIOL 2403/2404/2420, CHEM 1406, MATH 1314/1342, FACS 2362, PSYC 1301/3374) are required to graduate, not to start (conditional students finish them within 1 year), so the list is left empty.
+
+### Lamar University JoAnne Gay Dishman School of Nursing: RN to BSN Online (RN-BSN Articulation Track) (`lamar-university-rnbsn`)
+
+Department page adds: applicants "must live in Texas at the time of application and admission." Conditional GPA band conflict persists (2.0-2.49 vs 2.4-2.49).
+
+### Texas State University St. David's School of Nursing: Bachelor of Science in Nursing (Traditional BSN) (`texas-state-bsn`)
+
+Full prerequisite list now confirmed (13 courses incl. MATH 1315, HIST 1310/1320, POSI 2310/2320, PSY 1300, HDFS 1351/PSY 3300, NUTR 2360) with C minimums. Added TEAS attempt rule (first two attempts, 30 days apart) and recommended attempt limits (8 total, 2 per science).
+
+### Texas State University St. David's School of Nursing: MSN - Family Nurse Practitioner (FNP) (Accelerated Online) (`texas-state-fnp`)
+
+Statistics wording conflict: online page now says "college course in statistics" (C or higher); Graduate College page still says upper-division statistics. Existing record says upper-division.
+
+### Texas State University St. David's School of Nursing: Psychiatric Mental Health Nurse Practitioner (M.S.N.) (Accelerated Online) (`texas-state-pmhnp`)
+
+Statistics wording conflict: online page now says "college course in statistics" (C or higher); Graduate College page still says upper-division statistics. Existing record says upper-division.
+
+### Midwestern State University Wilson School of Nursing: BSN Pre-licensure (`midwestern-state-bsn`)
+
+No substantive change. Clarification: the page sets no explicit minimum grade for the 4 science prerequisites (only repeat/averaging rules), so science min_grade is see_text rather than C.
+
+### Angelo State University Department of Nursing: Generic B.S.N. (`angelo-state-bsn`)
+
+None for Fall 2027. Confirmed Spring 2028 changes: at least 3 of 5 required sciences complete by the deadline (Pathophysiology completion earns additional consideration), a CNA course (certification not required) and a medical terminology course or certificate.
+
+### University of Houston Andy and Barbara Gessner College of Nursing: Traditional BSN (`uh-bsn`)
+
+Fall application window is now Feb 1 - Mar 1 (existing record says Dec 1 - Feb 1). TEAS: school says no specific score required, 80+ in each content area encouraged.
+
+### University of Houston Andy and Barbara Gessner College of Nursing: Second Degree BSN (`uh-absn`)
+
+Science GPA 3.0 is 'expected'/'encouraged to be competitive', not a stated minimum, so gpa_science_min is not_published. Psychology clarified as PSYC 2301 and PSYC 2314 (6 SCH).
+
+### Baylor University Louise Herrington School of Nursing: Traditional BSN Track (`baylor-bsn`)
+
+Existing record had no prerequisites and no deadline; now 19 course rows (C minimum), deadlines Jan 15 (fall, Baylor pre-nursing) and July 15 (spring, transfer/second-degree). Transfer page says transfer students start only in January (no fall start). Selection set to competitive with priority for students with two full semesters in residence at Baylor.
+
+### Baylor University Louise Herrington School of Nursing: FastBacc BSN (`baylor-absn`)
+
+Existing record had no prerequisites and no deadline; now 16 course rows (52 hours; 33 incl. 2 of 4 sciences to apply), deadline Jan 15, 2027, and a faculty interview is required.
+
+### Baylor University Louise Herrington School of Nursing: Distance Accelerated BSN (Accelerated BSN Online) (`baylor-absn-2`)
+
+Overall cumulative GPA 2.75 added (from the all-applicant admission policies page); previously only prerequisite 3.0 and science 2.75. Otherwise consistent.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Family Nurse Practitioner (BSN-DNP) (`baylor-fnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Adult-Gerontology Acute Care Nurse Practitioner (BSN-DNP) (`baylor-agacnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Pediatric Nurse Practitioner (Primary Care, or dual Primary/Acute Care) (`baylor-pnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Neonatal Nurse Practitioner (BSN-DNP) (`baylor-nnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start August 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Psychiatric Mental Health Nurse Practitioner (BSN-DNP) (`baylor-pmhnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Nurse-Midwifery (BSN-DNP) (`baylor-cnm`)
+
+Experience requirement now reads labor and delivery specifically (existing record also listed mother-baby and outpatient OB/GYN). Nov 30 deadline for Spring 2027 has passed; page banner now shows next start August 2027 with no new deadline. Accepted-state list is 10 states incl. Texas.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Traditional BSN (`tcu-bsn`)
+
+Adds the TCU Transfer Checklist (Revised 8/22) minimums: 2.5 cumulative GPA and TEAS 58.7% in each of 4 subject areas. The current admission page only recommends a TEAS level (Proficient or above), so the two TCU pages differ on the TEAS minimum. Existing record's '2.5 preferred' is not worded that way on the site.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Accelerated BSN (`tcu-absn`)
+
+Start-date conflict on TCU's own pages: the ABSN page now says "21 months (61 credit hours), starting in August with summer-term courses", while the admission page and transfer checklist say prerequisites are due before the June start for accelerated applicants. Existing record did not mention program length.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Doctor of Nurse Anesthesia Practice (BSN to DNAP), TCU School of Nurse Anesthesia (`tcu-crna`)
+
+Requirements PDF (Rev. 3/10/2026) adds a Kira Talent Assessment (video questions plus short essay), Shadow Verification Form and Work History Verification Form, and gives the exact deadline May 15. Otherwise matches the existing record.
+
+### Houston Christian University Linda R. Dunham School of Nursing: Bachelor of Science in Nursing (BSN) (`hcu-bsn`)
+
+Adds minimum grade C (2026-27 catalog), statistics (PSYC 2301), Human Growth & Development, speech, humanities, history and government prerequisites, and exam validity (3 years) and 14-day retest rule. Existing record's prerequisite min_grade was null. Ranking criteria now quoted from catalog (existing record said no ranking described).
+
+### Houston Christian University Linda R. Dunham School of Nursing: RN to BSN to MSN, Online (BSN-only exit available) (`hcu-rnbsn`)
+
+GPA 2.75 now found in the 2026-27 catalog (existing record had none). Catalog lists the prerequisite requirement only generically.
+
+### Baylor College of Medicine: Doctor of Nursing Practice Program - Nurse Anesthesia (BSN-DNP) (`bcm-crna`)
+
+Adds the Jan 15 application opening date and the FAQ statement that prerequisites have no time limit. Otherwise matches the existing record.
+
+### Texas Wesleyan University: Doctor of Nurse Anesthesia Practice (entry-level DNAP) (`texas-wesleyan-crna`)
+
+Could not verify: every txwes.edu page tried (ednap/how-to-apply, ednap overview, academics nurse-anesthesia page, entry-level-dnap) returned HTTP 403 to WebFetch; the smartcatalogiq catalog URLs returned 404. Fields left not_published because no school page could be read. The existing record (chemistry and college algebra with B or higher, chemistry within 3 years of start; GRE; 3.0 GPA; 1 year ICU; CCRN; Nov 1 deadline) could not be re-checked and should not be used in the qualifier tool until verified. Search excerpts mention the Nov 1 deadline only for an older (fall 2024) cohort.
+
+### Texas Wesleyan University: Master of Science in Nursing - Family Nurse Practitioner (MSN-FNP) (`texas-wesleyan-fnp`)
+
+Deadline now published (existing record had none): April 13, 2027 for a May 24, 2027 start. GPA wording on admissions page is 'upper division nursing courses' (same 3.0/2.8 as before). No GRE confirmed.
+
+### Texas Wesleyan University: Doctor of Nursing Practice - Family Nurse Practitioner (DNP-FNP) (`texas-wesleyan-fnp-dnp`)
+
+Deadline now published (existing record said none): April 13, 2027 for a May 24, 2027 start. Selection now known: virtual interview after applying. 'By when' for statistics/research read as 'completed' before admission.
+
+### Lubbock Christian University: MSN Family Nurse Practitioner (`lcu-fnp`)
+
+GPA field set to see_text because the minimum is 3.0 cumulative OR last 60 hours. Otherwise matches existing record.
+
+### Texas A&M University-Victoria (formerly University of Houston-Victoria): Nursing (RN to BSN), B.S.N. - RN FastTrack Option and Concurrent Enrollment Option (`uhv-rnbsn`)
+
+Existing record said GPA not confirmed; school now publishes minimum overall GPA 2.5, science GPA 2.5, ADN program GPA 2.0 (FastTrack) and overall/science 2.5 (Concurrent). Existing record listed no prerequisites; school lists statistics, 8 hrs A&P, microbiology, chemistry/physical science, PSYC 2301 and 2314, and 30 hrs Texas Core, to be completed before enrolling in nursing courses. New grade rule: no D/F unless retaken with C or higher; maximum two repeated courses.
+
+### Texas A&M University-Central Texas: Bachelor of Science in Nursing (RN to BSN) (`tamuct-rnbsn`)
+
+Could not verify: catalog.tamuct.edu and tamuct.edu program pages returned HTTP 403 to WebFetch (bot protection, not bypassed). All fields not_published. Existing record was built from search excerpts only and remains unverified.
+
+## Research of 2026-12-04
+
+### Texas Tech University Health Sciences Center — School of Nursing: Traditional Bachelor of Science in Nursing (`ttuhsc-bsn`)
+
+Course list now itemized with TCCNS codes (19 non-nursing prerequisites incl. Texas Core, statistics, nutrition, psychology, lifespan, Intro to Nursing HUSC 3221, and Communication in Nursing or Medical Terminology). GPA 3.0 cumulative/science confirmed as preferred, not required. Otherwise consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: Second Degree BSN (`ttuhsc-absn`)
+
+Prerequisite list itemized (55 credits with TCCNS codes; unlike the traditional BSN it does not list Intro to Nursing or Communication in Nursing). Cumulative and science GPA minimum 2.5 confirmed. No deadline changes.
+
+### Texas Tech University Health Sciences Center — School of Nursing: Veteran to BSN (VBSN) (`ttuhsc-bsn-veteran`)
+
+Selection confirmed as competitive ranking using a point system (sheet not published). Prerequisite table lists 59 hours though text says 60. Otherwise consistent.
+
+### Texas Tech University Health Sciences Center — School of Nursing: RN to BSN (`ttuhsc-rnbsn`)
+
+Prerequisite list itemized (54 hours: English, statistics, A&P I/II, microbiology, Texas Core, psychology, lifespan, nutrition, 6 hours electives). No chemistry or pathophysiology listed for RN-BSN.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Family Nurse Practitioner (`ttuhsc-fnp`)
+
+None material; existing record matches (3.0 GPA, C in research and statistics, Fall Nov 1-Feb 15 / Spring May 1-Aug 1). The one-year RN-experience rule appears under a mislabeled 'MSN ACPNP Track Specific' heading.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Adult-Gerontology Acute Care Nurse Practitioner (`ttuhsc-agacnp`)
+
+None material; page and degree-plan footnote word the experience rule slightly differently (ICU/flight/ED vs acute care/ICU/ER within 5 years).
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Pediatric Primary Care Nurse Practitioner (`ttuhsc-pnp`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Pediatric Acute Care Nurse Practitioner (`ttuhsc-pnp-acute`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Nurse Midwifery (`ttuhsc-cnm`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Psychiatric Mental Health Nurse Practitioner (`ttuhsc-pmhnp`)
+
+None; consistent with existing record (spring-only, May 1 - Aug 1).
+
+### Texas Tech University Health Sciences Center — School of Nursing: BSN to DNP Family Nurse Practitioner (`ttuhsc-fnp-dnp`)
+
+None; consistent with existing record (3.0 preferred, 2 years RN experience, Sep 1 - Jan 15).
+
+### Texas Tech University Health Sciences Center — School of Nursing: BSN to DNP Psychiatric Mental Health Nurse Practitioner (`ttuhsc-pmhnp-dnp`)
+
+None; page still lists 3.0 as both minimum and preferred (conflict persists).
+
+### Texas Tech University Health Sciences Center El Paso (Texas Tech Health El Paso) — Gayle Greve Hunt School of Nursing: Accelerated B.S.N. (`ttuhsc-el-paso-bsn`)
+
+No substantive change. Prerequisite list now also includes the Language/Philosophy/Culture and Visual/Performing Arts core electives (55 hours total). In-progress courses are counted as a C for review.
+
+### Texas Tech University Health Sciences Center El Paso (Texas Tech Health El Paso) — Gayle Greve Hunt School of Nursing: R.N. to B.S.N. (`ttuhsc-el-paso-rnbsn`)
+
+No change to GPA, deadlines or fees. Prerequisite course list (52 hours) now captured; existing record listed none.
+
+### Texas A&M University College of Nursing: Traditional BSN (`texas-am-bsn`)
+
+No substantive change. Page now states that two prerequisite course failures in the past five years make an applicant ineligible, and lists Kira Talent assessments; GOVT 2305/2306 are explicit prerequisites. Note the page lists 25 hours of nursing science courses while saying 12 of them must be done by the deadline.
+
+### Texas A&M University College of Nursing: Second-Degree BSN (`texas-am-absn`)
+
+Prerequisite table now includes "Zoology, Biology, Physics or Chemistry II" (BIOL 1413, BIOL 1406/1407, PHYS 1401/1402, or CHEM 1412), GOVT 2305/2306 and core courses (59 hours), not in the existing record. Chemistry code is CHEM 1405/1105 or 1411. New: two prerequisite failures in five years makes an applicant ineligible. The page no longer says letters of recommendation are not accepted.
+
+### Texas A&M University College of Nursing: RN-BSN (`texas-am-rnbsn`)
+
+Prerequisite course list now captured (existing record listed none). New: two prerequisite failures in five years makes an applicant ineligible; Kira Talent assessment for invited applicants.
+
+### Texas A&M University-Corpus Christi College of Nursing and Health Sciences: Bachelor of Science in Nursing (pre-licensure; Traditional and eLine tracks) (`tamucc-bsn`)
+
+Prerequisite list now captured from the course-sequencing PDF (existing record had none). For Fall 2027, TEAS is effectively the exam (HESI only if dated before Sept 1, 2026); minimums unchanged.
+
+### Texas A&M University-Corpus Christi College of Nursing and Health Sciences: Family Nurse Practitioner, MSN (`tamucc-fnp`)
+
+GPA now sourced from the MSN Student Handbook (last updated July 2026) rather than search excerpts: 3.00 with conditional admission below that by waiver; university graduate minimum last-60-hour GPA 2.5. Handbook confirms a 10-panel drug screen upon admission, while the program page still says five-panel.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: Bachelor of Science in Nursing (`tamiu-bsn`)
+
+Handbook admission policy (effective 05/16/2024) states HESI A2 minimums of 75 (A&P, overall, Reading) and a two-attempts-per-cycle limit; the existing record says no minimum (the bsn.shtml page still lists none). New: Pathophysiology within 5 years of admission; repeated science courses are averaged. Prerequisite list now captured.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: RN to BSN Online (`tamiu-rnbsn`)
+
+Nutrition (NURS 2320) and Pathophysiology (NURS 2321) before admission now listed from the catalog degree plan; existing record listed no prerequisites.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: Master of Science in Nursing - Family Nurse Practitioner (MSN-FNP) (`tamiu-fnp`)
+
+Online FNP page now shows a dated deadline (Spring I 2027: 12/1/26, passed). Requirements otherwise unchanged.
+
+### Texas A&M University-Texarkana: Traditional BSN (`tamut-bsn`)
+
+Existing record notes a possible HESI A2 (from a search summary); the current admissions page and the 11/2026 handbook list no entrance exam (the old traditional-bsn admissions URL that mentioned HESI now returns 404). New detail: max 2 attempts per prerequisite within the last 5 years; faculty interview required; handbook says decisions use an approved (unpublished) rubric.
+
+### Texas A&M University-Texarkana: A.D.N. to B.S.N. (RN-BSN) (`tamut-rnbsn`)
+
+GPA now known: minimum 2.0 (handbook, revised 11/2026); existing record had no GPA.
+
+### East Texas A&M University School of Nursing: Nursing (BSN) (`east-texas-am-bsn`)
+
+Stats code shown as "MATH 1342, 453"; lifespan also accepts PSY 322; nutrition also accepts HHPH 331. GPA wording is ambiguous ("an overall GPA of 3.0") rather than clearly a prerequisite GPA as the existing record states. Otherwise matches.
+
+### Prairie View A&M University College of Nursing: Generic BSN (`prairie-view-bsn`)
+
+Current requirements page (updated Sept 2026) replaces the 2022 sheet: TEAS Science minimum is now 55% (2022 sheet: 54%); TEAS valid 2 years and highest section score across 2 attempts is accepted; NursingCAS fee $65 (old record: $60 processing fee). The 5-year science / 10-year support-course time limits now appear only in the FAQ and the 2022 sheet, not on the current requirements page. Seats ~75/semester newly found.
+
+### Prairie View A&M University College of Nursing: LVN-BSN (`prairie-view-bsn-lvn-bridge`)
+
+Existing record had no prerequisite rows; current pages say LVN-BSN applicants meet the same lower-division prerequisites as generic BSN. TEAS Science minimum now 55%. Seats ~20/semester newly found. Advanced-placement hours (NLN exams) not confirmed on current pages.
+
+### Prairie View A&M University College of Nursing: Online RN-BSN (`prairie-view-rnbsn`)
+
+GPA 2.75 now confirmed on the current requirements page (existing record flagged a 2.75 vs 3.0 conflict; 3.0 came from the old 2022 sheet). Seats ~15 newly found.
+
+### Prairie View A&M University College of Nursing: Family Nurse Practitioner, MSN (`prairie-view-fnp`)
+
+Graduate deadlines found (Fall May 1, Spring Oct 1, Summer Mar 1); existing record had none. GPA could not be verified: the FNP admission criteria are only in catalog.pvamu.edu, which refused connections, so the existing GPA text (3.0 regular / 2.75 last 60 hours conditional) rests on search excerpts only.
+
+### Tarleton State University College of Nursing: Traditional BSN (`tarleton-bsn`)
+
+Prerequisite list added (existing record had none): taken from the 2026-2027 Traditional BSN advising guide (updated 9/3/2026), which marks all listed pre-nursing courses, including the whole Texas core, as nursing prerequisites. GPA/HESI/attempt rules unchanged. A separate 2026-2027 "Traditional BSN - Fort Worth" advising guide exists, which supports a Fort Worth offering (the criteria page itself gives only the Stephenville address).
+
+### Tarleton State University College of Nursing: LVN-BSN Track (`tarleton-bsn-lvn-bridge`)
+
+Prerequisite list added from the 2026-2027 LVN to BSN advising guide (updated 9/3/2026). Note: that guide says "Degree Offered: Waco and Fort Worth", while the existing record called the Waco site superseded and lists the track as hybrid at North Central Texas clinical sites - location needs checking.
+
+### Tarleton State University College of Nursing: RN-BSN Track (`tarleton-rnbsn`)
+
+Existing record had no GPA or prerequisites: criteria page sets a 2.5 GPA on general education courses and on ADN nursing core courses, and requires a basic statistics course (C or better).
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Pre-Licensure Nursing to BSN (Basic and Transfer Students) (`wtamu-bsn`)
+
+Conflict between sources: the 2026-2027 Pre-Nursing degree checklist (5/27/2026) lists HSCI 2330 Health Promotion, NURS 3304, NURS 3310 and NURS 3350/3350L, and CHEM 1305 or 1411; the program page lists NURS 2330, NURS 2350 (or 3350 in Step 3), NURS 3304, NURS 3310 and CHEM 1405 or 1411. Existing record used the program-page version (CHEM 1405, NURS 2330/2350); this record follows the newer checklist. Existing record omitted the speech (COMM) requirement and NURS 3304/3310 as prerequisites.
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Pre-Licensure Nursing to BSN — LVN track (`wtamu-bsn-lvn-bridge`)
+
+Same prerequisite conflict as the basic track (checklist vs program page). The 2026-2027 checklist says LVNs receive credit for NURS 3350 (the program page says NURS 2350 in one place, 3350 in another; existing record says 2350).
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Family Nurse Practitioner (FNP) MSN (`wtamu-fnp`)
+
+GPA wording differs slightly: program page states 3.0 on the last 60 hours; Graduate School page says overall undergraduate GPA 3.0 with no grade below C in last 60 hours - recorded as see_text.
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Psychiatric Mental Health Nurse Practitioner (MSN) (`wtamu-pmhnp`)
+
+GPA wording differs slightly between program page (3.0 on last 60 hours) and Graduate School page (overall undergraduate 3.0, no grade below C in last 60 hours) - recorded as see_text.
+
+### UNT Health Fort Worth College of Nursing (University of North Texas Health Science Center): RN to BSN (`unthsc-rnbsn`)
+
+PROGRAM CLOSED TO APPLICANTS: program page now says "This degree program is no longer accepting applications" (no date or reason); not listed on the College of Nursing programs page or the deadlines page. Prerequisite list now includes Chemistry (3 SCH) and no statistics (search excerpts show an older list with statistics instead of chemistry).
+
+### Texas Woman's University College of Nursing: Bachelor of Science in Nursing (BSN) (`twu-bsn`)
+
+TEAS minimum is now confirmed on TWU's own TEAS page and advising page: 64% in every section in the same attempt, max 2 attempts per cycle, scores valid 12 months (existing record treated 64 as an unverified search excerpt). Prerequisite list adds codes and the full lower-division list (English, General Psychology, History, Government needed before starting). Advising page also says a 3.0 cumulative GPA is required, while the BSN page says only the prerequisite GPA counts.
+
+### Texas Woman's University College of Nursing: RN-BSN Program (`twu-rnbsn`)
+
+Prerequisite list expanded (nutrition, developmental psychology, statistics, with codes). Deadline conflict: TWU advising page lists Apr 1/Aug 1/Feb 1 deadlines vs program page priority dates Jul 1/Nov 1/Mar 15 (existing record).
+
+### Sul Ross State University Department of Nursing: Bachelor of Science in Nursing (BSN) (`sul-ross-bsn`)
+
+Existing record had no admission data. Now: cumulative GPA 2.5, "B" average in science courses, TEAS required, interviews; past cohorts were Summer (Jan 31 deadline) and Spring 2026 (Dec 1, 2025 deadline). Prerequisite courses not listed on any readable page: catalog.sulross.edu returned 403 (not bypassed), and the BSN admission requirements PDF (rev. 01.09.24) returned 404. sulross.edu/nursing/ shows only an event page. Applicants must be admitted to Sul Ross first; apply by sending the departmental application to the nursing department. Texas BON roster shows CONDITIONAL approval (existing record). Science "B" average recorded as see_text rather than 3.0.
+
+### Sul Ross State University Department of Nursing: RN to BSN Completion Program (`sul-ross-rnbsn`)
+
+Existing record said requirements not stated; the RN to BSN requirements PDF (rev. 5/23/25) gives cumulative GPA 2.5 and an unencumbered RN license (Texas or compact), or enrollment in an ADN program for dual-enrollment conditional acceptance.
+
+### Sam Houston State University School of Nursing: Pre-Nursing to BSN (Pre-Licensure BSN) (`sam-houston-bsn`)
+
+Deadline conflict resolved: the current SHSU application page says Fall entry deadline Apr 1 (not Feb 1). Added: TEAS has no attempt limit (1 profile uploaded); attending an information session is required; Texas core must be complete before starting (from Fall 2025 application).
+
+### Sam Houston State University School of Nursing: Online Registered Nurse to BSN (RN-BSN) (`sam-houston-rnbsn`)
+
+Prerequisite courses (BIOL 2403/2404/2420, CHEM 1406, MATH 1314/1342, FACS 2362, PSYC 1301/3374) are required to graduate, not to start (conditional students finish them within 1 year), so the list is left empty.
+
+### Lamar University JoAnne Gay Dishman School of Nursing: RN to BSN Online (RN-BSN Articulation Track) (`lamar-university-rnbsn`)
+
+Department page adds: applicants "must live in Texas at the time of application and admission." Conditional GPA band conflict persists (2.0-2.49 vs 2.4-2.49).
+
+### Texas State University St. David's School of Nursing: Bachelor of Science in Nursing (Traditional BSN) (`texas-state-bsn`)
+
+Full prerequisite list now confirmed (13 courses incl. MATH 1315, HIST 1310/1320, POSI 2310/2320, PSY 1300, HDFS 1351/PSY 3300, NUTR 2360) with C minimums. Added TEAS attempt rule (first two attempts, 30 days apart) and recommended attempt limits (8 total, 2 per science).
+
+### Texas State University St. David's School of Nursing: MSN - Family Nurse Practitioner (FNP) (Accelerated Online) (`texas-state-fnp`)
+
+Statistics wording conflict: online page now says "college course in statistics" (C or higher); Graduate College page still says upper-division statistics. Existing record says upper-division.
+
+### Texas State University St. David's School of Nursing: Psychiatric Mental Health Nurse Practitioner (M.S.N.) (Accelerated Online) (`texas-state-pmhnp`)
+
+Statistics wording conflict: online page now says "college course in statistics" (C or higher); Graduate College page still says upper-division statistics. Existing record says upper-division.
+
+### Midwestern State University Wilson School of Nursing: BSN Pre-licensure (`midwestern-state-bsn`)
+
+No substantive change. Clarification: the page sets no explicit minimum grade for the 4 science prerequisites (only repeat/averaging rules), so science min_grade is see_text rather than C.
+
+### Angelo State University Department of Nursing: Generic B.S.N. (`angelo-state-bsn`)
+
+None for Fall 2027. Confirmed Spring 2028 changes: at least 3 of 5 required sciences complete by the deadline (Pathophysiology completion earns additional consideration), a CNA course (certification not required) and a medical terminology course or certificate.
+
+### University of Houston Andy and Barbara Gessner College of Nursing: Traditional BSN (`uh-bsn`)
+
+Fall application window is now Feb 1 - Mar 1 (existing record says Dec 1 - Feb 1). TEAS: school says no specific score required, 80+ in each content area encouraged.
+
+### University of Houston Andy and Barbara Gessner College of Nursing: Second Degree BSN (`uh-absn`)
+
+Science GPA 3.0 is 'expected'/'encouraged to be competitive', not a stated minimum, so gpa_science_min is not_published. Psychology clarified as PSYC 2301 and PSYC 2314 (6 SCH).
+
+### Baylor University Louise Herrington School of Nursing: Traditional BSN Track (`baylor-bsn`)
+
+Existing record had no prerequisites and no deadline; now 19 course rows (C minimum), deadlines Jan 15 (fall, Baylor pre-nursing) and July 15 (spring, transfer/second-degree). Transfer page says transfer students start only in January (no fall start). Selection set to competitive with priority for students with two full semesters in residence at Baylor.
+
+### Baylor University Louise Herrington School of Nursing: FastBacc BSN (`baylor-absn`)
+
+Existing record had no prerequisites and no deadline; now 16 course rows (52 hours; 33 incl. 2 of 4 sciences to apply), deadline Jan 15, 2027, and a faculty interview is required.
+
+### Baylor University Louise Herrington School of Nursing: Distance Accelerated BSN (Accelerated BSN Online) (`baylor-absn-2`)
+
+Overall cumulative GPA 2.75 added (from the all-applicant admission policies page); previously only prerequisite 3.0 and science 2.75. Otherwise consistent.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Family Nurse Practitioner (BSN-DNP) (`baylor-fnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Adult-Gerontology Acute Care Nurse Practitioner (BSN-DNP) (`baylor-agacnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Pediatric Nurse Practitioner (Primary Care, or dual Primary/Acute Care) (`baylor-pnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Neonatal Nurse Practitioner (BSN-DNP) (`baylor-nnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start August 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Psychiatric Mental Health Nurse Practitioner (BSN-DNP) (`baylor-pmhnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Nurse-Midwifery (BSN-DNP) (`baylor-cnm`)
+
+Experience requirement now reads labor and delivery specifically (existing record also listed mother-baby and outpatient OB/GYN). Nov 30 deadline for Spring 2027 has passed; page banner now shows next start August 2027 with no new deadline. Accepted-state list is 10 states incl. Texas.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Traditional BSN (`tcu-bsn`)
+
+Adds the TCU Transfer Checklist (Revised 8/22) minimums: 2.5 cumulative GPA and TEAS 58.7% in each of 4 subject areas. The current admission page only recommends a TEAS level (Proficient or above), so the two TCU pages differ on the TEAS minimum. Existing record's '2.5 preferred' is not worded that way on the site.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Accelerated BSN (`tcu-absn`)
+
+Start-date conflict on TCU's own pages: the ABSN page now says "21 months (61 credit hours), starting in August with summer-term courses", while the admission page and transfer checklist say prerequisites are due before the June start for accelerated applicants. Existing record did not mention program length.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Doctor of Nurse Anesthesia Practice (BSN to DNAP), TCU School of Nurse Anesthesia (`tcu-crna`)
+
+Requirements PDF (Rev. 3/10/2026) adds a Kira Talent Assessment (video questions plus short essay), Shadow Verification Form and Work History Verification Form, and gives the exact deadline May 15. Otherwise matches the existing record.
+
+### Houston Christian University Linda R. Dunham School of Nursing: Bachelor of Science in Nursing (BSN) (`hcu-bsn`)
+
+Adds minimum grade C (2026-27 catalog), statistics (PSYC 2301), Human Growth & Development, speech, humanities, history and government prerequisites, and exam validity (3 years) and 14-day retest rule. Existing record's prerequisite min_grade was null. Ranking criteria now quoted from catalog (existing record said no ranking described).
+
+### Houston Christian University Linda R. Dunham School of Nursing: RN to BSN to MSN, Online (BSN-only exit available) (`hcu-rnbsn`)
+
+GPA 2.75 now found in the 2026-27 catalog (existing record had none). Catalog lists the prerequisite requirement only generically.
+
+### Baylor College of Medicine: Doctor of Nursing Practice Program - Nurse Anesthesia (BSN-DNP) (`bcm-crna`)
+
+Adds the Jan 15 application opening date and the FAQ statement that prerequisites have no time limit. Otherwise matches the existing record.
+
+### Texas Wesleyan University: Doctor of Nurse Anesthesia Practice (entry-level DNAP) (`texas-wesleyan-crna`)
+
+Could not verify: every txwes.edu page tried (ednap/how-to-apply, ednap overview, academics nurse-anesthesia page, entry-level-dnap) returned HTTP 403 to WebFetch; the smartcatalogiq catalog URLs returned 404. Fields left not_published because no school page could be read. The existing record (chemistry and college algebra with B or higher, chemistry within 3 years of start; GRE; 3.0 GPA; 1 year ICU; CCRN; Nov 1 deadline) could not be re-checked and should not be used in the qualifier tool until verified. Search excerpts mention the Nov 1 deadline only for an older (fall 2024) cohort.
+
+### Texas Wesleyan University: Master of Science in Nursing - Family Nurse Practitioner (MSN-FNP) (`texas-wesleyan-fnp`)
+
+Deadline now published (existing record had none): April 13, 2027 for a May 24, 2027 start. GPA wording on admissions page is 'upper division nursing courses' (same 3.0/2.8 as before). No GRE confirmed.
+
+### Texas Wesleyan University: Doctor of Nursing Practice - Family Nurse Practitioner (DNP-FNP) (`texas-wesleyan-fnp-dnp`)
+
+Deadline now published (existing record said none): April 13, 2027 for a May 24, 2027 start. Selection now known: virtual interview after applying. 'By when' for statistics/research read as 'completed' before admission.
+
+### Lubbock Christian University: MSN Family Nurse Practitioner (`lcu-fnp`)
+
+GPA field set to see_text because the minimum is 3.0 cumulative OR last 60 hours. Otherwise matches existing record.
+
+### Texas A&M University-Victoria (formerly University of Houston-Victoria): Nursing (RN to BSN), B.S.N. - RN FastTrack Option and Concurrent Enrollment Option (`uhv-rnbsn`)
+
+Existing record said GPA not confirmed; school now publishes minimum overall GPA 2.5, science GPA 2.5, ADN program GPA 2.0 (FastTrack) and overall/science 2.5 (Concurrent). Existing record listed no prerequisites; school lists statistics, 8 hrs A&P, microbiology, chemistry/physical science, PSYC 2301 and 2314, and 30 hrs Texas Core, to be completed before enrolling in nursing courses. New grade rule: no D/F unless retaken with C or higher; maximum two repeated courses.
+
+### Texas A&M University-Central Texas: Bachelor of Science in Nursing (RN to BSN) (`tamuct-rnbsn`)
+
+Could not verify: catalog.tamuct.edu and tamuct.edu program pages returned HTTP 403 to WebFetch (bot protection, not bypassed). All fields not_published. Existing record was built from search excerpts only and remains unverified.
+
+## Research of 2026-12-04
+
+### Texas Tech University Health Sciences Center — School of Nursing: Traditional Bachelor of Science in Nursing (`ttuhsc-bsn`)
+
+Course list now itemized with TCCNS codes (19 non-nursing prerequisites incl. Texas Core, statistics, nutrition, psychology, lifespan, Intro to Nursing HUSC 3221, and Communication in Nursing or Medical Terminology). GPA 3.0 cumulative/science confirmed as preferred, not required. Otherwise consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: Second Degree BSN (`ttuhsc-absn`)
+
+Prerequisite list itemized (55 credits with TCCNS codes; unlike the traditional BSN it does not list Intro to Nursing or Communication in Nursing). Cumulative and science GPA minimum 2.5 confirmed. No deadline changes.
+
+### Texas Tech University Health Sciences Center — School of Nursing: Veteran to BSN (VBSN) (`ttuhsc-bsn-veteran`)
+
+Selection confirmed as competitive ranking using a point system (sheet not published). Prerequisite table lists 59 hours though text says 60. Otherwise consistent.
+
+### Texas Tech University Health Sciences Center — School of Nursing: RN to BSN (`ttuhsc-rnbsn`)
+
+Prerequisite list itemized (54 hours: English, statistics, A&P I/II, microbiology, Texas Core, psychology, lifespan, nutrition, 6 hours electives). No chemistry or pathophysiology listed for RN-BSN.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Family Nurse Practitioner (`ttuhsc-fnp`)
+
+None material; existing record matches (3.0 GPA, C in research and statistics, Fall Nov 1-Feb 15 / Spring May 1-Aug 1). The one-year RN-experience rule appears under a mislabeled 'MSN ACPNP Track Specific' heading.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Adult-Gerontology Acute Care Nurse Practitioner (`ttuhsc-agacnp`)
+
+None material; page and degree-plan footnote word the experience rule slightly differently (ICU/flight/ED vs acute care/ICU/ER within 5 years).
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Pediatric Primary Care Nurse Practitioner (`ttuhsc-pnp`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Pediatric Acute Care Nurse Practitioner (`ttuhsc-pnp-acute`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Nurse Midwifery (`ttuhsc-cnm`)
+
+None; consistent with existing record.
+
+### Texas Tech University Health Sciences Center — School of Nursing: MSN Psychiatric Mental Health Nurse Practitioner (`ttuhsc-pmhnp`)
+
+None; consistent with existing record (spring-only, May 1 - Aug 1).
+
+### Texas Tech University Health Sciences Center — School of Nursing: BSN to DNP Family Nurse Practitioner (`ttuhsc-fnp-dnp`)
+
+None; consistent with existing record (3.0 preferred, 2 years RN experience, Sep 1 - Jan 15).
+
+### Texas Tech University Health Sciences Center — School of Nursing: BSN to DNP Psychiatric Mental Health Nurse Practitioner (`ttuhsc-pmhnp-dnp`)
+
+None; page still lists 3.0 as both minimum and preferred (conflict persists).
+
+### Texas Tech University Health Sciences Center El Paso (Texas Tech Health El Paso) — Gayle Greve Hunt School of Nursing: Accelerated B.S.N. (`ttuhsc-el-paso-bsn`)
+
+No substantive change. Prerequisite list now also includes the Language/Philosophy/Culture and Visual/Performing Arts core electives (55 hours total). In-progress courses are counted as a C for review.
+
+### Texas Tech University Health Sciences Center El Paso (Texas Tech Health El Paso) — Gayle Greve Hunt School of Nursing: R.N. to B.S.N. (`ttuhsc-el-paso-rnbsn`)
+
+No change to GPA, deadlines or fees. Prerequisite course list (52 hours) now captured; existing record listed none.
+
+### Texas A&M University College of Nursing: Traditional BSN (`texas-am-bsn`)
+
+No substantive change. Page now states that two prerequisite course failures in the past five years make an applicant ineligible, and lists Kira Talent assessments; GOVT 2305/2306 are explicit prerequisites. Note the page lists 25 hours of nursing science courses while saying 12 of them must be done by the deadline.
+
+### Texas A&M University College of Nursing: Second-Degree BSN (`texas-am-absn`)
+
+Prerequisite table now includes "Zoology, Biology, Physics or Chemistry II" (BIOL 1413, BIOL 1406/1407, PHYS 1401/1402, or CHEM 1412), GOVT 2305/2306 and core courses (59 hours), not in the existing record. Chemistry code is CHEM 1405/1105 or 1411. New: two prerequisite failures in five years makes an applicant ineligible. The page no longer says letters of recommendation are not accepted.
+
+### Texas A&M University College of Nursing: RN-BSN (`texas-am-rnbsn`)
+
+Prerequisite course list now captured (existing record listed none). New: two prerequisite failures in five years makes an applicant ineligible; Kira Talent assessment for invited applicants.
+
+### Texas A&M University-Corpus Christi College of Nursing and Health Sciences: Bachelor of Science in Nursing (pre-licensure; Traditional and eLine tracks) (`tamucc-bsn`)
+
+Prerequisite list now captured from the course-sequencing PDF (existing record had none). For Fall 2027, TEAS is effectively the exam (HESI only if dated before Sept 1, 2026); minimums unchanged.
+
+### Texas A&M University-Corpus Christi College of Nursing and Health Sciences: Family Nurse Practitioner, MSN (`tamucc-fnp`)
+
+GPA now sourced from the MSN Student Handbook (last updated July 2026) rather than search excerpts: 3.00 with conditional admission below that by waiver; university graduate minimum last-60-hour GPA 2.5. Handbook confirms a 10-panel drug screen upon admission, while the program page still says five-panel.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: Bachelor of Science in Nursing (`tamiu-bsn`)
+
+Handbook admission policy (effective 05/16/2024) states HESI A2 minimums of 75 (A&P, overall, Reading) and a two-attempts-per-cycle limit; the existing record says no minimum (the bsn.shtml page still lists none). New: Pathophysiology within 5 years of admission; repeated science courses are averaged. Prerequisite list now captured.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: RN to BSN Online (`tamiu-rnbsn`)
+
+Nutrition (NURS 2320) and Pathophysiology (NURS 2321) before admission now listed from the catalog degree plan; existing record listed no prerequisites.
+
+### Texas A&M International University, Dr. F. M. Canseco School of Nursing: Master of Science in Nursing - Family Nurse Practitioner (MSN-FNP) (`tamiu-fnp`)
+
+Online FNP page now shows a dated deadline (Spring I 2027: 12/1/26, passed). Requirements otherwise unchanged.
+
+### Texas A&M University-Texarkana: Traditional BSN (`tamut-bsn`)
+
+Existing record notes a possible HESI A2 (from a search summary); the current admissions page and the 11/2026 handbook list no entrance exam (the old traditional-bsn admissions URL that mentioned HESI now returns 404). New detail: max 2 attempts per prerequisite within the last 5 years; faculty interview required; handbook says decisions use an approved (unpublished) rubric.
+
+### Texas A&M University-Texarkana: A.D.N. to B.S.N. (RN-BSN) (`tamut-rnbsn`)
+
+GPA now known: minimum 2.0 (handbook, revised 11/2026); existing record had no GPA.
+
+### East Texas A&M University School of Nursing: Nursing (BSN) (`east-texas-am-bsn`)
+
+Stats code shown as "MATH 1342, 453"; lifespan also accepts PSY 322; nutrition also accepts HHPH 331. GPA wording is ambiguous ("an overall GPA of 3.0") rather than clearly a prerequisite GPA as the existing record states. Otherwise matches.
+
+### Prairie View A&M University College of Nursing: Generic BSN (`prairie-view-bsn`)
+
+Current requirements page (updated Sept 2026) replaces the 2022 sheet: TEAS Science minimum is now 55% (2022 sheet: 54%); TEAS valid 2 years and highest section score across 2 attempts is accepted; NursingCAS fee $65 (old record: $60 processing fee). The 5-year science / 10-year support-course time limits now appear only in the FAQ and the 2022 sheet, not on the current requirements page. Seats ~75/semester newly found.
+
+### Prairie View A&M University College of Nursing: LVN-BSN (`prairie-view-bsn-lvn-bridge`)
+
+Existing record had no prerequisite rows; current pages say LVN-BSN applicants meet the same lower-division prerequisites as generic BSN. TEAS Science minimum now 55%. Seats ~20/semester newly found. Advanced-placement hours (NLN exams) not confirmed on current pages.
+
+### Prairie View A&M University College of Nursing: Online RN-BSN (`prairie-view-rnbsn`)
+
+GPA 2.75 now confirmed on the current requirements page (existing record flagged a 2.75 vs 3.0 conflict; 3.0 came from the old 2022 sheet). Seats ~15 newly found.
+
+### Prairie View A&M University College of Nursing: Family Nurse Practitioner, MSN (`prairie-view-fnp`)
+
+Graduate deadlines found (Fall May 1, Spring Oct 1, Summer Mar 1); existing record had none. GPA could not be verified: the FNP admission criteria are only in catalog.pvamu.edu, which refused connections, so the existing GPA text (3.0 regular / 2.75 last 60 hours conditional) rests on search excerpts only.
+
+### Tarleton State University College of Nursing: Traditional BSN (`tarleton-bsn`)
+
+Prerequisite list added (existing record had none): taken from the 2026-2027 Traditional BSN advising guide (updated 9/3/2026), which marks all listed pre-nursing courses, including the whole Texas core, as nursing prerequisites. GPA/HESI/attempt rules unchanged. A separate 2026-2027 "Traditional BSN - Fort Worth" advising guide exists, which supports a Fort Worth offering (the criteria page itself gives only the Stephenville address).
+
+### Tarleton State University College of Nursing: LVN-BSN Track (`tarleton-bsn-lvn-bridge`)
+
+Prerequisite list added from the 2026-2027 LVN to BSN advising guide (updated 9/3/2026). Note: that guide says "Degree Offered: Waco and Fort Worth", while the existing record called the Waco site superseded and lists the track as hybrid at North Central Texas clinical sites - location needs checking.
+
+### Tarleton State University College of Nursing: RN-BSN Track (`tarleton-rnbsn`)
+
+Existing record had no GPA or prerequisites: criteria page sets a 2.5 GPA on general education courses and on ADN nursing core courses, and requires a basic statistics course (C or better).
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Pre-Licensure Nursing to BSN (Basic and Transfer Students) (`wtamu-bsn`)
+
+Conflict between sources: the 2026-2027 Pre-Nursing degree checklist (5/27/2026) lists HSCI 2330 Health Promotion, NURS 3304, NURS 3310 and NURS 3350/3350L, and CHEM 1305 or 1411; the program page lists NURS 2330, NURS 2350 (or 3350 in Step 3), NURS 3304, NURS 3310 and CHEM 1405 or 1411. Existing record used the program-page version (CHEM 1405, NURS 2330/2350); this record follows the newer checklist. Existing record omitted the speech (COMM) requirement and NURS 3304/3310 as prerequisites.
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Pre-Licensure Nursing to BSN — LVN track (`wtamu-bsn-lvn-bridge`)
+
+Same prerequisite conflict as the basic track (checklist vs program page). The 2026-2027 checklist says LVNs receive credit for NURS 3350 (the program page says NURS 2350 in one place, 3350 in another; existing record says 2350).
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Family Nurse Practitioner (FNP) MSN (`wtamu-fnp`)
+
+GPA wording differs slightly: program page states 3.0 on the last 60 hours; Graduate School page says overall undergraduate GPA 3.0 with no grade below C in last 60 hours - recorded as see_text.
+
+### West Texas A&M University, Laura and Joe Street School of Nursing: Psychiatric Mental Health Nurse Practitioner (MSN) (`wtamu-pmhnp`)
+
+GPA wording differs slightly between program page (3.0 on last 60 hours) and Graduate School page (overall undergraduate 3.0, no grade below C in last 60 hours) - recorded as see_text.
+
+### UNT Health Fort Worth College of Nursing (University of North Texas Health Science Center): RN to BSN (`unthsc-rnbsn`)
+
+PROGRAM CLOSED TO APPLICANTS: program page now says "This degree program is no longer accepting applications" (no date or reason); not listed on the College of Nursing programs page or the deadlines page. Prerequisite list now includes Chemistry (3 SCH) and no statistics (search excerpts show an older list with statistics instead of chemistry).
+
+### Texas Woman's University College of Nursing: Bachelor of Science in Nursing (BSN) (`twu-bsn`)
+
+TEAS minimum is now confirmed on TWU's own TEAS page and advising page: 64% in every section in the same attempt, max 2 attempts per cycle, scores valid 12 months (existing record treated 64 as an unverified search excerpt). Prerequisite list adds codes and the full lower-division list (English, General Psychology, History, Government needed before starting). Advising page also says a 3.0 cumulative GPA is required, while the BSN page says only the prerequisite GPA counts.
+
+### Texas Woman's University College of Nursing: RN-BSN Program (`twu-rnbsn`)
+
+Prerequisite list expanded (nutrition, developmental psychology, statistics, with codes). Deadline conflict: TWU advising page lists Apr 1/Aug 1/Feb 1 deadlines vs program page priority dates Jul 1/Nov 1/Mar 15 (existing record).
+
+### Sul Ross State University Department of Nursing: Bachelor of Science in Nursing (BSN) (`sul-ross-bsn`)
+
+Existing record had no admission data. Now: cumulative GPA 2.5, "B" average in science courses, TEAS required, interviews; past cohorts were Summer (Jan 31 deadline) and Spring 2026 (Dec 1, 2025 deadline). Prerequisite courses not listed on any readable page: catalog.sulross.edu returned 403 (not bypassed), and the BSN admission requirements PDF (rev. 01.09.24) returned 404. sulross.edu/nursing/ shows only an event page. Applicants must be admitted to Sul Ross first; apply by sending the departmental application to the nursing department. Texas BON roster shows CONDITIONAL approval (existing record). Science "B" average recorded as see_text rather than 3.0.
+
+### Sul Ross State University Department of Nursing: RN to BSN Completion Program (`sul-ross-rnbsn`)
+
+Existing record said requirements not stated; the RN to BSN requirements PDF (rev. 5/23/25) gives cumulative GPA 2.5 and an unencumbered RN license (Texas or compact), or enrollment in an ADN program for dual-enrollment conditional acceptance.
+
+### Sam Houston State University School of Nursing: Pre-Nursing to BSN (Pre-Licensure BSN) (`sam-houston-bsn`)
+
+Deadline conflict resolved: the current SHSU application page says Fall entry deadline Apr 1 (not Feb 1). Added: TEAS has no attempt limit (1 profile uploaded); attending an information session is required; Texas core must be complete before starting (from Fall 2025 application).
+
+### Sam Houston State University School of Nursing: Online Registered Nurse to BSN (RN-BSN) (`sam-houston-rnbsn`)
+
+Prerequisite courses (BIOL 2403/2404/2420, CHEM 1406, MATH 1314/1342, FACS 2362, PSYC 1301/3374) are required to graduate, not to start (conditional students finish them within 1 year), so the list is left empty.
+
+### Lamar University JoAnne Gay Dishman School of Nursing: RN to BSN Online (RN-BSN Articulation Track) (`lamar-university-rnbsn`)
+
+Department page adds: applicants "must live in Texas at the time of application and admission." Conditional GPA band conflict persists (2.0-2.49 vs 2.4-2.49).
+
+### Texas State University St. David's School of Nursing: Bachelor of Science in Nursing (Traditional BSN) (`texas-state-bsn`)
+
+Full prerequisite list now confirmed (13 courses incl. MATH 1315, HIST 1310/1320, POSI 2310/2320, PSY 1300, HDFS 1351/PSY 3300, NUTR 2360) with C minimums. Added TEAS attempt rule (first two attempts, 30 days apart) and recommended attempt limits (8 total, 2 per science).
+
+### Texas State University St. David's School of Nursing: MSN - Family Nurse Practitioner (FNP) (Accelerated Online) (`texas-state-fnp`)
+
+Statistics wording conflict: online page now says "college course in statistics" (C or higher); Graduate College page still says upper-division statistics. Existing record says upper-division.
+
+### Texas State University St. David's School of Nursing: Psychiatric Mental Health Nurse Practitioner (M.S.N.) (Accelerated Online) (`texas-state-pmhnp`)
+
+Statistics wording conflict: online page now says "college course in statistics" (C or higher); Graduate College page still says upper-division statistics. Existing record says upper-division.
+
+### Midwestern State University Wilson School of Nursing: BSN Pre-licensure (`midwestern-state-bsn`)
+
+No substantive change. Clarification: the page sets no explicit minimum grade for the 4 science prerequisites (only repeat/averaging rules), so science min_grade is see_text rather than C.
+
+### Angelo State University Department of Nursing: Generic B.S.N. (`angelo-state-bsn`)
+
+None for Fall 2027. Confirmed Spring 2028 changes: at least 3 of 5 required sciences complete by the deadline (Pathophysiology completion earns additional consideration), a CNA course (certification not required) and a medical terminology course or certificate.
+
+### University of Houston Andy and Barbara Gessner College of Nursing: Traditional BSN (`uh-bsn`)
+
+Fall application window is now Feb 1 - Mar 1 (existing record says Dec 1 - Feb 1). TEAS: school says no specific score required, 80+ in each content area encouraged.
+
+### University of Houston Andy and Barbara Gessner College of Nursing: Second Degree BSN (`uh-absn`)
+
+Science GPA 3.0 is 'expected'/'encouraged to be competitive', not a stated minimum, so gpa_science_min is not_published. Psychology clarified as PSYC 2301 and PSYC 2314 (6 SCH).
+
+### Baylor University Louise Herrington School of Nursing: Traditional BSN Track (`baylor-bsn`)
+
+Existing record had no prerequisites and no deadline; now 19 course rows (C minimum), deadlines Jan 15 (fall, Baylor pre-nursing) and July 15 (spring, transfer/second-degree). Transfer page says transfer students start only in January (no fall start). Selection set to competitive with priority for students with two full semesters in residence at Baylor.
+
+### Baylor University Louise Herrington School of Nursing: FastBacc BSN (`baylor-absn`)
+
+Existing record had no prerequisites and no deadline; now 16 course rows (52 hours; 33 incl. 2 of 4 sciences to apply), deadline Jan 15, 2027, and a faculty interview is required.
+
+### Baylor University Louise Herrington School of Nursing: Distance Accelerated BSN (Accelerated BSN Online) (`baylor-absn-2`)
+
+Overall cumulative GPA 2.75 added (from the all-applicant admission policies page); previously only prerequisite 3.0 and science 2.75. Otherwise consistent.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Family Nurse Practitioner (BSN-DNP) (`baylor-fnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Adult-Gerontology Acute Care Nurse Practitioner (BSN-DNP) (`baylor-agacnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Pediatric Nurse Practitioner (Primary Care, or dual Primary/Acute Care) (`baylor-pnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Neonatal Nurse Practitioner (BSN-DNP) (`baylor-nnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start August 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Psychiatric Mental Health Nurse Practitioner (BSN-DNP) (`baylor-pmhnp`)
+
+Nov 30 deadline for Spring 2027 has passed; page banner now shows next start May 2027 with no new deadline.
+
+### Baylor University Louise Herrington School of Nursing: Doctor of Nursing Practice - Nurse-Midwifery (BSN-DNP) (`baylor-cnm`)
+
+Experience requirement now reads labor and delivery specifically (existing record also listed mother-baby and outpatient OB/GYN). Nov 30 deadline for Spring 2027 has passed; page banner now shows next start August 2027 with no new deadline. Accepted-state list is 10 states incl. Texas.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Traditional BSN (`tcu-bsn`)
+
+Adds the TCU Transfer Checklist (Revised 8/22) minimums: 2.5 cumulative GPA and TEAS 58.7% in each of 4 subject areas. The current admission page only recommends a TEAS level (Proficient or above), so the two TCU pages differ on the TEAS minimum. Existing record's '2.5 preferred' is not worded that way on the site.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Accelerated BSN (`tcu-absn`)
+
+Start-date conflict on TCU's own pages: the ABSN page now says "21 months (61 credit hours), starting in August with summer-term courses", while the admission page and transfer checklist say prerequisites are due before the June start for accelerated applicants. Existing record did not mention program length.
+
+### Texas Christian University Harris College of Nursing & Health Sciences: Doctor of Nurse Anesthesia Practice (BSN to DNAP), TCU School of Nurse Anesthesia (`tcu-crna`)
+
+Requirements PDF (Rev. 3/10/2026) adds a Kira Talent Assessment (video questions plus short essay), Shadow Verification Form and Work History Verification Form, and gives the exact deadline May 15. Otherwise matches the existing record.
+
+### Houston Christian University Linda R. Dunham School of Nursing: Bachelor of Science in Nursing (BSN) (`hcu-bsn`)
+
+Adds minimum grade C (2026-27 catalog), statistics (PSYC 2301), Human Growth & Development, speech, humanities, history and government prerequisites, and exam validity (3 years) and 14-day retest rule. Existing record's prerequisite min_grade was null. Ranking criteria now quoted from catalog (existing record said no ranking described).
+
+### Houston Christian University Linda R. Dunham School of Nursing: RN to BSN to MSN, Online (BSN-only exit available) (`hcu-rnbsn`)
+
+GPA 2.75 now found in the 2026-27 catalog (existing record had none). Catalog lists the prerequisite requirement only generically.
+
+### Baylor College of Medicine: Doctor of Nursing Practice Program - Nurse Anesthesia (BSN-DNP) (`bcm-crna`)
+
+Adds the Jan 15 application opening date and the FAQ statement that prerequisites have no time limit. Otherwise matches the existing record.
+
+### Texas Wesleyan University: Doctor of Nurse Anesthesia Practice (entry-level DNAP) (`texas-wesleyan-crna`)
+
+Could not verify: every txwes.edu page tried (ednap/how-to-apply, ednap overview, academics nurse-anesthesia page, entry-level-dnap) returned HTTP 403 to WebFetch; the smartcatalogiq catalog URLs returned 404. Fields left not_published because no school page could be read. The existing record (chemistry and college algebra with B or higher, chemistry within 3 years of start; GRE; 3.0 GPA; 1 year ICU; CCRN; Nov 1 deadline) could not be re-checked and should not be used in the qualifier tool until verified. Search excerpts mention the Nov 1 deadline only for an older (fall 2024) cohort.
+
+### Texas Wesleyan University: Master of Science in Nursing - Family Nurse Practitioner (MSN-FNP) (`texas-wesleyan-fnp`)
+
+Deadline now published (existing record had none): April 13, 2027 for a May 24, 2027 start. GPA wording on admissions page is 'upper division nursing courses' (same 3.0/2.8 as before). No GRE confirmed.
+
+### Texas Wesleyan University: Doctor of Nursing Practice - Family Nurse Practitioner (DNP-FNP) (`texas-wesleyan-fnp-dnp`)
+
+Deadline now published (existing record said none): April 13, 2027 for a May 24, 2027 start. Selection now known: virtual interview after applying. 'By when' for statistics/research read as 'completed' before admission.
+
+### Lubbock Christian University: MSN Family Nurse Practitioner (`lcu-fnp`)
+
+GPA field set to see_text because the minimum is 3.0 cumulative OR last 60 hours. Otherwise matches existing record.
+
+### Texas A&M University-Victoria (formerly University of Houston-Victoria): Nursing (RN to BSN), B.S.N. - RN FastTrack Option and Concurrent Enrollment Option (`uhv-rnbsn`)
+
+Existing record said GPA not confirmed; school now publishes minimum overall GPA 2.5, science GPA 2.5, ADN program GPA 2.0 (FastTrack) and overall/science 2.5 (Concurrent). Existing record listed no prerequisites; school lists statistics, 8 hrs A&P, microbiology, chemistry/physical science, PSYC 2301 and 2314, and 30 hrs Texas Core, to be completed before enrolling in nursing courses. New grade rule: no D/F unless retaken with C or higher; maximum two repeated courses. Orchestrator spot check: English Composition rows and the BIOL/CHEM/MATH course codes came from the Concurrent Enrollment page, not the RN FastTrack page, so they were removed.
+
+### Texas A&M University-Central Texas: Bachelor of Science in Nursing (RN to BSN) (`tamuct-rnbsn`)
+
+Could not verify: catalog.tamuct.edu and tamuct.edu program pages returned HTTP 403 to WebFetch (bot protection, not bypassed). All fields not_published. Existing record was built from search excerpts only and remains unverified.
+
