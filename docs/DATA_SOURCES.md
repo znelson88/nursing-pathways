@@ -2325,3 +2325,46 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   33%), Century (HSRT validity, LPN track term), Minnesota North (course codes), Augsburg FNP (experience "required" vs "highly
   recommended"), Metro State RN-BSN (Minnesota vs US license), St. Cloud State BSN (deadline typo "2207"), RCTC (a search excerpt
   mentioned TEAS and a coming change the live page doesn't show).
+
+## Structured admissions: Iowa (added 2026-12-05)
+
+- **What:** `IA.admissions` in data/schools/ia.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 86 programs at 37 schools re-read on the schools' own sites in one wave (8 research agents).
+  Differences per program: docs/admissions-review/ia.md.
+- **Filled:** 78 of 86. Eight placeholders: NIACC ADN and LPN bridge (the program page loads its content by script; catalog.niacc.edu
+  and the ADN handbook PDF returned 403); Indian Hills ADN (catalog.indianhills.edu 403 and the nursing page 404, so the prerequisite
+  list could not be read; the 2026-27 criteria PDF still shows GPA 3.00 and TEAS 60); Purdue Global ASN and LPN-to-ASN (catalog
+  refused connections; admission rules only in search excerpts); Dordt BSN and MSN-FNP (every dordt.edu page 403, catalog host
+  certificate error); Graceland BSN (Lamoni) (no Lamoni-specific admission criteria published; the catalog's general section appears
+  to describe the Independence, MO program). Also blocked but worked around: catalog.witcc.edu, Kirkwood and EICC catalogs,
+  catalog.uni.edu (refused), catalog.drake.edu, catalog.sau.edu (403; St. Ambrose read from its 2025-26 PDF catalog),
+  catalog.mtmercy.edu (refused), catalog.morningside.edu (403).
+- **Notable details:** Kirkwood ADN now uses a holistic review with a 2.75 prerequisite GPA and at most two attempts per prerequisite
+  in 5 years (W counts); Kirkwood's LPN transfer now needs LPN work within a year, a resume and two references. DMACC ADN: TEAS
+  adjusted total 55% in person, B in A&P I/II and Developmental Psychology, standby list. Indian Hills dropped ACT/SAT/Accuplacer
+  from Fall 2025 (TEAS 3 attempts in 12 months). University of Iowa NP tracks: no GRE; the three-year FNP needs a year of RN
+  experience; MSN Entry into Practice takes 40 students and is taking Spring 2028 applications. Allen College publishes core-course
+  and cumulative GPA pairs (BSN 2.9/2.7, hybrid and ABSN 3.0/2.8) and allows one repeat of each natural science. Dubuque publishes a
+  21-point rubric used when applicants exceed 32 seats. Grand View added a "Holistic Admission+" route for TEAS Basic scores.
+  Briar Cliff caps the BSN at 32 students (waiting list for the rest).
+- **Review fixes (orchestrator):** eight programs turned into placeholders (above); University of Iowa BSN residency-based ACT/SAT
+  minimums moved from local_priority to notes (they are different minimums, not a priority); repeat-course counting set to see_text
+  where only an attempt limit is published (William Penn, Dubuque, Mount Mercy, Coe, Luther, Briar Cliff BSN); deadline years the
+  schools don't print removed (Iowa Lakes, UI Entry into Practice, UI RN-BSN, UI CRNA, UNI ABSN, Mercy ABSN, Dubuque, St. Ambrose,
+  Briar Cliff).
+- **Spot checks:** DMACC ADN (checklist PDF updated 9/25/2026, read as text: no GPA minimum, B in BIO 168/173 and PSY 121, C in
+  ENG 105, math competency by ALEKS 30, MAT 064 C- or MAT 156 C, science recency only recommended, TEAS adjusted total 55%, standby
+  list with fall/spring acceptance windows: match); UNI BSN (3.0 extracted GPA on six courses with holistic review below 3.0, the
+  listed prerequisites with C in microbiology/nutrition/pathophysiology, may apply in the final prerequisite semester, no exam,
+  competitive, Fall 2027 Dec 1 / Jan 5 / Feb 15: match); Mount Mercy FNP-DNP (3.5 cumulative GPA, statistics with C in the last 5
+  years or in the curriculum, no GRE, interview, June 1 with March 1 priority: match).
+- **Flagged for the owner:** no closures. University of Iowa is phasing out standard (post-coursework) BSN admission: last
+  application February 2028, after which entry is by direct admission only. EICC ADN remains on Conditional Approval and Improvement
+  Status and may admit fewer students; Spring 2027 applications are closed. St. Luke's College is now a division of Morningside
+  (acquisition approved Nov 11, 2025) while its program pages still say "plans to join". Drake ABSN's Dec 1 priority date just passed
+  (rolling after). UI CRNA requirements page still says "Summer 2027". Conflicts: UI PMHNP deadline (July 15 vs Jan 10/Feb 1), UI CRNA
+  interview format, Iowa Central spring/fall wording, Iowa Lakes PSY 121 vs PSY 111, William Penn TEAS attempts (3 vs 5) and
+  prerequisite list, Clarke 30-hour course wording, Mercy ABSN credits (65 vs 68) and anatomy recency wording, St. Luke's ASN start
+  term and ABSN ACT rule, Graceland MSN selection (first-come vs evaluated), Grand View prerequisite list, St. Ambrose online vs
+  in-person prerequisite lists, Briar Cliff RN-BSN composition course, Northwestern CNA timing, Purdue Global ASN locations, Kirkwood
+  prerequisite list (map vs handbook), EICC site-visit date, Hawkeye course-sequence page still for Fall 2026.
