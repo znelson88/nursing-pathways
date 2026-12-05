@@ -2368,3 +2368,50 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   term and ABSN ACT rule, Graceland MSN selection (first-come vs evaluated), Grand View prerequisite list, St. Ambrose online vs
   in-person prerequisite lists, Briar Cliff RN-BSN composition course, Northwestern CNA timing, Purdue Global ASN locations, Kirkwood
   prerequisite list (map vs handbook), EICC site-visit date, Hawkeye course-sequence page still for Fall 2026.
+
+## Structured admissions: Arkansas (added 2026-12-05)
+
+- **What:** `AR.admissions` in data/schools/ar.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 94 programs at 36 schools re-read on the schools' own sites in one wave (9 research agents).
+  Differences per program: docs/admissions-review/ar.md.
+- **Filled:** 75 of 94. Nineteen placeholders: Ozarka ADN (no GPA, exam, selection or prerequisite list on the program page; the
+  2026-27 catalog PDF was too large to read); ASU Three Rivers ADN (pages return only their title, no catalog or packet found);
+  National Park College ADN and LPN-to-RN (catalog.np.edu 403; course lists only there); UA North Arkansas ADN and LPN bridge
+  (catalog.northark.edu 403; the packet doesn't name the prerequisite courses); UA Fort Smith BSN and ABSN (catalog.uafs.edu 403;
+  course lists only in the degree plans); Arkansas Tech BSN, LPN-to-BSN and RN-to-BSN (catalog.atu.edu 403); Southern Arkansas BSN
+  (catalog.saumag.edu 403; Nursing Science Core Course list only there); Henderson State RN-to-BSN and FNP (prerequisites mentioned
+  but not named); UA Pine Bluff RN-to-BSN (only a 2023-24 handbook posted, catalog 403, transparency PDF 404); John Brown BSN (every
+  catalog.jbu.edu page 403); Harding licensed-nurse track (individualized plan, no published criteria, catalog 403); UA Little Rock
+  RN-to-BSN (12 hours of general education required but not named); UA Monticello RN-to-BSN (nine hours may be outstanding but the
+  courses aren't named; catalog 403). Also blocked but worked around: obu.edu HTML pages (Ouachita read from its 2026-27 catalog
+  PDF), catalog.harding.edu (Harding read from its 2026-27 nursing handbook), catalog.uamont.edu, South Arkansas College pages
+  (script-built; read from its 2026-27 catalog PDF).
+- **Notable details:** A-State BSN publishes its last cycles (Spring 2027: 188 applications, 70 admitted; admitted GPAs about 3.8)
+  and counts every attempt in the prerequisite GPA. UAMS BSN: TEAS 60% within 2 years, waived with a bachelor's degree, a 3.4 GPA or
+  an RN license; only the last grade of a repeated course counts. UAMS nurse anesthesia now starts in summer (May 2028). UAFS ABSN
+  (2.50 GPA, 65 prerequisite hours, no course attempted more than twice) is now described on the health-sciences admission page.
+  Arkansas Northeastern's 2026-27 guidelines make TEAS the only accepted exam (ranking 75% TEAS, 25% GPA). ASU-Mountain Home uses a
+  published points rubric plus a required interview (HESI A2 75% recommended, not required). University of Arkansas BSN requires
+  TEAS (4 attempts in 12 months) and Casper; its LPN-BSN and RN-BSN take residents of AR, AL, KS, MO and TX only.
+- **Review fixes (orchestrator):** nineteen programs turned into placeholders (above); Baptist Health College Little Rock GPA "no minimum" (3 programs) set to
+  see_text (the GPA fields take a number, not_published or see_text); Harding BSN repeat rule set to see_text (twice vs three times);
+  deadline years the schools don't print removed (A-State BSN, UAMS MNSc NP tracks, ASU-Mountain Home).
+- **Spot checks:** ASU-Mountain Home ADN (2026-27 Nursing Handbook, read as text: 2.5 cumulative GPA, C or better, HESI A2 at most
+  twice a year and within one year, 75% only recommended, required interview, March 1 for an August start: match, except the
+  handbook also lists English Composition II, now added with a note that the catalog list omits it); A-State BSN (3.0 cumulative
+  and prerequisite GPA, Comp I/II, College Algebra, A&P I, one of psychology/sociology, one of A&P II/microbiology/chemistry, one of
+  history/government, all attempts count, ranked on GPAs, 60-80 seats a term: match; deadline years removed); UAMS MNSc FNP (2.85
+  regular / 2.5-2.84 conditional, health assessment and statistics, no GRE/MAT, ranked on last-60-hour GPA, only the last grade of a
+  repeat counts, Arkansas preference, Oct 1-Mar 1 and Jun 1-Sep 1: match; years removed).
+- **Flagged for the owner:** no programs removed. UA Pine Bluff's pre-licensure BSN closed to new admissions May 1, 2026 (already
+  excluded from the site) and its RN-to-BSN posts nothing current. UA Rich Mountain's traditional RN program is still "pending final
+  approval" and its Class of 2028 deadline (Oct 1, 2026) has passed. University of Arkansas DNP Adult-Gerontology Acute Care
+  concentration is not accepting new students. Only passed or old cycles posted: East Arkansas CC (2025-26 packets only), ARNEC
+  (Class of 2027 dates only), Henderson State BSN (2026 cycle only), A-State nurse anesthesia (Jan 1-Sep 15, 2026 window), UAMS
+  nurse-midwifery (Sep 1, 2026), UA Cossatot (page still says summer 2024), Philander Smith FAQ (still Fall 2026). UACCB's
+  prerequisite list is "pending final approval from ACEN". Harding BSN no longer shows a HESI minimum (the old "70" came from a
+  catalog search excerpt). Conflicts: UAFS ADN GPA and TEAS (2.0/58.6% vs 2.5/60%) and fall deadline (Apr 29 vs May 29), A-State
+  paramedic bridge GPA (2.0 vs 2.5), NWACC NLN exam minimums, Jefferson Regional ACT use and TEAS reading score, SAU repeat limit
+  (two vs three attempts), UA Little Rock bridge repeat rule (latest vs highest), Arkansas Tech LPN-BSN admission term, UAMS DNP
+  January cohort and CRNA application windows, University of Arkansas BSN windows and LPN-BSN course list, Harding repeat rule and
+  MEPN recency, ASU-Mountain Home handbook vs catalog (Comp II, age 17 vs 18), UA Northark bridge start term.
