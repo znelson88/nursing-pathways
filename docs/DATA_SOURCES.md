@@ -2277,3 +2277,51 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   after its deadline; UH RN-BSN ADN completion date; Lamar RN-BSN conditional GPA band; Texas State FNP/PMHNP statistics level
   and fall deadline; Prairie View FAQ still names HESI A2.
 - Waves 1 and 2 details are in the docs/STATE_QUEUE.md Texas row (and the per-program review file).
+
+## Structured admissions: Minnesota (added 2026-12-05)
+
+- **What:** `MN.admissions` in data/schools/mn.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 104 programs at 46 schools re-read on the schools' own sites in one wave (10 research agents).
+  Differences per program: docs/admissions-review/mn.md.
+- **Filled:** 96 of 104. Eight placeholders: Central Lakes College ADN and LPN bridge (www.clcmn.edu showed a default hosting page
+  and every nursing page returned 404; the only reachable catalog plan looked out of date); St. Catherine University BSN, adult BSN
+  and RN-BSN (catalog.stkate.edu refused connections and the Box admission PDFs came back empty); St. Scholastica traditional BSN
+  (catalog.css.edu 403; the course list was visible only in a search excerpt); Inver Hills LPN/Paramedic mobility track (information
+  link missing, catalog.inverhills.edu 403); St. Cloud State RN-to-BS (prerequisites only in the University Catalog, handbook PDF
+  unreadable). Also blocked but worked around: blc.edu HTML pages (403; Bethany read from its catalog and checklist PDFs),
+  catalog.bethel.edu and catalog.csp.edu (refused connections; Bethel read from its catalog PDF, CSP's minimum prerequisite grade is
+  not_published), catalog.stolaf.edu (refused; St. Olaf read from its planning sheet).
+- **Notable details:** Normandale now publishes a 2.75 prerequisite GPA and C (not C-) minimum, 48 seats from over 250 applications.
+  Minnesota State Mankato's Fall 2027 rules: 3.0 cumulative GPA, TEAS 60% (valid one year), two-stage ranking (GPA/TEAS for the top
+  50, then GPA/TEAS/video for 22 more), core courses repeatable once. UMN BSN 3.0 cumulative and prerequisite GPA; UMN Master of
+  Nursing now states a 3.0 degree GPA and no GRE or interview; every UMN DNP specialty now states a 3.0 GPA and its RN-experience
+  rule (nurse anesthesia: 24 months critical care). Bethel BSN lists 13 prerequisites, 2.75 GPA and TEAS "proficient" (old record
+  had none); Gustavus lists eight prerequisites and a 2.85 holistic-pathway GPA. CSP ABSN TEAS minimums 65 overall, Reading 70, Math
+  64, English 60, Science 46. Lake Superior ranks by TEAS/10 plus pre-program GPA. Anoka-Ramsey, Century, Ridgewater and North
+  Hennepin publish holistic weightings. Herzing's listed courses are program courses, not admission prerequisites (admission is by
+  GPA/TEAS tiers). Inver Hills drops work/volunteer credit from Fall 2027 and accepts only the HSRT from Fall 2028.
+- **Review fixes (orchestrator):** eight programs turned into placeholders (above); deadline years removed where the school prints
+  none (Minnesota West, Northland, RCTC, SCTCC, South Central ADN and LPN bridge, Century and Minneapolis spring starts, Herzing
+  start date); seats for MSUM and St. Cloud State BSN moved to notes (published per semester or without a period); repeat-course
+  counting set to see_text where only an attempt limit is published (CSP BSN and ABSN, Crown); CSP ABSN TEAS validity set to
+  see_text ("within a year prior").
+- **Spot checks:** Normandale ADN (Quick Guide PDF text and apply page: four prerequisites with alternates, C or higher with C- not
+  accepted, 2.75 prerequisite GPA, TEAS required with no minimum, holistic 40/30/30, Fall 2027 window Mar 1 - Apr 15, 2027, 48
+  seats / 250+ applications: match); Minnesota State Mankato BSN (3.0 GPA, six core courses with C before applying and six support
+  courses before starting, TEAS 60% valid one year, two-stage ranking, two attempts on BIOL 201/202 and CHEM 111, Nov 15, 2026 -
+  Jan 29, 2027: match; a note added because older sections of the same page say no TEAS minimum and average repeated grades); Mayo
+  Clinic DNAP (3.25 cumulative and science GPA on the most recent 60/30 credits, 30 science credits with anatomy, physiology and
+  chemistry, two years ICU at 0.6 FTE, CCRN, no exam, up to 30 a year, July 1 - Sept 1, 2027: match).
+- **Flagged for the owner:** no closures of listed programs. UMN nurse anesthesia applications are closed for this cycle (dates page
+  July 15, program page Aug 1; next cycle not posted). St. Kate entry-level MSN is not accepting applications until the Spring 2028
+  cycle opens Apr 1, 2027. MSUM RN-BSN Summer 2027 is full (waitlist only). Metro State BSN is closed until its Spring 2028 cycle
+  opens in April 2027. Pine Tech still shows only Fall 2026 dates (it moves to fall and spring cohorts from January 2028). Inver
+  Hills and Dakota County Technical College are merging. Bethany's course directory now lists A&P I/II instead of the catalog's
+  separate anatomy and physiology courses. Central Lakes' website appeared down. Conflicts: Mankato (older page sections), Winona
+  BSN (statistics prerequisite and deadlines between the admission page and FAQ), Bemidji BSN (2.80 vs 2.75 GPA, C vs C-, holistic vs
+  rolling; catalog adds microbiology and a 2.25 GPA), Bemidji RN-BSN (2.3 vs 2.5 GPA), UMN BSN (C vs C- and Feb 1 vs Feb 15 transfer
+  priority), St. Olaf (3.0 vs 2.85 GPA), CSB/SJU FNP deadlines, CSP BSN deadlines (page vs FAQ), Lake Superior (review dates and LPN
+  track start), Ridgewater (Jan 7 vs the Feb 1 window), Northland (Mar 1/Oct 1 vs Feb 28/Sep 30), Anoka-Ramsey (Experiences 35% vs
+  33%), Century (HSRT validity, LPN track term), Minnesota North (course codes), Augsburg FNP (experience "required" vs "highly
+  recommended"), Metro State RN-BSN (Minnesota vs US license), St. Cloud State BSN (deadline typo "2207"), RCTC (a search excerpt
+  mentioned TEAS and a coming change the live page doesn't show).
