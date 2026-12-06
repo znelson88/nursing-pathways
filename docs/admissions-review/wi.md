@@ -32,7 +32,7 @@ The 2026/2027 Program Information Guide now states C or better for General A&P, 
 
 ### Lac Courte Oreilles Ojibwe University: Associate Degree of Nursing (`lco-adn`)
 
-No change in requirements found. The two school pages still conflict on the second prerequisite (EDC 110 on /nursing vs HTH 130 Medical Terminology on /nursing-1) and on accreditation (/nursing: not yet accredited, ACEN candidacy 2022-2024; /nursing-1: ACEN initial accreditation Spring 2024). Packet contact differs too (/nursing: email jgohde@lco.edu; /nursing-1: LCOOU Allied Health Committee, djorczak@lco.edu).
+No change in requirements found. The two school pages still conflict on the second prerequisite (EDC 110 on /nursing vs HTH 130 Medical Terminology on /nursing-1) and on accreditation (/nursing: not yet accredited, ACEN candidacy 2022-2024; /nursing-1: ACEN initial accreditation Spring 2024). Packet contact differs too (/nursing: email; /nursing-1: LCOOU Allied Health Committee,.
 
 ### Lac Courte Oreilles Ojibwe University: LPN to ADN (`lco-adn-lpn-bridge`)
 
