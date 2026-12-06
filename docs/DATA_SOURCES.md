@@ -2464,3 +2464,38 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   intake; Loyola BSN GPA (2.5 vs 3.0), ABSN deadline, CNM experience timing, CRNA interview season; SUNO RN-BSN GPA; FranU FNP
   experience (2 years vs more than 1); Dillard LPN-BSN NUR 214; Tulane prerequisite age (10 vs 7 years); William Carey BIO 260 vs
   BIO 160.
+
+## Structured admissions: Wisconsin (added 2026-12-06)
+
+- **What:** `WI.admissions` in data/schools/wi.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 132 programs at 39 schools re-read on the schools' own sites in two waves (7 + 6 research agents).
+  Differences per program: docs/admissions-review/wi.md (one section per wave).
+- **Filled:** 122 of 132. Ten placeholders, all from wave 1: UW-Madison's 5 DNP tracks (DNP pages return empty, guide.wisc.edu
+  refused connections); Northwood Tech ADN and LPN bridge (pages 403, only 2025-26 sheets readable); UW-Superior RN-BSN (catalog 403);
+  Moraine Park LPN bridge (catalog refused connections); Madison College paramedic bridge (403). Wave 2 (Bellin, Carroll, Carthage,
+  Concordia, Edgewood, Herzing, Lakeland, Maranatha, Marian, Marquette, MSOE, Mount Mary, Viterbo, Wisconsin Lutheran) has no
+  placeholders. Blocked but worked around in wave 2: bulletin.marquette.edu (refused connections; program and graduate pages used),
+  catalog.msoe.edu (403; FAQ and transfer pages used), catalog.wlc.edu (403; program page used, catalog criteria not recorded),
+  Carroll's catalog (403; Carroll BSN records only the first-year direct-admission high school courses, not the college-course
+  criteria for transfer/pre-nursing students), catalog.cuw.edu (refused connections; program pages used), one Bellin catalog page (403).
+- **Notable details (wave 2):** Marian BSN now allows at most two repeats in total across its science and math support courses
+  (2026-27 catalog). Marian FNP catalog sets a July 15, fall-only deadline. Carroll entry-level MSN now publishes five prerequisites
+  (C or better, within 7 years), 3.0 GPAs and one fall cohort of 24. Bellin ABSN has two paths (bachelor's holders need only five
+  science/psychology courses). Edgewood BSN: math/science within 8 years, 42 seats each fall and spring. Viterbo DEMSN and RN-BSN
+  requirements now published (DEMSN: 7-year science limit; RN-BSN: 2.25 transfer GPA). Lakeland GPA exception ranges corrected.
+  Maranatha BSN criteria found in its 2023-24 Academic Policies document (newest linked). Herzing graduate tracks now list a 3.0 GPA and
+  Wisconsin eligibility. Marquette CRNA: statistics within 5 years, Casper, 16 admitted from 223 applications (2026).
+- **Review fixes (orchestrator, wave 2):** deadline years the schools don't print removed (Marquette 8 programs, Edgewood BSN and
+  ABSN, Viterbo 5, Herzing 11); Concordia BSN and Marian BSN repeat counting set to see_text (only a limit is published).
+- **Spot checks:** wave 1 Mid-State ADN, UW-Milwaukee BSN, UW-Oshkosh CRNA (passed; UWM math row reworded). Wave 2: Carroll ADN
+  (2.5 GPA, high school courses, holistic review, no exam, no deadline: match), Edgewood BSN (2.75 GPAs, prerequisite list, C in
+  math/science, 8-year limit, no exam, Nov 15/Feb 1 and Aug 15/Oct 1 with no years, 42+42 seats: match), Marquette CRNA (statistics
+  within 5 years, Casper with no minimum, interviews, Sept 1/Dec 15, 16 of 223: match; the 3.0 is a nursing-degree GPA, so overall GPA
+  corrected to see_text).
+- **Flagged for the owner:** no closures found. Wave 1: UW-Oshkosh BSN interviews "temporarily suspended"; UW-Oshkosh CRNA Dec 1, 2026
+  deadline passed; UW-Madison ABSN shows only the passed 2026 window. Conflicts between a school's own pages: UW-Madison RN-BSN,
+  UW-Eau Claire BSN, Lakeshore, Moraine Park, LCO, Waukesha, MATC, Alverno (wave 1); Bellin transfer GPA (2.5 on option pages vs 3.0
+  in the catalog for 12+ credits) and ABSN start terms; CUW direct-entry MSN (2.75 on the program page vs 3.0 on a recruitment page);
+  Carthage C- wording; Marian FNP deadline (catalog July 15 vs rolling on the page) and RN-BSN license rule; Marquette NP deadlines
+  (rolling vs Nov 15/Feb 15), AGACNP experience (1 vs 2 years) and pediatric experience; MSOE ABSN GPA (3.0 vs no minimum);
+  Herzing ABSN locations and ASN TEAS window; Edgewood AGPCNP deadlines and ABSN start dates; Viterbo CRNA application page 404.
