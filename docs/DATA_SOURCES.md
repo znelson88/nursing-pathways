@@ -2415,3 +2415,52 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   (two vs three attempts), UA Little Rock bridge repeat rule (latest vs highest), Arkansas Tech LPN-BSN admission term, UAMS DNP
   January cohort and CRNA application windows, University of Arkansas BSN windows and LPN-BSN course list, Harding repeat rule and
   MEPN recency, ASU-Mountain Home handbook vs catalog (Comp II, age 17 vs 18), UA Northark bridge start term.
+
+## Structured admissions: Louisiana (added 2026-12-05)
+
+- **What:** `LA.admissions` in data/schools/la.js, same fields and tooling as the Colorado pilot
+  (docs/REFRESH_ADMISSIONS.md). 111 programs at 31 schools re-read on the schools' own sites in one wave (10 research agents).
+  Differences per program: docs/admissions-review/la.md.
+- **Filled:** 97 of 111. Fourteen placeholders: Bossier Parish ADN and LPN-to-RN (bpcc.edu certificate error, catalog 403);
+  Louisiana Delta ADN and LPN-to-RN (ladelta.edu certificate error, catalog 403; only a January 2022 FAQ readable); South Louisiana
+  CC ADN and LPN-to-RN (solacc.edu certificate error, catalog 403; values only in search excerpts); Northshore LPN-to-RN bridge
+  (northshorecollege.edu certificate error; criteria only in search excerpts); SUNO BSN and RN-to-BSN (every suno.edu page 403);
+  Louisiana Christian ABSN (prerequisite list only in the catalog, 403); Southeastern LPN-to-BSN (no criteria published, catalog
+  403); McNeese MSN FNP and PMHNP (catalog.mcneese.edu 403, program pages defer to it); Southern University Baton Rouge RN-to-BSN
+  (subr.edu 403, not in the 2026-2028 catalog). Also blocked but worked around: Northshore ADN (read from the school's 2024 ASN-RN
+  FAQ PDF; the current deadline could not be re-verified), Southern Shreveport (susla.edu 403; read from its 2024-25 catalog, still
+  listed as current), Southern Baton Rouge BSN and FNP (read from the 2026-2028 smartcatalog), catalogs of LSUA, Louisiana Tech,
+  LSUE, UL Lafayette, Southeastern, Dillard and LCU (403; program pages and handbooks used), catalog.tulane.edu (refused
+  connections; SoPA pages used).
+- **Notable details:** LSUE now publishes an NLN NEX minimum composite of 150 (once per application period). LSU Health New Orleans
+  traditional BSN lists its full 37-hour prerequisite set (3.0 prerequisite GPA, HESI A2 80%); its NP tracks now state experience
+  rules (AGACNP 1 year acute care, PNP-AC 2 years pediatric acute care, NNP 2 years Level III NICU) and require one reference from a
+  nurse practitioner. Grambling MSN now publishes requirements (3.0 GPA, GRE Verbal and Quantitative 140, 2 years RN experience).
+  UL Lafayette BSN now states a 2.6 overall GPA to apply to NURS 208. ULM BSN applications include a HESI fee (no minimum
+  published). Southeastern BSN prerequisites use the new 4-digit course codes; all attempts count. FranU CRNA publishes its last
+  cycle (318 applications, 115 interviews, 40 accepted). SOWELA ASN ranking weights total 100 points (the 7.5% row is the transfer
+  alternative to the 15% SOWELA-completion row).
+- **Review fixes (orchestrator):** fourteen programs turned into placeholders (above); deadline years the schools don't print
+  removed (LSU Health New Orleans, Northwestern State, Southeastern, UL Lafayette, ULM, Southern Baton Rouge, SOWELA, William Carey,
+  Loyola CRNA, Herzing); Fletcher science recency, LSUE NEX attempts/validity, Grambling TEAS attempts and Tulane repeat counting set
+  to see_text (the numbers weren't in the quoted wording).
+- **Spot checks:** SOWELA ASN (first-semester prerequisites, C in biology/math, TEAS 67%, 40/10/10/25/15 ranking plus degree bonus:
+  match; prerequisite GPA corrected from see_text to the plainly stated 2.8 in required non-nursing courses; March 31 / August 31
+  deadlines have no year, years removed); UL Lafayette BSN (2.6 overall GPA, 42 hours with C including sciences except BIOL 261,
+  ACT/SAT minimums before NURS 104, selection by overall GPA, no entrance exam, Nov 1 / Apr 1 without years: match); LSU Health New
+  Orleans DNP primary care FNP (3.0 GPA on all course work, no GRE, no prerequisite courses, holistic review with interview, NP
+  reference, summer only with a January 31 deadline: match).
+- **Flagged for the owner:** no programs removed and no closures found. Louisiana Tech ASN's ACEN candidacy expires January 23,
+  2027 (no newer status posted). UL Lafayette's graduate deadlines page says its BSN-to-DNP is "not currently admitting" (not a
+  program on the site). Nicholls says the TEAS is no longer required from the Spring 2027 cycle while its 2026-27 catalog still lists
+  it. Only passed or old cycles posted: Grambling BSN (April 13, 2026) and RN-BSN (April 4, 2025), Baton Rouge General (January
+  2027 cohort window closed), BRCC LPN-to-RN (Nov 2-30, 2026), Fletcher (Fall 2027 dates not posted; LPN guide from 2023), Holy
+  Cross (Fall 2026 still shown), FranU FNP (Oct 2 deadline passed), Nicholls FNP/PMHNP (Nov 13, 2026 passed). Grambling's BSN page
+  still carries an old 2014 board-restriction notice. Conflicts: LSU Health New Orleans BSN science grade (B vs B-) and NNP/CNS
+  deadlines; NSU spring deadline (Aug 15 vs 17), ABSN final deadline (Feb 15 vs Jan 15) and microbiology code; LSUE spring deadline
+  (Oct 1 vs Sep 1), reapplication wait (2 vs 5 years) and packet vs handbook course options; Baton Rouge General TEAS retakes; BRCC
+  TEAS validity and testing location; SOWELA LPN-to-RN TEAS (67% vs 64%) and prerequisite timing; Grambling BSN GPA (2.8 vs 2.75)
+  and TEAS attempts; McNeese BSN hours and repeat rule (catalog excerpt vs current page); Southeastern MSN GRE wording and DNP
+  intake; Loyola BSN GPA (2.5 vs 3.0), ABSN deadline, CNM experience timing, CRNA interview season; SUNO RN-BSN GPA; FranU FNP
+  experience (2 years vs more than 1); Dillard LPN-BSN NUR 214; Tulane prerequisite age (10 vs 7 years); William Carey BIO 260 vs
+  BIO 160.
