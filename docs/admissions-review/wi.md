@@ -4,7 +4,7 @@ What each school publishes now, compared with the program records the site showe
 re-researched details (WI.admissions in data/schools/wi.js). Closures or paused admissions are flagged here,
 never removed automatically.
 
-## Research of 2026-12-06
+## Research of 2026-12-06 (wave 1 of 2)
 
 ### Chippewa Valley Technical College: Nursing - Associate Degree (10-543-1) (`cvtc-adn`)
 
@@ -213,4 +213,214 @@ Could not re-verify the catalog's GPA figure: the catalog page and its PDF both 
 ### Alverno College: Direct Entry Master of Science in Nursing (DEMSN) (`alverno-demsn`)
 
 The admission page lists A&P as two courses (A&P I and A&P II, each with lab, 4 credits), not one combined A&P as in the existing record. Prerequisites may be in progress at application but must be finished before the program starts. Selection is holistic. Personal statement required; apply via NursingCAS.
+
+## Research of 2026-12-06 (wave 2 of 2)
+
+### Marquette University: Bachelor of Science in Nursing (B.S.N.) (`marquette-bsn`)
+
+No change to the freshman direct-admission rule. New detail found: internal-transfer path (Dec 1 / May 1 deadlines, 3.0 GPA desirable - not a minimum, C or better in sciences with B or better encouraged, essay and interview, limited seats). The existing note's 'sophomores with a recommended 3.0 GPA' matches this registrar page.
+
+### Marquette University: Direct Entry Master of Science in Nursing (for non-nursing graduates) (`marquette-demsn`)
+
+Requirements match the existing record. New: the admissions page now describes two formats - a five-semester program (spring or fall at Pleasant Prairie, hybrid; summer at Milwaukee, mostly in person) and an eight-semester program offered only as a summer start at Pleasant Prairie. The grad-school deadline page lists the Dec 15 summer deadline for Milwaukee only, so the summer Pleasant Prairie (eight-semester) deadline is not stated - confirm with the school.
+
+### Marquette University: Adult-Gerontology Acute Care Nurse Practitioner (MSN) (`marquette-agacnp`)
+
+Requirements match the existing record. Minor conflict: program page says an interview 'may' be required; the MSN overview says an interview is required for acute care specializations (existing record says required).
+
+### Marquette University: Adult-Gerontology Primary Care Nurse Practitioner (MSN) (`marquette-agpcnp`)
+
+No change; the rolling-admission vs. Nov 15/Feb 15 deadline conflict between pages persists.
+
+### Marquette University: Pediatrics: Primary Care Nurse Practitioner (MSN) (`marquette-pnp`)
+
+No change. Course prerequisites and the 3.0 GPA still appear only under the BSN-to-DNP heading, so the MSN GPA is recorded as not_published.
+
+### Marquette University: Pediatrics: Acute Care Nurse Practitioner (MSN) (`marquette-pnp-acute`)
+
+No change.
+
+### Marquette University: Nurse-Midwifery (MSN) (`marquette-cnm`)
+
+No change.
+
+### Marquette University: Nurse Anesthesia DNP (Post-BSN) (`marquette-crna`)
+
+Existing record lists no prerequisites; the page requires undergraduate statistics within five years of program start (or an approved statistics course by matriculation). Otherwise matches.
+
+### Milwaukee School of Engineering: B.S. in Nursing - Traditional Track (`msoe-bsn`)
+
+No change. Added detail: transfer students into the traditional track need a 3.0 cumulative GPA from the last school attended and at least 12 semester credits completed (transfer-admissions page).
+
+### Milwaukee School of Engineering: B.S. in Nursing - Accelerated Second-Degree Track (BSN-ASD) (`msoe-absn`)
+
+No change. The program-page application windows (spring 2027; fall 2027 or spring 2028) match the existing record.
+
+### Mount Mary University: Nursing (Bachelor of Science in Nursing) (`mount-mary-bsn`)
+
+No change. 2026-27 catalog confirms direct entry (all four years at Mount Mary) and adds progression rules: BC (79%) or better in all NUR courses, Pass in clinical/lab courses, each NUR course may be repeated once and at most 2 NUR repeats overall. No 1-2-1 or RN-to-BSN track appears in the catalog nursing section.
+
+### Wisconsin Lutheran College: Nursing Major (BSN) (`wisconsin-lutheran-bsn`)
+
+No change on the program page. The WLC catalog (catalog.wlc.edu) returned 403 (bot protection), so the catalog's direct-admission criteria (reported 2.75 WLC GPA after first semester, C or better in required chemistry and psychology) could not be verified.
+
+### Concordia University Wisconsin: Bachelor of Science in Nursing - Traditional (`concordia-wi-bsn`)
+
+No substantive change vs existing record. Clarified: BIO 1600 is Microbiology; CHEM 1204 is General & Biological Chemistry; 5-year limit and one-repeat rule apply to science courses.
+
+### Concordia University Wisconsin: Direct Entry - Master of Science in Nursing (`concordia-wi-demsn`)
+
+Conflict found: CUW's own recruitment page (onlineinfo.cuw.edu) states overall GPA 3.0, C in each class, science GPA 2.75 and a 7-year prerequisite limit, while the main program page states 2.75 (degree and prerequisites) with no letter grade or time limit. Existing record's 2.75 matches the main program page only.
+
+### Concordia University Wisconsin: Master of Science in Nursing - Family Nurse Practitioner (FNP) (`concordia-wi-fnp`)
+
+Deadline now published (existing record had none): July 1 for fall start, Dec. 4 for spring start.
+
+### Concordia University Wisconsin: Master of Science in Nursing - Psychiatric Mental Health Nurse Practitioner (`concordia-wi-pmhnp`)
+
+Deadline now published (existing record had none): July 1, 2027.
+
+### Carroll University: Associate Degree in Nursing (ADN) (`carroll-wi-adn`)
+
+No change to criteria. The page does not state the program location, start terms or deadline (campus in existing record comes from a 2023 article, not this page).
+
+### Carroll University: Bachelor of Science in Nursing (BSN) (`carroll-wi-bsn`)
+
+Existing record had no criteria; direct admission criteria now found (HS algebra II/biology/chemistry C-, HS GPA 3.0 or 2.75 with ACT 21, test-optional statement route, CNA before Nursing Fundamentals sophomore year). Competitive-admission (college course) criteria live only in the catalog, which returned 403 to automated reading, so they are not recorded.
+
+### Carroll University: Master of Science in Nursing - Direct Entry (MSN-DE) (`carroll-wi-demsn`)
+
+Existing record had no prerequisites or GPA; admission-process page now gives five prerequisites (C or better, within 7 years), cumulative and pre-professional GPA 3.0, rolling review from Sept 1, and a 24-student fall cohort.
+
+### Carthage College: Bachelor of Science in Nursing (BSN) (`carthage-bsn`)
+
+No change in GPA or course list. Minimum grade set to see_text because the Admissions page says 'C- or better' for transfer prerequisites while the Degree Requirements page says 'A C- or below is ... non-passing/non-progressing' (that sentence may apply only to nursing courses).
+
+### Bellin College: Bachelor of Science in Nursing (BSN) - Traditional Option (also Transfer Option) (`bellin-college-bsn`)
+
+Existing record says GPA/minimum grades not published; the 2026-27 catalog now gives a 3.0 high school GPA (Traditional) and a 2.5 transfer GPA with C or higher in required courses (2-year Transfer Option), plus the Transfer Option course list. A separate 'Traditional Transfer Entry' (12+ college credits, 2.5 transfer GPA, C or higher) also exists in the catalog. Prerequisites left empty because the Traditional Option (main record) has no college prerequisites; the Transfer Option course list is in wording - orchestrator may want a separate record or rows for it.
+
+### Bellin College: BSN 15 Month Option (`bellin-college-absn`)
+
+Existing record lists only 'All 56 general education credits' and says prior degree not stated. The 2026-27 catalog now has two paths: bachelor's holders need only A&P I/II, Chemistry, Microbiology and Developmental Psychology (C or higher); non-degree applicants need the 56 gen-ed credits. Minimum 2.5 transfer GPA and C-or-higher rule now found. Start-term conflict widened: deadlines page and transfer-options page say January/September; catalog says January and late May; tuition page says January and June.
+
+### Bellin College: Master of Science in Nursing - Family Nurse Practitioner (Hybrid) (`bellin-college-fnp`)
+
+Adds statistics course prerequisite and required personal interview (not in existing record). Otherwise consistent (3.0 GPA, BSN, two recommendations, goal statement, CV).
+
+### Bellin College: Master of Science in Nursing - Psychiatric Mental Health Nurse Practitioner (Online) (`bellin-college-pmhnp`)
+
+Adds statistics course prerequisite and required personal interview (not in existing record). Otherwise consistent.
+
+### Bellin College: Doctor of Nursing Practice - BSN-DNP Family Nurse Practitioner (Hybrid) (`bellin-college-fnp-dnp`)
+
+Adds statistics course prerequisite, required personal interview, and explicit 'No GRE required'. Otherwise consistent.
+
+### Bellin College: Doctor of Nursing Practice - BSN-DNP Psychiatric Mental Health Nurse Practitioner (Hybrid) (`bellin-college-pmhnp-dnp`)
+
+Adds statistics course prerequisite, required personal interview, and explicit 'No GRE required'. Otherwise consistent.
+
+### Edgewood University: Bachelor of Science in Nursing (Traditional BSN) (`edgewood-bsn`)
+
+Mostly matches. Newly captured: math/science prerequisites must be within 8 years of admission to the first nursing course; Edgewood students with 10+ Edgewood credits get priority; offers must be accepted within 3 weeks. Admissions 'C' rule applies to math/science prerequisites only; ENG 110, PSY 101, PSY 345 and NURS 220 have no stated minimum grade.
+
+### Edgewood University: Post-Baccalaureate Accelerated Bachelor of Science in Nursing (ABSN) - On Campus (`edgewood-absn`)
+
+Matches existing record (35 per cohort, 2.75 GPAs, 8-year math/science limit, $1,000 deposit). Page also shows unlabeled date ranges (Feb 2 - Mar 1, June 2 - July 1), probably decision windows.
+
+### Edgewood University: Post-Baccalaureate: Accelerated BSN Online (`edgewood-absn-online`)
+
+Matches existing record. Page still lists a 'Next Start Date' of January 11, 2027 alongside a January 2028 spring cohort (unresolved inconsistency).
+
+### Edgewood University: MSN: Psychiatric Mental Health Nurse Practitioner (PMHNP) (`edgewood-pmhnp`)
+
+Newly captured: applicant interviews are part of selection.
+
+### Edgewood University: Doctor of Nursing Practice: Nurse Anesthesia Program (`edgewood-crna`)
+
+Newly captured: GRE/GMAT explicitly not required; recommended (not required) science coursework, preferably within 5 years; page reports 12 students admitted for 2025 and 17 for 2026.
+
+### Marian University: BS Nursing (Pre-Licensure BSN Program) (`marian-wi-bsn`)
+
+Source updated to the 2026-2027 catalog. Repeat policy now explicit: max two (2) total repeats across the listed support courses, else dismissal (older catalog: one course may be repeated one time). The catalog states the C minimum only for the science/math support courses; it does not state a minimum grade for PSY 105 or ENG 106 (existing record lists C for them). Catalog says 46 credits for the GPA but '44 college-level credits must include' for courses (internal inconsistency).
+
+### Marian University: RN to BSN Completion Program (Online) (`marian-wi-rnbsn`)
+
+Source updated to the 2026-2027 catalog; requirements unchanged.
+
+### Marian University: MSN: Family Nurse Practitioner Track (Hybrid) (`marian-wi-fnp`)
+
+2026-27 catalog sets a July 15 deadline with fall-only start for the FNP track and calls admission competitive; existing record says rolling review with fall or spring start (the program page still says rolling, fall and spring). Conflict between catalog and program page.
+
+### Maranatha Baptist University: Bachelor of Science in Nursing (BSN) (`maranatha-bsn`)
+
+New: the school's 2023-24 Academic Policies Document (linked from the current registrar policies page) publishes nursing entrance requirements that the existing record says are unpublished: C+ in Human Biology, A&P 1 & 2 and College Algebra; C- in Chemistry for the Allied Health Professions; 76% in Pathophysiology, Medical Terms and Calculations, and Intro to the Profession of Nursing; ATI TEAS Proficient or above; General and Developmental Psychology completed. The 2.75 GPA applies to transfer applicants and still appears in this 2023-24 document (existing record called it an old 2016-17 figure).
+
+### Viterbo University: Bachelor of Science in Nursing (BSN) (`viterbo-bsn`)
+
+Source moved from the April 2024 PDF to current web pages. Criteria otherwise match (Direct: 3.5 HS GPA, 3.0 first-year GPA, BC in prerequisites; Holistic: 2.75 college GPA, C in chemistry/biology). Changed: the existing record's capacity of 125 fall and 75 spring starts is not on the current pages (only "Admittance is dependent upon available seats"). New: Feb. 1 priority deadline for Direct Admission; holistic review scores GPA, resume and essay.
+
+### Viterbo University: Direct Entry Master of Science in Nursing (DEMSN) (`viterbo-demsn`)
+
+New: the DEMSN admission requirements page is now confirmed. Prerequisites (A&P I and II, chemistry, microbiology, each with lab and within 7 years; developmental/lifespan psychology; statistics; all C or better), GPA generally 3.0, Nov 1 priority and February regular deadlines, fall-only start. The existing record had none of these.
+
+### Viterbo University: Nursing (BSN Degree Completion) (`viterbo-rnbsn`)
+
+New: 2.25 minimum transfer GPA (BSN Completion FAQ) and 2.5 GPA to stay in the program; rolling admission. The existing record had no GPA.
+
+### Viterbo University: Doctor of Nursing Practice - Family Nurse Practitioner (Lifespan) (`viterbo-fnp`)
+
+Adds the Nov 1 deadline / March 1 rolling review, interview, and limited full-time seats. GPA (3.00) and statistics/research prerequisites unchanged.
+
+### Viterbo University: Doctor of Nursing Practice - Adult-Gerontology Nurse Practitioner (Primary Care) (`viterbo-agpcnp`)
+
+Adds the Nov 1 deadline / March 1 rolling review, interview, and limited full-time seats. Requirements page calls this track "AGNP"; it shares the NP requirements with FNP and AGACNP.
+
+### Viterbo University: Doctor of Nursing Practice - Adult-Gerontology Acute Care Nurse Practitioner (AG-ACNP) (`viterbo-agacnp`)
+
+Adds the Nov 1 deadline / March 1 rolling review, interview, and limited full-time seats. GPA and prerequisites unchanged.
+
+### Viterbo University: Doctor of Nursing Practice - CRNA (Certified Registered Nurse Anesthetist) (`viterbo-crna`)
+
+Clarified: the DNP requirements page says CRNA applicants apply to Viterbo only when instructed by the School of Anesthesia program director, so admission is effectively decided by the School of Anesthesia. The program page's link to admission procedures (viterbo.edu/graduate-program-nursing/application-procedures) returns 404.
+
+### Lakeland University: Bachelor of Science in Nursing (BSN) - Concurrent Enrollment with Moraine Park Technical College (`lakeland-wi-bsn`)
+
+Corrected: the conditional GPA exception range is 1.75-1.99 (more than two years ago) or 1.50-1.75 (more than five years ago). New from the Fall 2025 nursing handbook: core NUR courses require acceptance into Moraine Park Technical College's ADN program, and a 2.0 GPA in the associate degree nursing program.
+
+### Lakeland University: Nursing: RN to BSN Completion Program (`lakeland-wi-rnbsn`)
+
+New from the Fall 2025 handbook: 2.0 GPA in the associate degree nursing program required for core NUR courses; ADN must be from a regionally accredited institution with an ACEN, CCNE or NLN CNEA accredited nursing program.
+
+### Herzing University: Bachelor of Science in Nursing (BSN) - on campus (`herzing-wi-bsn`)
+
+Existing record lists A&P I/II (B) and gen-ed courses (C) as prerequisites; on the page these are Herzing program courses with grade-to-continue rules, not courses required before applying, so prerequisites set to []. GPA/TEAS tiers (58) unchanged. The GPA table is garbled in extraction; the 2.50 row appears to pair with TEAS 58 - confirm the 2.50 floor with Herzing.
+
+### Herzing University: Accelerated BSN (ABSN) Option (`herzing-wi-absn`)
+
+No substantive change: tiers and TEAS 66 match. The GPA table is garbled in extraction (one read showed the 2.50 row with no TEAS listed; footnotes make TEAS 66 the fallback when the science GPA rule isn't met) - confirm the 2.50 tier with Herzing.
+
+### Herzing University: RN to BSN (Online) (`herzing-wi-rnbsn`)
+
+Requirements page now reviewed (previously not). No GPA minimum stated.
+
+### Herzing University: MSN-FNP Program (BSN to MSN) - Family Nurse Practitioner (`herzing-wi-fnp`)
+
+Wisconsin now confirmed as an eligible state of residence (previous record said not confirmed).
+
+### Herzing University: MSN - Adult Gerontology Primary Care Nurse Practitioner (AGPCNP) (`herzing-wi-agpcnp`)
+
+Program page now reviewed: BSN, 3.0 overall GPA, unrestricted RN license; record previously had no criteria.
+
+### Herzing University: MSN - Adult Gerontology Acute Care Nurse Practitioner (AGACNP) (`herzing-wi-agacnp`)
+
+Program page now reviewed: BSN, 3.0 overall GPA, unrestricted RN license; record previously had no criteria.
+
+### Herzing University: MSN - Pediatric Primary Care Nurse Practitioner (PNP-PC) (`herzing-wi-pnp`)
+
+Program page now reviewed: BSN, 3.0 overall GPA, unrestricted RN license; record previously had no criteria.
+
+### Herzing University: MSN - Women's Health Nurse Practitioner (WHNP) (`herzing-wi-whnp`)
+
+Program page now reviewed: BSN, 3.0 overall GPA, unrestricted RN license; record previously had no criteria.
 
