@@ -321,6 +321,17 @@ with sync_playwright() as p:
     check("schools IL: pass rates come from the IDFPR NCLEX table",
           d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"idfpr.illinois.gov\"]')") and "2025" in d.inner_text("#route .pcard")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Illinois wave 2 (graduate APRN programs, roster = Illinois Nursing Workforce Center graduate grid): NP, CRNA and midwifery routes stay in Illinois.
+    d.goto(BASE + "/schools.html?job=fnp&state=IL&school=cod"); d.wait_for_timeout(400)
+    check("schools IL: a Family NP route from an Illinois college stays in Illinois",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Illinois')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=IL&school=cod"); d.wait_for_timeout(400)
+    check("schools IL: a nurse anesthesia route finishes at an Illinois program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Illinois')"))
+    d.goto(BASE + "/schools.html?job=cnm&state=IL&school=cod"); d.wait_for_timeout(400)
+    check("schools IL: a nurse-midwifery route renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
