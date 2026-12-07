@@ -1502,6 +1502,72 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
 - **Refresh:** the board posts each year's table on its NCLEX page early in the year (save a copy — older years are taken down). Re-check
   UW-Superior's and UW-Stevens Point's pre-licensure plans, Lakeland's first results, LCO's accreditation and the BSN@Home agreement renewal.
 
+# Data sources (schools page — Illinois wave 1, added 2026-12-07)
+
+Illinois wave 1: **78 schools / 147 programs / 79 transfer agreements** in `data/schools/il.js` (verified 2026-12-07), built with
+docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`. Wave 1 = every public/nonprofit pre-licensure program
+(ADN, BSN, accelerated BSN, entry-level master's) and RN-to-BSN; **graduate APRN programs (NP, CRNA, CNM, CNS) are wave 2.**
+
+- **Master roster:** IDFPR's "Illinois Approved Nursing Education Programs" (idfpr.illinois.gov/forms/dpr/nurseschools.pdf, revised
+  November 24, 2026), which lists LPN, hospital (diploma), associate, baccalaureate (ACCL = also an accelerated BSN) and master's entry-level
+  programs with their US49 school codes. Two RN-to-BSN-only public universities not on that list were added for their RN-to-BSN:
+  Governors State (UIS turned out to offer only UIC's BSN on its campus, so it has no record).
+- **NCLEX-RN pass rates:** IDFPR's five-year NCLEX summary (idfpr.illinois.gov/content/dam/soi/en/web/nursing/documents/pdf/
+  ilapnursingedprogpassrates.pdf): first-time takers per program, calendar years 2021-2025 with candidates, passed and rate; cards show
+  2023-2025. **Cross-check:** 2025 program rows add up to 6,345 tested / 5,380 passed (84.7%) against the board's state total of 6,351 / 85%
+  (within 6 candidates; the table doesn't explain the gap). Judson/Ambria's 2023 ADN row reads "0 49 98" (a typo in the board's table); it
+  isn't used. The board reports one BSN figure per school (traditional and accelerated together) and one row per master's entry program.
+  New, no results yet: Graham College of Nursing BSN, Concordia Chicago BSN (approved 2023, no takers through 2025), North Central MENP,
+  Loyola's new Master of Nursing; Elmhurst's online MENP has no separate row (the board's Elmhurst MENP row is shown on the on-campus
+  program only). DePaul's new BSN has one taker (2023).
+- **Excluded / not added:** private for-profit — Chamberlain University (Addison, Chicago, Tinley Park) and Rasmussen University (Aurora,
+  Mokena, Rockford). **CAAN Academy of Nursing** (Matteson; LPN-to-RN ADN): its homepage says it is a 501(c)(3), but Illinois workNet lists
+  its costs under proprietary schools, College Navigator didn't answer, and it names no ACEN/CNEA program accreditation (ABHES for the
+  institution) — left out until its ownership is confirmed. **Ambria College of Nursing at Judson University** (ADN, LPN bridge, new BSN):
+  Judson University (IPEDS 146339, private not-for-profit) announced it was acquiring Ambria in May 2024 and the HLC approved Ambria as an
+  additional location of Judson by September 2025, but the College Scorecard still lists "Ambria College of Nursing" (IPEDS 457527, Hoffman
+  Estates) as private for-profit and no Judson page says Judson awards the AAS — left out until confirmed. **Trinity Christian College**
+  (BSN; in the NCLEX table, not on the roster): closed after 2025-26 (trnty.edu teach-out page). **Graham Hospital School of Nursing**
+  diploma: phasing out (only BSN applications accepted; last diploma class graduates spring 2027). **NEIU** master's entry (roster 511900):
+  not admitting yet (awaiting HLC and Board of Nursing; first cohort targeted fall 2027). **Not admitting / not found:** SIU Carbondale
+  RN-to-BSN (paused for curriculum revision, relaunch fall 2027), WIU RN-to-BSN ("Temp Suspend: 2024"), Lewis RN-to-BSN ("not accepting
+  applications"), Loyola accelerated BSN (replaced by the Master of Nursing, fall 2026) and RN-to-BSN, St. John's accelerated BSN (not in the
+  2026-27 catalog), Saint Anthony accelerated BSN (old page 404; an admissions agent later saw an Accelerated BSN page — check), Parkland's
+  paramedic-to-ADN (runs only with enough applicants; not on the fall 2027 list), RN-to-BSNs at Illinois College, North Park, Saint Xavier,
+  Millikin and Chicago State (no current program page). Aurora University's George Williams campus is in Wisconsin.
+- **Bridges (29):** LPN-to-RN entries at 24 community colleges (John A. Logan's two ADNs, Shawnee's and SIC's ADNs admit only LPNs),
+  LPN-to-BSN tracks at Saint Xavier, St. John's and Rockford (new, first cohort Spring 2027), and ICC's Healthcare Professional to RN
+  (LPN, paramedic or respiratory therapist).
+- **Agreements (79):** named ADN → RN-to-BSN partnerships from either school's own pages: Olivet (13 colleges' transfer guides), NIU (10),
+  UIC (10), SIUE (9), EIU (8), USF Joliet (7), Illinois State (6), Governors State (4: Prairie State pathway, COD 3+1, Waubonsee dual
+  degree, Kaskaskia), Aurora, Methodist, OSF Saint Francis, OSF Saint Anthony (2 each), and Elmhurst, Trinity QC, Lakeview, Blessing-Rieman
+  (John Wood 3+1) (1 each). Dropped: 15 duplicates found by both schools' agents, 9 pointing to RN-to-BSNs that aren't running or don't
+  exist (SIU Carbondale paused, Lewis not admitting, Loyola and North Park none current, Bradley none, Graham's BSN is pre-licensure), and
+  Lewis and Clark → UIC (seen only in a search excerpt).
+  Rend Lake → Illinois State rests on a 2019 MOU with a maximum five-year term (may have expired); Heartland → Illinois State on a 2016 item.
+- **Review fixes (orchestrator):** values taken only from search-result excerpts were removed (McHenry catalog prerequisites/GPA,
+  Oakton length, Bradley ABSN prerequisites/GPA, Dominican RN-BSN GPA/deadline/format/length, SIUE deadlines, Parkland CNA preference,
+  Lewis and Clark tuition); South Suburban's program records were reduced to the roster listing because ssc.edu refused connections
+  during the program research (its admissions block was filled later from the school's own page). One source link with spaces was encoded.
+- **Known gaps:** catalogs that blocked automated reading or failed: COD, Elgin, Oakton, McHenry (certificate), Highland, Parkland,
+  Lewis and Clark, Bradley, Lewis, Millikin, Governors State, NIU, USF, DePaul, Loyola, Dominican, Roosevelt, Judson. No tuition published:
+  National Louis, Concordia Chicago, CAAN. Lakeview's entrance-test page returned 403.
+- **Board low-pass-rate notices (IDFPR roster, 2025):** below 75% — Heartland and Sauk Valley (ADN), Graham (diploma), Illinois College
+  (BSN, 7th year), Chicago State (BSN), National Louis (BSN); Spoon River ADN two or more years. Recovered to 75%+: Morton, Roosevelt.
+- **Spot check (2026-12-07):** Lake Land ADN (Fall 2027 checklist rev. 11/2026: Feb 1 deadline, HESI A2 minimum 75, two attempts per
+  cycle, scores valid 5 years, points rubric, in-district first, $15,990-$16,308 estimated in-district cost at $159 per semester hour, ACEN
+  continuing: match; prerequisite corrected to BIO 100 **or** BIO 225), NIU BSN (2.75 prerequisite and overall GPA, no entrance exam,
+  Nov 1-Jan 15 / Apr 1-Jun 15 windows, one repeat with highest grade, CCNE: match; seat count corrected to "about 86 each fall and spring"
+  instead of a doubled figure, and the FAQ's Jan 1 vs Jan 15 wording noted), OSF Saint Francis RN-to-BSN (online, 3 semesters / 30
+  credits, 18 or 14 months, 33 credits for ADN/diploma, $544 per semester hour, 2.5 GPA, two repeats within five years, no science time
+  limit for RNs in the 2026-27 catalog dated 8/24/2026, CCNE: match; tuition year removed because the page prints none beside the rate).
+- **Tuition:** `IL.tuition` covers 70 of 78 schools (College Scorecard 2025-26). Illinois community colleges are district colleges, so their
+  figure is labeled in-district (checked: SWIC's College Navigator 2024-25 in-district $3,960 equals Scorecard's resident figure). Not
+  matched: Graham and Instituto (Scorecard matched other schools), St. John's, Trinity QC, Lakeview, Blessing-Rieman, Rush and Rosalind
+  Franklin (no 2025-26 figure).
+- **Compact:** Illinois is **not** an NLC state (NCSBN's NLC implementation chart lists Idaho then Indiana; HB 4369 was only assigned to
+  committee in 2026).
+
 ## Structured admissions: Colorado pilot (added 2026-11-24)
 
 - **What:** `CO.admissions` in data/schools/co.js — one record per program with standard prerequisite categories, GPA
@@ -2499,3 +2565,20 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   Carthage C- wording; Marian FNP deadline (catalog July 15 vs rolling on the page) and RN-BSN license rule; Marquette NP deadlines
   (rolling vs Nov 15/Feb 15), AGACNP experience (1 vs 2 years) and pediatric experience; MSOE ABSN GPA (3.0 vs no minimum);
   Herzing ABSN locations and ASN TEAS window; Edgewood AGPCNP deadlines and ABSN start dates; Viterbo CRNA application page 404.
+
+## Structured admissions: Illinois wave 1 (added 2026-12-07)
+
+- **What:** `IL.admissions` in data/schools/il.js, same fields and tooling as the other states (docs/ADD_A_STATE.md step 5b). All 147 wave-1
+  programs researched on the schools' own sites by 10 agents; 147 filled, 0 placeholders.
+- **Review fixes (orchestrator):** North Park BSN and NIU BSN seat counts the agents had doubled from "per term" figures were removed (the
+  per-term wording is in notes); Elmhurst BSN deadline date the agent derived from "4th Sunday of January" removed; COD A&P recency set to
+  see_text (a date window, not a number of years); McHenry and Prairie State exam-attempt limits set to see_text; repeat-rule records with a
+  limit but no counting rule set to see_text; DACC seats moved to notes.
+- **Flagged for the owner:** passed or undated cycles at Morton, Waubonsee, Harper LPN bridge, Black Hawk, Rend Lake, Kishwaukee,
+  Instituto, Rock Valley (none posted), Chicago State (Apr 1 each year), North Park BSN and MENP, Illinois State ABSN (priority date passed),
+  Rockford LPN-BSN (Dec 1, 2026 just passed). Older documents only: Parkland (2024-25 Kaplan guide), Spoon River (2025-26 handbook), Highland
+  (2023-25 catalog), IVCC (Fall 2024 procedure, LPN bridge 5/2022), DACC (Spring 2023 criteria), Bradley (2021 nursing policy). Conflicts
+  between a school's own pages: SIU Carbondale ABSN chemistry and HCM courses, Malcolm X LPN bridge science prerequisites, Prairie State
+  evening "lottery" line, Moraine Valley bridge dates, South Suburban HESI attempts, Heartland LPN prerequisite timing, John Wood course
+  timing, Elmhurst BSN current vs Fall 2026 criteria, Dominican BSN prerequisite timing, Lakeview deadlines, UIC MSN deadline, OSF ABSN
+  credit hours (59 vs 40), Shawnee deadline (April 15 packet vs end of March page), SIC deadline, Graham fee waiver year.
