@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin and Illinois** (Illinois wave 1: pre-licensure and RN-to-BSN only). Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin and Illinois**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -323,6 +323,11 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   and Rasmussen (for-profit); CAAN Academy and Ambria College of Nursing at Judson (ownership unconfirmed); Trinity Christian (closed),
   Graham's diploma (phasing out), NEIU's entry-level master's (not admitting yet). Every program has an admissions record (147 filled).
   Not an NLC state. `IL.tuition` covers 70 schools (community colleges in-district). Details in docs/DATA_SOURCES.md.
+- Illinois (wave 2, 2026-12-07): graduate APRN layer added (roster = the Illinois Nursing Workforce Center's 2022 advanced-practice grid,
+  checked against each school's current site): 88 NP/CRNA/CNM/CNS programs at 21 schools (UIC DNP tracks incl. midwifery and new nurse
+  anesthesia; Rush; Loyola; DePaul with Endeavor Health/NorthShore anesthesia; Rosalind Franklin; Bradley; Lewis; both OSF colleges; SIUE;
+  Millikin and others) plus RN-to-BSNs at new schools McKendree and Benedictine. Illinois now **80 schools / 237 programs / 79 agreements**;
+  FNP, PMHNP, adult-gero, peds, neonatal, CRNA (6), CNM (UIC), WHNP and CNS routes stay in Illinois. `IL.tuition` covers 72 schools.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL. The scheduled task

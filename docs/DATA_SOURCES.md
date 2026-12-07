@@ -2582,3 +2582,55 @@ docs/ADD_A_STATE.md: every fact from the school's own site, unknowns left `null`
   evening "lottery" line, Moraine Valley bridge dates, South Suburban HESI attempts, Heartland LPN prerequisite timing, John Wood course
   timing, Elmhurst BSN current vs Fall 2026 criteria, Dominican BSN prerequisite timing, Lakeview deadlines, UIC MSN deadline, OSF ABSN
   credit hours (59 vs 40), Shawnee deadline (April 15 packet vs end of March page), SIC deadline, Graham fee waiver year.
+
+## Illinois wave 2 — graduate APRN programs (added 2026-12-07)
+
+Illinois now totals **80 schools / 237 programs / 79 agreements**. Wave 2 added **88 graduate APRN programs at 21 schools, 2 RN-to-BSNs
+and 2 schools** (verified 2026-12-07 from each school's own site by six parallel research agents; merged into the wave-1 file with the same
+rules as build_state.py: graduate and RN-to-BSN programs are open entry and carry no NCLEX figure; wave-1 records, pass rates, admissions
+and tuition are unchanged).
+
+- **Roster:** IDFPR does not publish a separate list of approved APRN programs, so the starting list was the Illinois Nursing Workforce
+  Center's (IDFPR) "Graduate Nursing Education Advanced Practice Specialization" grid (nursing.illinois.gov/content/dam/soi/en/web/nursing/
+  documents/pdf/2022-06-08a-inwc-gradnsged-advpr-spec-ltrhd-final.pdf, June 2022) and its graduate-education page (nurse anesthesia list:
+  Millikin/Decatur Memorial, Rosalind Franklin, Rush, NorthShore/DePaul, SIUE). Because the grid is from 2022, every school's own site decided
+  which tracks are admitting now; schools on the wave-1 list but not on the grid were checked too.
+- **Specialties added:** FNP 27, PMHNP 18, AGPCNP 13, AGACNP 12, nurse anesthesia 6 (UIC, Rush, Rosalind Franklin, DePaul with Endeavor
+  Health/NorthShore, SIUE, Millikin with Decatur Memorial), pediatric NP 4 (UIC and Rush, primary and acute), neonatal NP 3 (Rush, OSF Saint
+  Francis MSN and DNP), nurse-midwifery 2 (UIC, incl. the dual midwifery/WHNP track), WHNP 2 (UIC, Loyola), CNS 1 (Governors State
+  adult-gerontology). MSN and BSN-to-DNP versions of one specialty are separate records (`-dnp`). By school: UIC 10, Rush 8, Bradley 8,
+  Lewis 8, OSF Saint Francis 8, OSF Saint Anthony 8, DePaul 7, Loyola 6 (incl. an emergency-focus FNP), North Park 4, Rosalind Franklin 3,
+  SIUE 3, Governors State 2, NIU 2, Millikin 2, USF 2, North Central 2, and one each at Illinois State, Saint Xavier, Dominican (new
+  BSN-to-DNP PMHNP), Aurora (BSN-to-DNP FNP) and Olivet.
+- **New schools:** McKendree University (Lebanon; RN-to-BSN only, its MSN/DNP tracks aren't APRN) and Benedictine University (Lisle; online
+  RN-to-BSN only), both private nonprofit (College Scorecard ownership; McKendree's own fact book).
+- **Both OSF colleges:** Saint Anthony College of Nursing (Rockford) and Saint Francis Medical Center College of Nursing (Peoria) each list
+  their graduate tracks as "available at Saint Anthony and Saint Francis". They are separate colleges with their own catalogs and tuition
+  ($1,014 vs $794 per credit, 2026-27), so each keeps its own records and the notes say the other lists similar tracks.
+- **Left out:** post-master's certificates and post-master's DNPs everywhere; leadership, education, informatics and CNL tracks.
+  Not admitting / not current: St. John's College BSN-to-DNP (catalog: no longer admitting, teach-out); Illinois State PMHNP (post-master's
+  only and not accepting applications); UIC neonatal NP and CNS, Rush CNS, OSF Saint Francis pediatric NP and CNS, Loyola CNS tracks and
+  midwifery (on the 2022 grid, not on the current program pages; Loyola's catalog returned 403, so its CNS status is unconfirmed).
+  No APRN program: Chicago State, Methodist, SIU Carbondale, EIU, WIU, Roosevelt, Elmhurst, National Louis, Concordia Chicago,
+  Blessing-Rieman, Trinity QC, Lakeview, Illinois Wesleyan, Rockford, Graham, Illinois College (its NP route is a 4+2 with Rush).
+  Quincy University (BSN only jointly with Blessing-Rieman) and Greenville University (BSN through Goldfarb in St. Louis) have no RN-to-BSN
+  of their own. **Oak Point University** (formerly Resurrection) closed April 19, 2024 (IBHE notice; Lewis is the records custodian).
+- **Spot check (2026-12-07):** Benedictine RN-to-BSN (34 credits / 10 courses, as few as 14 months, 8-week online courses, 2.5 GPA,
+  Dec 9, 2026 deadline for the Jan 11, 2027 start, $415 per credit and $14,110 estimate, no application fee or testing, CCNE: match; its
+  course "prerequisites" are program courses, so the prerequisite list stays empty), Rush nurse anesthesia DNP (3.0 GPA, no GRE, one year
+  ICU with two preferred, CCRN recommended, no prerequisite courses, Fall 2028 cohort deadlines Dec 28, 2026 / Apr 1, 2027, $1,508 per credit
+  plus $644 fee, COA to May 2035, up to 9 semesters hybrid: all match), NIU BS-to-DNP FNP (56-73 credits, online with in-person experiences,
+  3.00 GPA in the last 60 hours, Aug 1 / Jan 1, Illinois RN license, $792.18 per credit, CCNE: match; the page doesn't mention a GRE).
+- **Known gaps / owner attention:** catalogs that blocked automated reading: UIC, NIU, Loyola, Bradley, Millikin, Lewis (BSN-to-DNP GPA and
+  credits not published elsewhere), DePaul (refused connections: credit totals and whether its adult-gerontology NP is primary or acute care
+  unconfirmed; recorded as primary care per the 2022 grid), Governors State (expired certificate), Benedictine, Quincy. Accreditation to
+  watch: UIC nurse anesthesia is new (first graduates expected 2028); UIC's midwifery ACME date differs between pages (July vs January 2032);
+  Governors State's 2021 FNP fact sheet says ACEN "accredited with good cause" (current pages just say accredited) and its deadlines come
+  from that 2021 sheet; Millikin's CRNA COA survey was "scheduled for 2026" with no result posted; Dominican's new DNP and Aurora's DNP-FNP
+  name no CCNE/ACEN accreditation for the doctorate. Saint Anthony's 2026-27 catalog table for new students leaves out its AGPCNP tracks
+  while its web pages still list them (kept, with a check-with-the-school note). Millikin's FNP shows only a passed Nov 15, 2026 deadline.
+  Rosalind Franklin's nurse anesthesia also runs at a Colorado Springs, CO site. Page conflicts (credits, clinical hours or deadlines) at
+  DePaul, North Park, North Central, USF, Illinois State, OSF Saint Francis, Loyola and SIUE are in each card's notes.
+- **Tuition:** College Scorecard 2025-26 added for McKendree ($35,430) and Benedictine ($37,650); `IL.tuition` now covers 72 of 80 schools.
+- **Admissions:** every wave-2 program has a structured admissions record (90 filled, 0 placeholders), researched together with the program
+  facts.
