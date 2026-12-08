@@ -2634,3 +2634,58 @@ and tuition are unchanged).
 - **Tuition:** College Scorecard 2025-26 added for McKendree ($35,430) and Benedictine ($37,650); `IL.tuition` now covers 72 of 80 schools.
 - **Admissions:** every wave-2 program has a structured admissions record (90 filled, 0 placeholders), researched together with the program
   facts.
+
+## Mississippi (added 2026-12-07)
+
+**25 schools / 70 programs / 20 agreements** (verified 2026-12-07 from each school's own site by eight parallel research agents), with
+structured admissions for every program. Mississippi was done in one wave (pre-licensure, RN-to-BSN and graduate APRN together).
+
+- **Roster:** in Mississippi the Board of Trustees of State Institutions of Higher Learning (IHL) approves nursing degree programs, not
+  the Board of Nursing. The roster is the IHL **2026 Annual Report for Nursing Degree Programs** (May 21, 2026;
+  mississippi.edu/sites/default/files/ihl/files/05.21.2026AnnualReportNSG_FINAL.pdf), which lists 25 schools by degree level (17 associate programs:
+  15 community colleges plus Alcorn and MUW; 9 baccalaureate; MSU Meridian's entry-level master's; and each school's graduate roles).
+- **NCLEX-RN:** the same report's table "NCLEX-RN Pass Rates, Calendar Years 2023-2025" (source: MS Board of Nursing / NCSBN). It gives
+  **rates only, no counts**, and they are for **all test takers (first and repeat attempts)**, not first-time only; cards say so.
+  Cross-check: the 2023 and 2024 columns match the IHL 2025 report (mississippi.edu/sites/default/files/ihl/nursing/downloads/
+  2025%20Nursing%20Annual%20Report.pdf) for every program. One oddity: Belhaven's three-year figure is printed as 100% although its 2025
+  rate is 90.91%; cards show the yearly rates only. MSU Meridian's entry-level master's has a 2025 figure only (first class 2024).
+- **Scope and exclusions:** every school on the IHL list is public or private nonprofit (no for-profit RN programs are on it). Left out:
+  Delta State's LPN-to-BSN and East Mississippi's LPN-to-RN tracks (their existence could only be seen in search results while both sites
+  were blocked), UMMC's neonatal NP (not on the current track lists) and RN-to-MSN (admissions suspended), William Carey's MSN/DNP
+  (education and PhD only, no APRN track) and its Baton Rouge, Louisiana site, Alcorn's post-master's DNP, USM's leadership/clinical DNPs,
+  Mississippi College's CNL and education tracks, and post-graduate certificates everywhere.
+- **Programs:** 17 associate-degree programs and 17 LPN/paramedic bridges in all (Coahoma's ADN admits only LPNs; Pearl River has day and
+  evening/weekend LPN tracks; William Carey has an LPN-to-BSN); BSNs at UMMC (Jackson and Oxford), USM, William Carey (Hattiesburg and Tradition,
+  incl. LPN advanced placement, a second-degree hybrid and a hybrid BSN for licensed healthcare workers), MUW, Mississippi College, Belhaven,
+  Alcorn, Delta State and Blue Mountain Christian; accelerated BSNs at UMMC, USM Gulf Park, Mississippi College, William Carey and Blue
+  Mountain; MSU Meridian's 12-month entry-level MSN; 9 RN-to-BSNs; graduate APRN: FNP (UMMC, USM, MUW, Alcorn, Delta State), PMHNP (UMMC,
+  USM), AGACNP and primary/acute pediatric NP (UMMC), nurse anesthesia (USM, COA through 2033; UMMC's new DNP track, first class August
+  2026). No midwifery program in Mississippi.
+- **Agreements:** UMMC's RN-to-BSN **Early Entry** names 13 community colleges (students apply after their first ADN semester; guaranteed
+  spot if they finish the ADN and pass the NCLEX by the end of the first RN-BSN semester); a 2022 USM agreement with Jones, Pearl River and
+  Alcorn; internal ADN-to-RN-BSN routes at MUW and Alcorn.
+- **Nurse Licensure Compact:** Mississippi is a member (implemented Jan 19, 2018, per nursecompact.com's NLC_Map.pdf).
+- **Name change:** Mississippi College's site now calls it **Mississippi Christian University** (shown as "Mississippi Christian University
+  (formerly Mississippi College)"; id `mississippi-college`).
+- **Known gaps (owner attention):** Delta State (deltastate.edu returned 403 everywhere), East Mississippi CC (403 and 404 packets) and East
+  Central CC (site replaced by a "coming soon" page) could not be read: their records carry only the IHL listing and accreditation, and their
+  admissions records are "couldn't be checked" placeholders. Northwest Mississippi CC blocked its current pages; its ADN uses the 2023-24
+  catalog (admissions placeholder). USM's catalog fails with a certificate error, so USM's BSN, ABSN and RN-BSN GPA, exam and deadline are
+  not published on its live pages. Alcorn's newest admission criteria are March 2023 sheets (deadlines shown are from 2023-24).
+  UMMC's catalog loads by script (MSN lengths unknown). Belhaven's and Jones's catalogs returned 403.
+- **Flagged for the owner:** Pearl River's Poplarville LPN-to-ADN evening/weekend option is on hold (Forrest County still admits). UMMC's
+  nurse anesthesia: the accreditation page says COA-accredited while the deadlines page still says pending; its Fall 2027 deadline (Oct 1)
+  has passed. UMMC adds an ACT 21 (with science) rule for 2028 BSN/ABSN applicants. Jones and Co-Lin show "Continuing Accreditation with
+  Conditions" (Jones: IHL; Co-Lin: ACEN); Alcorn's MSN too (2024-26 catalog). Passed or old cycles: MUW RN-to-BSN (2026 dates only) and
+  MSN-FNP (March 1, 2024), Alcorn (2023-24), Jones (Fall/Summer 2026 packets), Coahoma (Fall 2026 closed, no 2027 dates). Page conflicts are
+  in each card's notes (MGCCC spring deadline Nov 1 vs Dec 14, 2026; NEMCC April 1 vs May 1; SMCC SPANS vs TEAS; Mississippi College ABSN old
+  vs new criteria; Meridian accelerated track spring-only vs a fall date; Alcorn FNP 44 vs 49 credits and GRE waived vs required; USM ABSN
+  start terms; UMMC Freshman Early Entry May 15 vs Nov 1).
+- **Spot check (2026-12-07):** Hinds ADN (Rankin campus, four semesters, A&P I/II and Sociology with a C by the deadline, 2.5 prerequisite
+  GPA, ACT 18 composite and Math/Reading/Science subscores, rating scale, Jan 1-May 20 / Jul 1-Nov 15 windows, ACEN: match), Mississippi
+  Christian University BSN (nine prerequisites with C or better, at most two repeats, 2.5 GPA, HESI A2 80% or ACT 21, March 1 / October 1,
+  CCNE: match), USM nurse anesthesia DNP (36 months, May 15 deadline, 3.0 GPA, GRE within five years with 3.0 writing, CCRN, one year ICU,
+  graduate statistics with B within five years if already taken, about 35 a year, COA through 2033: match).
+- **Tuition:** College Scorecard 2025-26 for 23 of 25 schools (community colleges labeled in-state; no in-district rate was checked). Skipped: UMMC (a health-science center with no Scorecard tuition figure) and MSU Meridian (Scorecard reports only the
+  Starkville main campus; its program cost is on the card). Jones matched by hand (UNITID 175883).
+- **Admissions:** 70 records: 64 filled, 6 "couldn't be checked" placeholders (Delta State 3, East Mississippi, East Central, Northwest ADN).

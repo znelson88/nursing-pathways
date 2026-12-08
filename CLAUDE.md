@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin and Illinois**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois and Mississippi**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -16,7 +16,7 @@ js/data.js          Data + pure calculations: roles (N), edges (E), pay (PAY), t
 js/app.js           Everything that touches the page: tiered map, job details panel, glossary popups. Also holds some content tables (GATES, COMPETITIVE, AID,
                     LIFE, practice rules NLC/NPFPA/CRNAOPT, STARTS, GLOSS, SYN)
 js/schools.js       Schools page script
-data/schools/       School, program and transfer data, one file per state: co.js, az.js, ca.js, mo.js, wa.js, or.js, nv.js, id.js, ut.js, mt.js, wy.js, nm.js, ak.js, hi.js, nd.js, sd.js, ne.js, ks.js, ok.js, tx.js, mn.js, ia.js, ar.js, la.js, wi.js, il.js
+data/schools/       School, program and transfer data, one file per state: co.js, az.js, ca.js, mo.js, wa.js, or.js, nv.js, id.js, ut.js, mt.js, wy.js, nm.js, ak.js, hi.js, nd.js, sd.js, ne.js, ks.js, ok.js, tx.js, mn.js, ia.js, ar.js, la.js, wi.js, il.js, ms.js
 docs/               SCHOOLS_SPEC.md, DATA_SOURCES.md, QA_HISTORY.md, START_PROMPT.md
 tests/smoke.py      Playwright check of the main flows on laptop, phone and 200% zoom
 tests/check_data.js Data rules for every data/schools/*.js file; tests/check_links.py monthly source-link check
@@ -328,9 +328,17 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   anesthesia; Rush; Loyola; DePaul with Endeavor Health/NorthShore anesthesia; Rosalind Franklin; Bradley; Lewis; both OSF colleges; SIUE;
   Millikin and others) plus RN-to-BSNs at new schools McKendree and Benedictine. Illinois now **80 schools / 237 programs / 79 agreements**;
   FNP, PMHNP, adult-gero, peds, neonatal, CRNA (6), CNM (UIC), WHNP and CNS routes stay in Illinois. `IL.tuition` covers 72 schools.
+- Mississippi: built in `data/schools/ms.js` (`window.SCHOOLS.MS`), **25 schools / 70 programs / 20 agreements** (verified 2026-12-07,
+  one wave). In Mississippi the IHL Board of Trustees (not the Board of Nursing) approves nursing degree programs, so the roster and the
+  NCLEX-RN figures come from the IHL 2026 Annual Report for Nursing Degree Programs (calendar 2023-2025, **rates only, all test takers incl.
+  repeats**). 15 community colleges (ADNs, most with LPN/paramedic bridges; Coahoma admits only LPNs), Alcorn and MUW ASNs, BSNs at UMMC,
+  USM, William Carey, MUW, Mississippi Christian University (formerly Mississippi College), Belhaven, Alcorn, Delta State and Blue Mountain
+  Christian, MSU Meridian's entry-level MSN, and graduate FNP/PMHNP/AGACNP/PNP plus nurse anesthesia (USM, UMMC). UMMC's RN-to-BSN Early
+  Entry links 13 colleges. Delta State, East Mississippi and East Central sites couldn't be read (placeholders). No for-profit RN programs
+  on the roster. NLC state. `MS.tuition` covers 23 schools. Details in docs/DATA_SOURCES.md.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
-  prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL. The scheduled task
+  prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS. The scheduled task
   re-researches the other built states one per run (docs/REFRESH_ADMISSIONS.md; queue in docs/STATE_QUEUE.md), then new states
   get the block as part of docs/ADD_A_STATE.md step 5b. Program cards (js/schools.js `admAdmissionHTML`/`admPrereqHTML`) show it in place of the
   older prerequisite/admission text; unreachable schools keep the old text plus a "couldn't re-check" note. Owner approved
