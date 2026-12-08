@@ -2757,3 +2757,56 @@ plus RN-to-BSNs; **graduate APRN programs (NP, CRNA, CNM, CNS) are wave 2.**
   college, in-state). University of Michigan matched by hand (UNITID 170976; the name search found UM-Flint).
 - **Admissions:** 106 records: 95 filled, 11 "couldn't be checked" placeholders (Schoolcraft 2, Northwestern Michigan 2, University of
   Michigan BSN, UM-Flint 2, EMU 2, Spring Arbor BSN, Olivet BSN).
+
+## Michigan wave 2 — graduate APRN programs (added 2026-12-08)
+
+Michigan now totals **57 schools / 169 programs / 101 agreements**. Wave 2 added **63 graduate APRN programs at 12 schools** (no new
+schools; verified 2026-12-08 from each school's own site by six parallel research agents; merged into the wave-1 file with the same rules
+as build_state.py: graduate programs are open entry and carry no NCLEX figure; wave-1 records, pass rates, admissions and tuition are unchanged).
+
+- **Roster:** the Michigan board publishes no list of graduate APRN programs, so each built school's own site was checked, cross-checked
+  with the COA list of accredited nurse anesthesia programs (Dec 1, 2026: five Michigan programs, at Detroit Mercy, Wayne State, MSU,
+  UM-Flint and Oakland University-Beaumont) and ACME's directory (University of Michigan is Michigan's only midwifery program). No
+  hospital-based or graduate-only nonprofit program and no RN-to-BSN-only nonprofit college qualified as a new school (Cleary's RN-to-BSN
+  is still "pending required approvals"; Aquinas College's nursing is Detroit Mercy's Grand Rapids BSN).
+- **Programs:** University of Michigan 11 (FNP, AGPCNP, AGACNP MSN and BSN-to-DNP; online primary care PNP; nurse-midwifery and
+  combined midwifery/FNP, MSN and DNP), MSU 9 (FNP, AGPCNP, PMHNP MSN and DNP; CNS; nurse anesthesiology DNP), Wayne State 12 (FNP,
+  AGACNP, AGPCNP DNP; NNP, acute and primary care PNP, PMHNP MSN and DNP; nurse anesthesia DNAP in the pharmacy and health sciences
+  college), Oakland 4 (FNP, AGPCNP, AGACNP; Oakland University-Beaumont nurse anesthesia DNP), Detroit Mercy 3 (FNP and adult-gero CNS
+  BSN-to-DNP; nurse anesthesia DNP in Detroit and Grand Rapids), GVSU 7 (FNP, AGPCNP, PMHNP, primary and acute care PNP DNPs; CNS MSN and
+  DNP), SVSU 1 (FNP MSN), NMU 2 (FNP MSN and DNP), Madonna 7 (FNP, AGPCNP, AGACNP, PMHNP MSN; FNP, AGPCNP, AGACNP BSN-to-DNP), Davenport 2
+  (online FNP and PMHNP MSN), Spring Arbor 4 (online FNP, AGPCNP, PMHNP, PNP MSN) and Andrews 1 (online FNP BSN-to-DNP). By credential:
+  FNP 16, AGPCNP 10, AGACNP 6, PNP 8, PMHNP 8, NNP 2, CNS 5, CNM 4, CRNA 4.
+- **No APRN program:** Ferris (education/informatics/administration MSN, post-master's DNP), WMU, CMU, LSSU, Michigan Tech, Baker (MSN
+  administration/education), Calvin (CNL/educator MSN), Olivet, Rochester Christian, Hope, Alma, Cornerstone, Lawrence Tech. Concordia's
+  BSN-to-DNP is run from its Wisconsin (Mequon) campus and never mentions Ann Arbor, so it was left out.
+- **Left out (not confirmed admitting):** UM-Flint (every umflint.edu page, incl. the catalog, returned 403; search excerpts mention online
+  FNP/AGPCNP/PMHNP DNPs and a nurse anesthesia DNAP), Eastern Michigan (403 everywhere; excerpts mention adult-gero/family primary care NP
+  DNPs and a CNS), SVSU's BSN-to-DNP PMHNP and FNP/PMHNP (a search excerpt says DNP applications were suspended) and MSN PMHNP (only on a
+  curriculum page), Wayne State nurse-midwifery (not among current MSN specialties; an old handbook shows an admission moratorium).
+  Post-master's certificates and DNPs, CNL/education/leadership MSNs and PhDs are out of scope.
+- **Known gaps:** University of Michigan's admissions, program and tuition pages returned 403; its 11 records come from the School of
+  Nursing's 2025 graduate brochure (formats and lengths only; no cost or accreditation shown) and its admissions records are "couldn't be
+  checked" placeholders. A search excerpt says UMSN now offers only online programs at the MSN level, so its on-campus MSN entries
+  (AGACNP, midwifery, combined midwifery/FNP) are flagged "check with the school". MSU's NP credit totals and nurse anesthesia cost,
+  Wayne State's nurse anesthesia credits/cost, Andrews' tuition and Davenport's credit totals (catalog 403) are not published on readable
+  pages.
+- **Flagged for the owner:** Andrews' DNP page says ACEN-accredited while its college accreditation page lists the DNP as a candidate.
+  Detroit Mercy's graduate page says all programs are accredited "to Spring 2027" (CCNE review due). Madonna's BSN-to-DNP tracks appear
+  only in its 2026-27 catalog (the DNP web page describes the post-MSN DNP), and its PMHNP is new. GVSU's DNP page still advertises the
+  Fall 2026 cohort and its CNS MSN curriculum is "under review". Conflicts on schools' own pages (in each card's notes): Detroit Mercy CRNA
+  (header "August 2027 enrollment" vs "fall 2028 admission"; May 15 vs June 15, 2027 deadline), Detroit Mercy FNP (2,000 RN hours
+  "preferred" vs required), Oakland CRNA tuition ($11,362 vs $11,589 per semester), Wayne State experience rules (1 vs 1.5 years) and NNP/PNP
+  deadlines, Wayne State's 2028 switch to fall-only MSN admission vs the PMHNP page, SVSU FNP (MSN vs BSN-to-DNP, 50 vs 53 credits, online
+  vs hybrid), NMU (program pages say first-come admission; handbooks describe an interview and scoring grid).
+- **Spot check (2026-12-08):** Detroit Mercy CRNA (36 months/9 terms from August, Detroit and Grand Rapids with separate applications,
+  A&P and chemistry with B within 10 years, 3.0 GPA, no GRE, interviews August-October, NursingCAS January 15-May 15, 2027 plus the page's
+  June 15 conflict, about $113,721 for 2026-27, COA next review October 2033: match), Wayne State MSN PMHNP (52 credits, 2/2.5/3-year plans,
+  Detroit or synchronous online, 3.0 BSN GPA, July 15/December 1, CCNE, one year of psych RN experience before clinicals: match; no GRE
+  or prerequisite courses listed), NMU BSN-to-DNP FNP (78 credits with 1,000 clinical hours, low-residency online, August 2027 cohort with
+  an April 15, 2027 deadline, $986 per credit plus $80 differential: match on the program and tuition pages; 3.0 GPA, interview/scoring
+  grid, "desirable" courses, four years and CCNE through 2031 confirmed in the 2024-25 DNP handbook; first-come wording on the program page
+  added as a conflict).
+- **Admissions:** 63 records: 52 filled, 11 "couldn't be checked" placeholders (all University of Michigan). Michigan now has 169
+  admissions records (147 filled, 22 placeholders).
+- **Tuition:** no new schools, so `MI.tuition` is unchanged (all 57 schools).

@@ -348,6 +348,17 @@ with sync_playwright() as p:
     check("schools MI: pass rates come from the Michigan Board of Nursing NCLEX summaries",
           d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"michigan.gov\"]')") and "2025" in d.inner_text("#route .pcard")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Michigan wave 2 (graduate APRN programs checked on each school's site): NP, CRNA and midwifery routes stay in Michigan.
+    d.goto(BASE + "/schools.html?job=fnp&state=MI&school=grcc"); d.wait_for_timeout(400)
+    check("schools MI: a Family NP route from a Michigan college stays in Michigan",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Michigan')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=MI&school=grcc"); d.wait_for_timeout(400)
+    check("schools MI: a nurse anesthesia route finishes at a Michigan program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Michigan')"))
+    d.goto(BASE + "/schools.html?job=cnm&state=MI&school=grcc"); d.wait_for_timeout(400)
+    check("schools MI: a nurse-midwifery route renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
