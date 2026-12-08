@@ -340,6 +340,14 @@ with sync_playwright() as p:
     check("schools MS: pass rates come from the IHL nursing annual report",
           d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"mississippi.edu\"]')") and "2025" in d.inner_text("#route .pcard")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Michigan wave 1 (twenty-eighth state): Board of Nursing approved-programs list and its NCLEX program summaries; not a compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=MI"); d.wait_for_timeout(500)
+    check("schools MI: comparison lists 40+ Michigan start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 40)
+    check("schools MI: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=MI&school=schoolcraft"); d.wait_for_timeout(400)
+    check("schools MI: pass rates come from the Michigan Board of Nursing NCLEX summaries",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"michigan.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)

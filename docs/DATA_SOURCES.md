@@ -2689,3 +2689,71 @@ structured admissions for every program. Mississippi was done in one wave (pre-l
 - **Tuition:** College Scorecard 2025-26 for 23 of 25 schools (community colleges labeled in-state; no in-district rate was checked). Skipped: UMMC (a health-science center with no Scorecard tuition figure) and MSU Meridian (Scorecard reports only the
   Starkville main campus; its program cost is on the card). Jones matched by hand (UNITID 175883).
 - **Admissions:** 70 records: 64 filled, 6 "couldn't be checked" placeholders (Delta State 3, East Mississippi, East Central, Northwest ADN).
+
+## Michigan wave 1 (added 2026-12-08)
+
+**57 schools / 106 programs / 101 agreements** (verified 2026-12-08 from each school's own site by seven parallel research agents), with
+structured admissions for every program. Michigan is a big state, so **wave 1** is every public and private nonprofit pre-licensure program
+plus RN-to-BSNs; **graduate APRN programs (NP, CRNA, CNM, CNS) are wave 2.**
+
+- **Roster:** Michigan Board of Nursing (LARA) **Approved Education Programs**, dated September 3, 2026
+  (michigan.gov/lara/-/media/Project/Websites/lara/bpl/Nursing/Licensing-Info-and-Forms/Board-of-Nursing-Approved-Programs-September-3-2026.pdf).
+  LARA's nursing-education web page returns 403 to automated reading, so the roster and NCLEX PDFs were downloaded directly.
+- **NCLEX-RN:** the board's NCLEX program summaries (Pearson VUE "Candidates Educated in my Jurisdiction" reports, calendar years):
+  2025 (.../NCLEX-Score-Summaries/2025-NCLEX-Program-Summaries.pdf) and 2024 (.../NCLEX-Score-Summaries/NCLEX-Score-Summary-2024.pdf).
+  Cards show **first-time** rates with counts for **2024-2025**; the 2023 file's link couldn't be found (the index page is blocked and the
+  guessed file names return 404). **Cross-check:** the per-program first-time rows add up exactly to the board's statewide RN totals in both
+  years (2025: 4,844 tested / 4,162 passed; 2024: 4,915 / 4,521). The board reports multi-site programs by site (Alpena/Oscoda, Mid
+  Michigan Harrison/Mt. Pleasant, Baker's five BSN campuses, Davenport's four, MSU East Lansing/Detroit, Madonna Livonia/Southfield, Detroit
+  Mercy Detroit/Grand Rapids and its Novi master's entry), and WCCCD's Belleville PN-to-RN row is shown on its LPN bridge. New with no
+  graduates yet: Central Michigan's BSN (first students January 2025), University of Olivet's BSN (first classes January 2025) and Keweenaw Bay
+  Ojibwa Community College's ADN.
+- **Scope and exclusions:** excluded as private for-profit: Arizona College, Chamberlain and Dorsey College (all ADN/BSN on the roster);
+  Hondros, Eagle Gate and the technical schools are PN-only. **Siena Heights University** closed at the end of 2025-26 (BSN not on the 2026
+  roster; Cleary University says Siena's nursing programs may move to it from Spring 2027 pending approvals; Cleary's RN-to-BSN is "pending
+  required approvals" and was left out). Baker College's Allen Park ADN appears closed (no first-time takers in 2025; not on Baker's pages).
+  Not admitting: Wayne State's RN-to-BSN (moratorium effective Fall 2027), Detroit Mercy's second-degree BSN (on hold from Fall 2026),
+  Henry Ford's LPN-to-RN AAS (last admit Fall 2023). UM-Flint's and EMU's accelerated BSNs were left out because both sites blocked
+  automated reading and the programs couldn't be confirmed on them. Concordia's direct-entry MSN is taught through its Wisconsin campus and
+  isn't on Michigan's roster, so it was left out.
+- **Programs:** 29 community colleges (50 ADN records, 22 LPN/paramedic bridges, Lansing CC's 16-month 2nd Degree ADN track; KBOCC is a
+  tribal college), 14 public universities (BSN at all of them, accelerated BSNs at MSU, Wayne State, Oakland and GVSU, NMU's LPN-to-BSN,
+  RN-to-BSNs; Michigan Tech's BSN replaced Finlandia University's) and 14 private nonprofits (Detroit Mercy incl. the Novi master's entry
+  "MEAGN" for non-nurses, Madonna, Baker, Davenport, Andrews, Calvin, Hope, Alma, Cornerstone, Spring Arbor incl. an accelerated BSN,
+  Lawrence Tech, Rochester Christian, Concordia Ann Arbor and University of Olivet). Concordia University Ann Arbor is the Michigan campus of
+  Concordia University Wisconsin & Ann Arbor.
+- **Agreements:** 101, mostly community college ADN → university RN-to-BSN: Ferris's 2026-27 RN-to-BSN transfer guides (27 colleges; Ferris says
+  guides aren't contracts), Davenport's partner list (16 colleges), MSU's six RN-to-BSN partners, Oakland's four formal agreements, WMU's
+  2026-27 program agreements (KVCC, Lake Michigan, Glen Oaks), GVSU's concurrent-enrollment partners, SVSU's concurrent and 3+1 programs, CMU's
+  joint program with Mid Michigan, Olivet's four, and the community colleges' own agreement pages. Left out: Kellogg→WMU (grant pathway
+  paused), agreements known only from 2015-2017 news items (WMU-Southwestern, LSSU-Bay), logo-only partners on Andrews' page, Oakland's
+  "recommended program guides", and Madonna's expired Henry Ford guide.
+- **Nurse Licensure Compact:** Michigan is **not** a member (not on nursecompact.com's NLC_Map.pdf; HB 4246 passed the House in 2025 and was
+  pending in the Senate). `NLC` in js/data.js is unchanged.
+- **Name change:** Rochester University now calls itself **Rochester Christian University** (the board roster still says Rochester University).
+- **Known gaps (owner attention):** sites that blocked automated reading: University of Michigan (admissions pages; only the 2026-27
+  handbook was readable), UM-Flint and Eastern Michigan (403 everywhere: their BSN and RN-to-BSN records carry only the board listing and
+  partner-college descriptions), Schoolcraft (catalog and application checklists), Northwestern Michigan College (catalog), Spring Arbor
+  and Olivet catalogs, Cornerstone (main site and catalog), GRCC (ADN detail and Advanced Standing pages), Kellogg (admissions page),
+  Delta, Bay College, Calvin and Concordia catalogs. Costs not published for several colleges (Bay, Gogebic, KBOCC, Mid Michigan, North
+  Central, Kellogg, West Shore, Glen Oaks, Muskegon).
+- **Flagged for the owner:** Bay College's ADN is under ACEN "Continuing Accreditation with Warning". Davenport has a CCNE review open for
+  public comment; Rochester Christian's CCNE visit (fall 2026) had no published result; WMU's CCNE runs through 2027. Detroit Mercy's RN-to-BSN
+  page takes applications while an older page says admission is suspended. Conflicts on schools' own pages (in each card's notes or
+  admissions wording): Henry Ford's admission-test minimums (60%/45% on the apply page vs 80% in the catalog), Oakland CC deadline (Nov 20 vs
+  extended Dec 15, 2026), SC4 fall deadline (Apr 1 vs Aug 1), Baker GPA (2.0 vs 2.7) and prerequisite lists, WMU RN-to-BSN GPA (2.5 vs 3.0),
+  Alma GPA (catalog 2.75 vs page 2.5), Mid Michigan TEAS vs HESI (the 2026-27 packet says TEAS), West Shore Kaplan 58% vs 60%, Gogebic
+  criteria PDF vs program page, Delta's ranking. Jackson College's 2027-28 packets raise the minimum grade in BIO 253/254, CEM 131 and
+  MAT 133 to 3.0. KBOCC: ACEN Initial Accreditation effective Dec 11, 2024 (its October 2026 notice); its earlier candidacy notice said
+  candidacy ended Dec 11, 2026.
+- **Spot check (2026-12-08):** KVCC ADN (program info packet revised August 2026: eight prerequisites with 2.0 grades, 2.5 prerequisite
+  GPA, 7-year limit on BIO/CHM/HCR/MATH, 100-point holistic score 50/40/5/5, top 40 admitted plus 10 alternates, no waiting list, April 1-15 and
+  October 15-31 windows, no entrance exam, 68.5 credits, ACEN: match), GVSU BSN (seven prerequisites with C, 2.7 overall and prerequisite GPA,
+  prerequisite GPA/interview/650-word statement/profile, January 1-8 and August 1-8, three repeats with at most two in BIO/BMS/CHM, 120
+  per semester, no exam or age limit: match), Oakland RN-to-BSN (online, one year, 32-credit rate, 2.5 ADN GPA, 70 seats, fall only with a
+  May 15, 2027 priority deadline, no prerequisites or exam: match; the $9,995 flat rate is on OU's 2026-27 tuition-rates page, which the card
+  cites in its notes).
+- **Tuition:** College Scorecard 2025-26 for all 57 schools; the 28 district community colleges are labeled in-district (KBOCC, a tribal
+  college, in-state). University of Michigan matched by hand (UNITID 170976; the name search found UM-Flint).
+- **Admissions:** 106 records: 95 filled, 11 "couldn't be checked" placeholders (Schoolcraft 2, Northwestern Michigan 2, University of
+  Michigan BSN, UM-Flint 2, EMU 2, Spring Arbor BSN, Olivet BSN).
