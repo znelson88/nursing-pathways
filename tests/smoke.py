@@ -359,6 +359,14 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=cnm&state=MI&school=grcc"); d.wait_for_timeout(400)
     check("schools MI: a nurse-midwifery route renders without NaN or undefined",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Indiana wave 1 (twenty-ninth state): Indiana State Board of Nursing approved-schools list and its ASN/BSN pass-rate tables; compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=IN"); d.wait_for_timeout(500)
+    check("schools IN: comparison lists 25+ Indiana start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 25)
+    check("schools IN: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=IN&school=ivy-tech"); d.wait_for_timeout(400)
+    check("schools IN: pass rates come from the Indiana State Board of Nursing tables",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"in.gov/pla\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
