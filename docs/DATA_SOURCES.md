@@ -2810,3 +2810,76 @@ as build_state.py: graduate programs are open entry and carry no NCLEX figure; w
 - **Admissions:** 63 records: 52 filled, 11 "couldn't be checked" placeholders (all University of Michigan). Michigan now has 169
   admissions records (147 filled, 22 placeholders).
 - **Tuition:** no new schools, so `MI.tuition` is unchanged (all 57 schools).
+
+## Indiana wave 1 (added 2026-12-08)
+
+**34 schools / 77 programs / 6 agreements** (verified 2026-12-08 from each school's own site by eight parallel research agents), with
+structured admissions for every program. Indiana is about Michigan's size, so **wave 1** is every public and private nonprofit
+pre-licensure program plus RN-to-BSNs; **graduate APRN programs (NP, CRNA, CNM, CNS) are wave 2.**
+
+- **Roster:** Indiana State Board of Nursing (Professional Licensing Agency) "Schools of Nursing Approved by the Indiana State Board of
+  Nursing", printed 7/16/2026 (in.gov/pla/files/Nursing_Education_Programs_20260716.pdf; linked from
+  in.gov/pla/professions/nursing-home/nursing-education). It lists each school's programs (Traditional ASN/ADN, PN to ASN, Paramedic to
+  ASN, Traditional/Accelerated/Second Degree BSN, PN to BSN, Paramedic to BSN, diploma, MSN entry-to-practice) with Initial / Full /
+  Conditional board accreditation, plus closed programs.
+- **NCLEX-RN:** the board's ASN and BSN annual pass-rate tables (in.gov/pla/files/ASN-2015-2025.pdf and BSN-2015-2025.pdf; cards show
+  **2023-2025 with counts**). The tables don't say "first-time", but the **cross-check** against NCSBN's Indiana first-time, US-educated
+  totals (ncsbn.org 2023-2025 NCLEX Examination Statistics) fits: Saint Elizabeth's combined BSN/diploma row equals NCSBN's Indiana diploma
+  line exactly in all three years (2025: 26/29), the ASN rows add up to within 1-12 takers of NCSBN's associate-degree totals in 2023 and
+  2025 (2025: 1,797 vs 1,798), and the BSN rows to within 5-20 of NCSBN's baccalaureate totals. **2024 Ivy Tech problem:** for nine Ivy Tech
+  campuses (Indianapolis, Kokomo, Lafayette, Lake County, Lawrenceburg, Madison, Muncie, Richmond, Sellersburg) the board's 2024 cell
+  repeats its 2023 cell exactly, and with those cells the 2024 ASN total falls 88 short of NCSBN's, so those 2024 figures were left out
+  (the card says why). IU's Indianapolis, Bloomington and Fort Wayne BSNs share one board row ("Indiana University School of Nursing"), as do
+  Saint Elizabeth's BSN and diploma. No board figures yet: Grace, Taylor, Butler (new BSNs), Trine's ASN ("no testers"), Butler's and Saint
+  Mary's entry-level master's, and Vincennes' PN-to-BSN.
+- **Scope and exclusions:** excluded as private for-profit (College Navigator): Caris College, Fortis College, Jersey College, South College
+  (ASN/BSN) and Chamberlain (BSN); Hondros, Hardon, Keystone and the other practical-nursing schools are PN-only. **Leffler Academy** (a former
+  for-profit PN school) was acquired by the nonprofit University of Saint Francis in December 2025; the roster's "Leffler Academy at USF"
+  rows are USF's own ADN/LPN-to-ADN/BSN, researched under USF. Left out for the owner to confirm: **Purdue's accelerated second-degree BSN**
+  (in Purdue's 2026-27 tuition schedule and catalog, but not on the School of Nursing site and not on the board roster), **Ball State's
+  RN-to-BSN** (in the 2025-26 catalog, missing from the 2026-27 catalog's nursing page), **Oakland City University's online RN-to-BSN**
+  (oak.edu unreachable; only a search excerpt), **Hanover College's** "RN-to-BSN" (only the post-licensure year of its 1+2+1 pathway with Ivy
+  Tech Madison), Anderson's RN-to-BSN (closed June 2024 per its 2026-27 handbook), and Vincennes' "Traditional BSN" (on the roster but nowhere on
+  VU's site). Not found as programs: RN-to-BSNs at Indiana State, Purdue West Lafayette, Manchester, Huntington, Evansville, UIndy and Saint
+  Mary-of-the-Woods (case-by-case only).
+- **Programs:** Ivy Tech Community College (one statewide ASN at 23 locations — the 21 roster campuses plus Franklin and New Castle — and one
+  "Transition to ASN" track for LPNs, paramedics, certified medical assistants and military medics at 18 campuses, stored as one bridge
+  record); Vincennes University (ASN at Vincennes and Jasper, LPN-to-ASN, hybrid LPN-to-BSN, RN-to-BSN); the IU campuses (core-campus BSN and
+  ABSN, IU East, Kokomo, Northwest incl. its BA/BS-to-BSN, South Bend, Southeast, Columbus incl. an accelerated BSN, and the online IU
+  RN-to-BSN consortium); Ball State, Indiana State (incl. online LPN-to-BSN and accelerated BSN), Purdue, Purdue Northwest, USI, Purdue Global
+  (online RN-to-BSN), WGU's Indiana pre-licensure BSN (Indiana residents only) and 17 private nonprofits (Anderson, Bethel ASN/BSN, Butler incl.
+  its new MSN Entry to Practice, Goshen, Grace, Huntington incl. an ABSN hosted at Indiana Tech, Indiana Wesleyan, Manchester, Marian incl. the
+  Ancilla campus in Plymouth and an ABSN with a Nashville, TN learning site, Saint Elizabeth (diploma, and a diploma-BSN with the University of
+  Saint Francis), Saint Mary's (BSN for women, co-ed entry-level MSN), Saint Mary-of-the-Woods incl. a paramedic-to-BSN, Saint Francis, Taylor,
+  Trine ASN, Evansville, UIndy, Valparaiso).
+- **Agreements:** 6 — Ivy Tech ASN → Purdue Northwest (guaranteed admission; GPA 2.30 on one page vs 2.2 on the transfer guide), IU Kokomo
+  (TSAP in its 2026-27 bulletin), IU Columbus and Indiana Wesleyan RN-to-BSNs; Bethel and Trine ASN → their own RN-to-BSN. Left out: USI's ASN-to-BSN
+  (A2B) dual enrollment (USI's page body doesn't load for automated reading), UIndy's concurrent ASN/BSN (only a 2014 news release), and partner
+  lists without terms.
+- **Nurse Licensure Compact:** Indiana **is** a member (nursecompact.com NLC_Map.pdf: implemented July 1, 2020). Added `IN` to `NLC`.
+- **Known gaps (owner attention):** sites that blocked automated reading: goshen.edu (every page: Goshen's two records are "couldn't be
+  checked" placeholders), bsu.edu (Ball State used its catalog site; costs null; its entrance exam isn't named in the catalog), the catalogs of
+  Indiana State, Purdue, USI, Vincennes (its LPN-to-BSN and RN-to-BSN criteria are placeholders), Ivy Tech, Saint Francis (RN-to-BSN criteria
+  unpublished: placeholder) and Valparaiso. IU fee pages load dynamically (most IU costs null). Purdue Northwest's tuition page returned 404
+  (cost removed in the spot check).
+- **Flagged for the owner:** Trine's ASN accreditation wording conflicts (CNEA initial vs pre-accreditation) and a June 2026 Trine post reports a
+  100% NCLEX rate the board's table doesn't show yet; Grace names no national accreditor; Butler's BSN is "pursuing initial" CCNE; IU's core
+  campuses switch to holistic review with no minimum GPA for Fall 2027; IU Columbus applications reopen Feb 1, 2027; IU Kokomo's bulletin lists a
+  four-semester second-degree track not on its web page; conflicts on schools' own pages (in each card's notes or admissions wording): IU Kokomo
+  TEAS (bulletin only), IU Southeast HESI vs Kaplan, RN-to-BSN GPAs at IU Southeast/East/Northwest, Manchester BSN GPA (3.0 vs 2.75), Marian BSN
+  Kaplan and C+ (admissions page) vs catalog, Marian ABSN 2.80 vs 2.0, IWU deadlines and RN-to-BSN GPA (2.0 vs 2.75), UIndy ABSN GPA (2.8 vs 3.0),
+  Vincennes LPN-ASN GPA (2.6 vs 2.7), Taylor prerequisite list, Saint Elizabeth TEAS validity (2 vs 3 years; its online application was down),
+  Huntington ABSN price ($810 vs Indiana Tech's $786/credit). Marian's RN-to-BSN appears only in the 2026-27 catalog and the application form.
+- **Spot check (2026-12-08):** Ivy Tech ASN (69-73 credits, 4 semesters, $13,022 cost row, APHY 101/102, ENGL 111, PSYC 101 with C, no credit
+  expiration, TEAS Proficient up to 4 times in 12 months 14 days apart with the highest score counting, points selection with no waitlist,
+  three ranked programs/campuses, the three application windows, 23 locations: match; the information session is required only in the
+  Indianapolis, Columbus and Franklin sections — corrected). Purdue Northwest BSN (3.0 high-school and 5-subject GPA plus a second metric, 3.0
+  core GPA, seven core courses with C, 5-year lab-science limit, repeats replace grades, LPN credit by HESI 900 once, Feb 1 / Oct 1, ACEN next
+  visit Fall 2027: match; "no entrance exam" corrected to the second-metric rule, rolling admission to June 1 for high-school applicants added,
+  unverifiable tuition removed). Valparaiso RN-to-BSN (online, 16 months, $250/credit, 2.5 GPA, ASN + RN license, 48 transfer credits, 47
+  credits after NUR-275, the eleven prerequisite courses: match; "all qualified admitted" removed as unsupported).
+- **Tuition:** College Scorecard 2025-26 for 32 schools (Ivy Tech is one statewide college: in-state, no district rates). Matched by hand:
+  Purdue (243780; the name search found Purdue Global), Grace (150677), Saint Francis (152336), Indiana Wesleyan-Marion (151801). Left out: IU's
+  combined core campuses (Indianapolis, Bloomington and Fort Wayne charge different tuition) and WGU (its Scorecard record is the Utah entity).
+- **Admissions:** 77 records: 72 filled, 5 "couldn't be checked" placeholders (Goshen BSN and RN-to-BSN, Vincennes LPN-to-BSN and RN-to-BSN,
+  Saint Francis RN-to-BSN).
