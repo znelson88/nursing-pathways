@@ -344,6 +344,10 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   **Graduate APRN programs are wave 2.** Excluded: Arizona College, Chamberlain, Dorsey (for-profit); Siena Heights (closed 2026). UM-Flint,
   EMU and University of Michigan admissions pages blocked automated reading (placeholders). Not an NLC state. `MI.tuition` covers all 57
   schools (community colleges in-district). Details in docs/DATA_SOURCES.md.
+- Michigan (wave 2, 2026-12-08): graduate APRN layer added from each school's own site (cross-checked with the COA and ACME lists): 63
+  NP/CRNA/CNM/CNS programs at 12 schools (UMich incl. midwifery, MSU, Wayne State, Oakland-Beaumont, Detroit Mercy, GVSU, Madonna and
+  others; no new schools). Michigan now **57 schools / 169 programs / 101 agreements**; FNP, adult-gero, peds, PMHNP, neonatal, CNS, CRNA (4)
+  and CNM (UMich) routes stay in Michigan. UM-Flint and EMU graduate programs left out (sites blocked); UMich admissions are placeholders.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI. The scheduled task
