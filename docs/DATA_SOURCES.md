@@ -2932,3 +2932,63 @@ as build_state.py: graduate programs are open entry and carry no NCLEX figure; w
   over 80% online, CCNE through 2035, application "under construction": match).
 - **Admissions:** 53 records, all filled. Indiana now has 130 admissions records (125 filled, 5 placeholders from wave 1).
 - **Tuition:** no new schools, so `IN.tuition` is unchanged (32 schools).
+
+## Kentucky (added 2026-12-09)
+
+**37 schools / 119 programs / 70 agreements** in `data/schools/ky.js` (verified 2026-12-09 from each school's own site by ten parallel
+research agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** Kentucky Board of Nursing "Approved Nursing Programs" list (kbn.ky.gov/education/Pages/Approved-Nursing-Programs.aspx, read
+  2026-12-09; no revised date shown). It lists every program with type (ADN/ASN, BSN, MEPN, MSN, DNP, PN), campus city, NCLEX code and status
+  (Approved / Initial Status / Voluntarily Suspended Enrollment), so it also served as the graduate-program roster.
+- **NCLEX-RN:** the board's "Pass Rates - Number of Testers" table (kbn.ky.gov/education/Documents/Pass%20Rates%20-%20Number%20of%20Testers.pdf,
+  dated March 2026, linked from the board's Benchmarks page): first-time takers by **calendar year 2021-2025 with counts**, counting only
+  candidates who tested within one year of finishing the program (the cards say so). Cards show 2023-2025 by campus. **Cross-check:** the
+  parsed rows (excluded for-profit schools included) reproduce the board's own yearly ADN, BSN and MEPN averages exactly for all five years
+  (2025: ADN 1,854 of 2,263 = 81.9%; BSN 1,188 of 1,299 = 91.5%; MEPN 21 of 24 = 87.5%). Left off the cards: Campbellsville's closed Harrodsburg
+  ADN site, LMU Corbin (closing) and UofL's MEPN row (see below). New, no results yet: Asbury's BSN (initial status).
+- **Scope and exclusions:** excluded as private for-profit (College Scorecard ownership = private for-profit): ATA College, American National
+  University, Beckfield College, Galen College of Nursing (Louisville, Hazard, Pikeville) and Sullivan University. **Lincoln Memorial
+  University's Corbin ADN** (a Tennessee nonprofit's Kentucky site) is left out: LMU's ASN page says it will not accept new ASN students
+  beginning Spring 2027 (closing). **UofL's Master's Entry (MEPN)** is not on the current roster, the graduate program list or the deadlines
+  page (its page returns 404), though 2025 news items still describe it; not added (owner to confirm whether it was renamed or closed).
+  Campbellsville's Harrodsburg ADN site is closed. Not added as programs: EKU's DNP (post-master's leadership only), Spalding's and
+  Frontier's post-master's DNPs, Frontier's ADN bridge entry (only on older pages), Hopkinsville's and Ashland's military-medic-to-ADN tracks
+  (described in the ADN notes), MSN education/leadership tracks. Discovery found no other Kentucky nonprofit RN-to-BSN or APRN school
+  (Brescia, Georgetown, Kentucky Wesleyan and Alice Lloyd offer only pre-nursing/dual-degree pathways).
+- **Programs:** the 16 KCTCS colleges (ADN at every roster campus; 12 LPN or LPN/paramedic bridges: Ashland, Maysville, Bluegrass, Gateway,
+  Jefferson, Somerset, Southcentral, West Kentucky, Owensboro, Henderson, Hopkinsville, Madisonville), UK (BSN, ABSN, RN-BSN, DNP FNP,
+  AGACNP, PMHNP, primary and acute care PNP), UofL (BSN at Louisville and Owensboro, ABSN, RN-BSN, FNP, AGACNP, AGPCNP, NNP, PNP-acute,
+  PMHNP, DNP nurse anesthesia), EKU (AASN, BSN, second-degree BSN, RN-BSN, FNP, PMHNP), WKU (LPN-to-ASN only, BSN, MEPN, RN-BSN, FNP,
+  PMHNP), NKU (BSN, ABSN, RN-BSN, FNP, PMHNP, AGACNP, nurse anesthesia), Morehead State (ASN at Morehead and Mt. Sterling, LPN track, BSN,
+  RN-BSN, FNP), Murray State (BSN, RN-BSN, DNP FNP, nurse anesthesia), Kentucky State (AAS, LPN track, BSN, second-degree BSN, RN-BSN, DNP
+  AGPCNP), and private nonprofits: Bellarmine (BSN, ABSN, FNP, AGACNP, PMHNP, nurse anesthesia), Spalding, Thomas More, Midway, Frontier
+  Nursing University (distance MSN: nurse-midwifery, FNP, PMHNP, WHNP), Campbellsville, Lindsey Wilson, University of the Cumberlands, Union
+  Commonwealth, University of Pikeville, Berea, Kentucky Christian and Asbury (new BSN).
+- **Agreements (70):** four KCTCS-wide guides, each recorded for all 16 KCTCS ADNs: NKU's KCTCS2NKU nursing pathway (2025-26), Kentucky
+  State's KCTCS nursing AAS to online RN-BSN guide (effective Aug 1, 2023), UofL's Concurrent Enrollment Program with KCTCS, and Thomas More's
+  2026-27 AAS Nursing to RN-BSN pathway. Plus Somerset → Lindsey Wilson concurrent enrollment, Madisonville → Murray State (KCTCS Integrated
+  Nursing pathway guide), Morehead's RN-BSN → MSN, Midway ADN/LPN-ADN → RN-BSN and Campbellsville ADN → RN-BSN. Left out: Asbury → UK
+  preferred admission (not from a nursing program), EKU/WKU "internal" ADN → RN-BSN (no named pathway), Murray State's KCTCS AAS → BSN
+  guide (leads to its pre-licensure BSN), a 2020 UK hybrid RN-BSN at Somerset (nothing current), and pathways known only from news stories.
+- **Nurse Licensure Compact:** Kentucky **is** a member (nursecompact.com NLC_Map.pdf: implemented Jan 19, 2018). Added `KY` to `NLC`.
+- **Admissions:** 119 of 119 programs filled; no "couldn't be checked" placeholders (five RN-to-BSN records are short because those schools
+  require only an RN license). catalog.kctcs.edu refused connections, so KCTCS records rest on each college's program pages and packets;
+  onlinecatalog.nku.edu, KSU's catalog, catalog.asbury.edu and thomasmore.edu pages returned 403 (Thomas More from its catalog PDF and
+  pathway PDF); the EKU and WKU catalogs refused connections. Review fixes: EKU BSN points total (the rubric prints none) and UofL BSN seats
+  per year (agent arithmetic) removed; three "twice" exam-retake wordings given the digit the checker needs.
+- **Spot check (2026-12-09):** Owensboro CTC ADN (225-point scale, 2.75 GPA, ACT 20 / TEAS 58.7%, deadlines, direct admission, NLN CNEA,
+  $198 per credit) matched; fixed: the C-or-better rule is stated only for math and science (psychology grade set to not published) and the
+  pages disagree on whether prerequisites are due at application or before the first day. Murray State BSN (3.0 GPA, 47 hours, May 1 /
+  Dec 1, rubric with averaged repeats, CCNE) matched; direct-admit sub-scores added. Bellarmine DNP nurse anesthesia (36 months, 100 credits,
+  3.0 / 3.5 GPAs, Aug 15 - Oct 15, CCRN, cohort of 21, COA; tuition sheet $115,405 for 101 credits) matched.
+- **Tuition:** `KY.tuition` covers 35 schools (College Scorecard 2025-26; UK and UofL matched by hand to 157085 / 157289). KCTCS charges one
+  statewide rate, so no in-district labels. Left out: Berea (covers full tuition for every student; Scorecard's sticker price would mislead)
+  and Frontier (graduate-only, no undergraduate tuition reported).
+- **Known gaps / owner attention:** **Low 2025 first-time rates** (board benchmark: an 80% average over 3 years): Henderson CC 60.0% (50
+  takers), Morehead State ADN at Morehead 64.9% (37), University of Pikeville 66.7% (54), University of the Cumberlands 68.6% (51), Midway ADN
+  69.6% (46), Southeast KCTC Middlesboro 73.0% (37), Kentucky State ADN 2 of 4. **Big Sandy CTC's** ADN holds only ACEN candidacy (expires Fall
+  2027). Spalding's MSN and University of the Cumberlands' ADN are on board "Initial Status" (Cumberlands' site says ACEN continuing
+  accreditation). **UK's BSN** is moving to first-year direct admission (Fall 2027 first cohort; the page conflicts on the last secondary
+  application). Gateway prints deadline dates whose weekdays don't match ("Monday, October 18, 2026"). Many colleges print deadlines with no
+  year; none were added.

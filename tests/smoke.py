@@ -379,6 +379,24 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=nnp&state=IN&school=ivy-tech"); d.wait_for_timeout(400)
     check("schools IN: a neonatal NP route renders without NaN or undefined",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Kentucky (thirtieth state, one wave incl. graduate APRN): Kentucky Board of Nursing roster and its program pass-rate table; compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=KY"); d.wait_for_timeout(500)
+    check("schools KY: comparison lists 25+ Kentucky start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 25)
+    check("schools KY: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=KY&school=bluegrass-ctc"); d.wait_for_timeout(400)
+    check("schools KY: pass rates come from the Kentucky Board of Nursing table",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"kbn.ky.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=KY&school=bluegrass-ctc"); d.wait_for_timeout(400)
+    check("schools KY: a Family NP route from Bluegrass stays in Kentucky",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Kentucky')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=KY&school=bluegrass-ctc"); d.wait_for_timeout(400)
+    check("schools KY: a nurse anesthesia route finishes at a Kentucky program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Kentucky')"))
+    d.goto(BASE + "/schools.html?job=cnm&state=KY&school=bluegrass-ctc"); d.wait_for_timeout(400)
+    check("schools KY: a nurse-midwifery route renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
