@@ -2883,3 +2883,52 @@ pre-licensure program plus RN-to-BSNs; **graduate APRN programs (NP, CRNA, CNM, 
   combined core campuses (Indianapolis, Bloomington and Fort Wayne charge different tuition) and WGU (its Scorecard record is the Utah entity).
 - **Admissions:** 77 records: 72 filled, 5 "couldn't be checked" placeholders (Goshen BSN and RN-to-BSN, Vincennes LPN-to-BSN and RN-to-BSN,
   Saint Francis RN-to-BSN).
+
+## Indiana wave 2 — graduate APRN programs (added 2026-12-08)
+
+Indiana now totals **34 schools / 130 programs / 6 agreements**. Wave 2 added **53 graduate APRN programs at 21 schools** (no new
+schools; verified 2026-12-08 from each school's own site by six parallel research agents; merged into the wave-1 file with the same rules
+as build_state.py: graduate programs are open entry and carry no NCLEX figure; wave-1 records, pass rates, admissions and tuition are unchanged).
+
+- **Roster:** the Indiana board publishes no list of graduate APRN programs, so each built school's own site was checked, cross-checked
+  with the COA list of accredited nurse anesthesia programs (Dec 1, 2026: two Indiana programs, Marian University's DNP and the University
+  of Evansville's Doctor of Nurse Anesthesia Practice) and ACME's directory (no Indiana midwifery program). A discovery agent found no
+  graduate-only or new nonprofit school with an APRN program (IU Fort Wayne, Indiana Tech, Franklin, Hanover and Notre Dame have none;
+  American College of Education is for-profit with no APRN track; Oakland City's site was unreachable).
+- **Programs:** IU (Indianapolis) 5 (FNP, AGACNP, primary care PNP and PMHNP BSN-to-DNP; adult-gero CNS MSN with Indiana-only clinicals), IU
+  East, Kokomo, Northwest and South Bend 1 each (MSN FNP), Ball State 2 (online FNP MS and BSN-to-DNP), Indiana State 2 (online FNP MSN and
+  BSN-to-DNP), Purdue 6 (FNP, primary care PNP, PMHNP MS and BSN-to-DNP), Purdue Northwest 2 (FNP and adult-gero CNS MSN), USI 6 (FNP, AGACNP,
+  PMHNP MSN and BSN-to-DNP, online), WGU 2 (online FNP and PMHNP MSN; not open to CA, DC, LA, NY, ND or WA residents), Purdue Global 5 (online
+  FNP, AGPCNP, AGACNP, PMHNP, WHNP MSN), Marian 2 (FNP and nurse anesthesia BSN-to-DNP), UIndy 7 (FNP, AGPCNP, AGACNP, NNP MSN; FNP, AGPCNP,
+  NNP BSN-to-DNP; NP admission limited to students in IN, IL, OH, MI, KY), Indiana Wesleyan 4 (online FNP and PMHNP MSN and BSN-to-DNP),
+  Valparaiso, Saint Francis, Saint Mary's, Saint Mary-of-the-Woods and Trine 1 each (FNP) and Evansville 1 (nurse anesthesia DNAP). By
+  credential: FNP 26, PMHNP 9, AGACNP 5, AGPCNP 3, PNP 3, NNP 2, CNS 2, CRNA 2, WHNP 1.
+- **No APRN program:** IU Southeast (MSN education/administration only), IU Columbus (a 2020-21 FNP no longer listed), Vincennes, Butler,
+  Anderson (MSN closed May 2019), Bethel (educator/administrator MSN), Huntington, Manchester, Grace, Taylor and Saint Elizabeth.
+- **Left out:** Goshen's MSN FNP (goshen.edu returned 403 on every page, incl. the graduate catalog; not confirmable), Saint Francis' DNP-FNP
+  ("not currently accepting new students"), IU's pediatric CNS (admissions suspended May 2025), USI's adult-gero CNS MSN and DNP (pages now
+  404 and not on the graduate listing; possibly discontinued), Purdue's adult-gero primary care NP DNP (only a plan-of-study page with a 2015
+  footer), Saint Mary's AG-ACNP (not on current pages), Indiana Wesleyan's ASN-to-MSN options (mentioned in its MSN notes). Post-master's
+  certificates and DNPs, education/leadership MSNs and PhDs are out of scope.
+- **Known gaps:** bsu.edu returned 403, so Ball State's two records come from its 2026-27 graduate catalog (bsu.smartcatalogiq.com) with no
+  cost, deadline or graduate accreditation; catalogs at Indiana State, Purdue Northwest, USI (bulletin), Purdue Global and Saint Mary's were
+  unreadable (credit totals, clinical hours or Purdue Global's exam/selection rules not published on readable pages). Purdue's costs are null.
+  Purdue Northwest's pages don't say whether its programs are online or on campus.
+- **Flagged for the owner:** Trine's new online MSN FNP (announced June 2026) has only NLN CNEA pre-accreditation and no stated first start.
+  IU Kokomo's MSN accreditation term was 2019-2026 (ACEN review fall 2026; also IU East). Purdue's School of Nursing pages carry a 2015 footer.
+  Conflicts on schools' own pages (in each card's notes): Purdue (Graduate School cycle deadlines and statistics prerequisite vs School of
+  Nursing rolling review, April 1 priority and DNP-only statistics; Indiana vs practice-state RN license), Marian CRNA (Sept 8, 2026 deadline
+  on the admissions page vs Sept 1, 2027 on the track page; ACEN/CCNE vs ACEN/CNEA/CCNE BSN), UIndy BSN-to-DNP (two vs one year of RN
+  experience; 10 vs 11 semesters; NNP 66 vs 68 credits), IU Kokomo FNP (48 credits in person with 750 hours vs IU Online's 44 credits mostly
+  online with 600), IU East credits (42/44/46), IU South Bend and Northwest clinical hours, regional IU deadlines only on IU Online's page,
+  Saint Mary's campus-visit frequency, USF's accreditation dates, WGU start dates and PMHNP fees, USI DNP credits (72 vs 78-80 in the handbook).
+- **Spot check (2026-12-08):** USI MSN FNP (100% online, 44 credits, 2.5-3 years, 3.00 BSN GPA, statistics with C at application, the four
+  2027-28 start dates and deadlines, $40 fee, RN experience recommended only, CCNE, limited states, $446.94/credit resident plus $100 MSN fee
+  for 2026-27: match; no GRE mentioned), Marian nurse anesthesia DNP (87 credits, 36 months, one cohort of 34, one year of ICU with ER/NICU
+  excluded, CCRN, graduate statistics B within five years, May 8, 2028 cohort dates, COA next review May 2032, $13,800 per semester 2026-27:
+  match; GPA review wording corrected to the admissions page's overall/science/last-60-credit GPAs with no "highest counts" rule, and the
+  interview described as required rather than by invitation), IU South Bend MSN FNP (2.8 BSN GPA, statistics with C or before R500,
+  once-a-year January start with an April 1-September 15 window, two years' RN practice preferred, 750 clinical hours in seven semesters,
+  over 80% online, CCNE through 2035, application "under construction": match).
+- **Admissions:** 53 records, all filled. Indiana now has 130 admissions records (125 filled, 5 placeholders from wave 1).
+- **Tuition:** no new schools, so `IN.tuition` is unchanged (32 schools).

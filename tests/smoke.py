@@ -367,6 +367,18 @@ with sync_playwright() as p:
     check("schools IN: pass rates come from the Indiana State Board of Nursing tables",
           d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"in.gov/pla\"]')") and "2025" in d.inner_text("#route .pcard")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Indiana wave 2 (graduate APRN programs checked on each school's site): NP, CRNA and neonatal routes stay in Indiana.
+    d.goto(BASE + "/schools.html?job=fnp&state=IN&school=ivy-tech"); d.wait_for_timeout(400)
+    check("schools IN: a Family NP route from Ivy Tech stays in Indiana",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Indiana')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=IN&school=ivy-tech"); d.wait_for_timeout(400)
+    # Indiana has only two CRNA programs, so the folded "other options" (.pcard.alt) may list out-of-state ones; the route itself stays in Indiana.
+    check("schools IN: a nurse anesthesia route finishes at an Indiana program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Indiana')"))
+    d.goto(BASE + "/schools.html?job=nnp&state=IN&school=ivy-tech"); d.wait_for_timeout(400)
+    check("schools IN: a neonatal NP route renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)

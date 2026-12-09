@@ -356,6 +356,10 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   Purdue Northwest, USI, WGU's Indiana BSN, Purdue Global (RN-to-BSN) and 17 private nonprofits (Saint Francis now owns Leffler Academy; Butler and
   Saint Mary's entry-level master's). **Graduate APRN programs are wave 2.** Excluded: Caris, Fortis, Jersey College, South College, Chamberlain
   (for-profit). Goshen's site blocked automated reading (placeholders). NLC state. `IN.tuition` covers 32 schools. Details in docs/DATA_SOURCES.md.
+- Indiana (wave 2, 2026-12-08): graduate APRN layer added from each school's own site (cross-checked with the COA and ACME lists): 53
+  NP/CRNA/CNS programs at 21 schools (IU and four regional campuses, Purdue, USI, Purdue Global, WGU, UIndy incl. neonatal NP, Marian and
+  Evansville nurse anesthesia, and others; no new schools). Indiana now **34 schools / 130 programs / 6 agreements**; FNP, adult-gero, peds,
+  PMHNP, WHNP, neonatal, CNS and CRNA (2) routes stay in Indiana; no midwifery program in Indiana. Goshen's FNP left out (site blocked).
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN. The scheduled task
