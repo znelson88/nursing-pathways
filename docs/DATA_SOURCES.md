@@ -2992,3 +2992,74 @@ research agents), with structured admissions for every program. One wave: pre-li
   accreditation). **UK's BSN** is moving to first-year direct admission (Fall 2027 first cohort; the page conflicts on the last secondary
   application). Gateway prints deadline dates whose weekdays don't match ("Monday, October 18, 2026"). Many colleges print deadlines with no
   year; none were added.
+
+## Alabama (added 2026-12-09)
+
+**40 schools / 123 programs / 24 agreements** in `data/schools/al.js` (verified 2026-12-09 from each school's own site by eight parallel
+research agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** Alabama Board of Nursing "Approved Nursing Programs" page (abn.alabama.gov/nursing-education/approved-nursing-programs/, read
+  2026-12-09): the CY2025 pre-licensure report (wp-content/uploads/2026/07/00_CY2025_Website_Approved-Programs_Rev_MSN_Prelicensure-Progr_by-Degrees.pdf:
+  practical nursing, associate degree, baccalaureate and pre-licensure master's programs) and the CY2025 graduate grid
+  (wp-content/uploads/2026/03/CY2025_Website_Approved-Grad-Programs.pdf: DNP, MSN and NP/CRNA/CNS/CNM tracks by school). Graduate tracks were
+  confirmed on each school's site and against the COA list (Dec 1, 2026: Samford, UAB, University of Mobile, South Alabama [in development])
+  and the ACME directory (UAB only).
+- **NCLEX-RN:** the board's yearly reports print **rates only** (no counts) per program and calendar year: CY2025 (the roster PDF above),
+  CY2024 (wp-content/uploads/2025/02/00_CY2024_Website_Approved-Annual-Programs_Revised.pdf) and CY2023 (wp-content/uploads/2024/02/by-institutions-1.pdf;
+  both older files are still on the board's server and were found through archived copies of the roster page). The board does not say whether
+  repeat takers are included, so the cards say "as published by the board". No count-based cross-check is possible. Cards show 2023-2025
+  ("All sites"; Troy's ADN is the Montgomery campus row, Troy's BSN the main "Troy University" row). New, no results yet: Faulkner BSN,
+  Montevallo BSN, UWA BSN, Troy's accelerated MSN (AMSN), UA's MEPN and Troy's new LPN-to-RN bridge. UAB's Accelerated Master's (entry-level)
+  has no separate board row ("not reported separately").
+- **Scope and exclusions:** excluded as private for-profit (College Scorecard ownership = private for-profit, or on the procedure's list):
+  Arizona College of Nursing (Huntsville), Jersey College (Dothan) and **South University (Montgomery)** (Scorecard ownership 3, although the
+  chain describes itself as nonprofit; owner may want to review). Reid State is practical-nursing only. Herzing University Birmingham is
+  included (nonprofit); its online RN-to-BSN and MSN FNP are listed on the Birmingham page but delivered from Herzing's Wisconsin campus (noted
+  on the cards). Discovery found one more nonprofit: **Athens State University** (online RN-to-BSN only). Alabama A&M, Alabama State,
+  Stillman, Huntingdon and Amridge offer no nursing degree; Birmingham-Southern is closed. Not added as programs: South Alabama's pediatric
+  acute care NP (not admitting) and nurse anesthesia DNP (in development, expected 2027), Spring Hill's RN-to-BSN (no program page or bulletin
+  entry), University of Mobile's PMHNP (post-master's certificate only), AUM's and UNA's DNPs (post-master's only), Lawson State's mobility
+  track (suspended except for Lawson PN graduates), MSN education/leadership tracks. **South Alabama's dual FNP/Emergency NP track** is
+  described on the South Alabama FNP card, not as a separate record: it would be the site's first Emergency NP program, and two smoke tests
+  rely on ENP having none (owner to decide).
+- **Programs:** 21 Alabama Community College System colleges (ADN at each; 18 LPN or LPN/paramedic mobility tracks recorded as bridges;
+  Wallace State, Shelton State and Southern Union mobility tracks also take some other health credentials, noted on the cards), Herzing
+  Birmingham (ASN, LPN bridge, online RN-BSN and FNP), Troy (ASN at Montgomery with a new LPN bridge, BSN, AMSN, RN-BSN, FNP), University of
+  Mobile (ASN, BSN, post-traditional BSN, RN-BSN, FNP, nurse anesthesia DNAP), UWA (ASN, new BSN, RN-BSN), UAB (BSN, RN-BSN, Accelerated
+  Master's, FNP, AGACNP, AGPCNP, NNP, primary and acute care PNP, PMHNP, WHNP, nurse-midwifery, nurse anesthesia), South Alabama (BSN, ABSN,
+  LPN-to-BSN, RN-BSN, FNP, AGACNP, AGPCNP, CNS, NNP, PNP, PMHNP, WHNP), UAH (BSN, student-nurse-apprentice ABSN, RN-BSN, FNP, AGACNP, PMHNP),
+  UA (BSN with direct freshman admission from the 2027 cycle, MEPN, RN-BSN, FNP, PMHNP), Auburn (BSN, RN-BSN, FNP), AUM (BSN, RN-BSN, FNP),
+  JSU (BSN, RN-BSN, FNP, AGACNP), UNA (BSN, ABSN, RN-BSN, FNP, PMHNP), Montevallo (new BSN, RN-BSN), Samford (BSN, second-degree BSN, RN-BSN,
+  FNP, PMHNP, nurse anesthesia), Tuskegee, Oakwood (BSN, RN-BSN), Spring Hill, Faulkner (new BSN) and Athens State (RN-BSN).
+- **Agreements (24):** articulation pathways named on a school's own page: Auburn's Concurrent RN-BSN (Southern Union, Calhoun, Central
+  Alabama, Coastal Alabama, Jefferson State, Northeast Alabama), Athens State Fast-Track/Joint Enrollment (Wallace State, Calhoun, Drake State,
+  Northeast Alabama; student handbook 2026-27), UAB Joint Enrollment (Bevill State, Wallace State), UAH ADN/BSN Dual (Calhoun, Northeast
+  Alabama, Snead), Montevallo concurrent pathway (Jefferson State), UA (Jefferson State, Wallace-Dothan), AUM (Southern Union, Wallace-Dothan),
+  Troy (Enterprise State, signed July 2026), South Alabama concurrent ADN-BSN (Coastal Alabama), plus Troy and Mobile internal steps. Left out:
+  Jefferson State → Samford (the page links only to a Samford BSN page), Faulkner's "Flight to Faulkner" pre-nursing transfers, UA's open
+  concurrent enrollment (no named partners), out-of-state partners (Motlow State TN, Mississippi colleges).
+- **Nurse Licensure Compact:** Alabama **is** a member (nursecompact.com NLC_Map.pdf: implemented Jan 1, 2020). Added `AL` to `NLC`.
+- **Admissions:** 123 of 123 programs filled; no "couldn't be checked" placeholders. Partly unreadable: Troy BSN and Faulkner BSN course lists
+  (catalogs 403; Faulkner's degree plan is images), JSU BSN and UWA ASN course lists, Snead State's current admission PDFs (older Fall 2025 and
+  2019 sheets used), AUM HTML pages (403; handbook PDFs used), University of Mobile catalog (expired certificate), Montevallo bulletin (403),
+  Herzing RN-BSN requirements page (403). Deadlines keep only years the schools print; many Alabama colleges print yearly windows with no year.
+- **Spot check (2026-12-09):** Wallace State ADN (5 semesters/67 credits, $29,923.50 in-state total from the 2025 cost sheet, ACEN
+  continuing, 2.0 cumulative / 2.5 nursing-academics GPA, ACT 18 composite or superscore, MTH 100 and BIO 201 eligibility, point scheme,
+  Mar 15 - May 15 and Jul 1 - Oct 1 windows) matched. South Alabama BSN (5 semesters after 62 prerequisite credits, $435 / $870 per credit
+  2026-27, 3.0 prerequisite GPA, C in every prerequisite, competitive selection, Jun 15 / Jan 15 / Mar 15 deadlines, CCNE on the college's
+  accreditation page) matched. Samford nurse anesthesia DNP (9 semesters, COA next review Spring 2035, 3.0 GPA, GRE preferred scores, 1 year
+  critical care, Dec 1 - May 1) matched; fixed: the page doesn't say when chemistry/research must be done (set to not published) and gives two
+  cohort sizes (35 and about 32, now in the notes).
+- **Tuition:** `AL.tuition` covers 39 schools (College Scorecard 2025-26; Calhoun, Wallace State Hanceville, Wallace Dothan and Wallace Selma
+  matched by hand to 101514 / 101295 / 101286 / 101301). ACCS colleges charge one statewide rate, so no in-district labels. Left out: Athens
+  State (upper-division only; Scorecard reports no tuition).
+- **Known gaps / owner attention:** **Low board pass rates** (board standard: 80%): Trenholm State ADN 60% (2025), 50% (2024), 75% (2023);
+  Wallace Community College Selma 74.4% (2025); Northwest-Shoals 76.3% (2025); Drake State 77.6% (2025) and 70.5% (2024); Bishop State 70.4%
+  (2024); Oakwood BSN 50% (2024) and 68.8% (2023); Tuskegee 71.9% (2024), 65.5% (2023) and ACEN "continuing accreditation with conditions".
+  **Trenholm State's** web page says there is no Spring 2027 ADN cohort while its September 2026 sheet says a final Spring 2027 cohort will be
+  admitted (moving to fall-only). **Enterprise State's** ADN is new (first graduates 2025; ACEN initial accreditation per its page, candidacy per
+  its manual). **Oakwood's** ACEN status conflicts (program page: initial accreditation to 2030; 2021-23 catalog: candidacy expiring 2025).
+  **Montevallo's** BSN names no national accreditor yet; **UA's** nursing accreditation wasn't stated on a reachable UA page (left blank).
+  University of Mobile's ASN accreditation is unclear (CCNE covers only its bachelor's and graduate programs). Drake State's page calls its ADN
+  both continuing-accredited and a candidate. Wallace Selma's catalog and 2026 packet disagree on prerequisites and deadlines (only past 2026
+  dates are posted).

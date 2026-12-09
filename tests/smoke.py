@@ -397,6 +397,21 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=cnm&state=KY&school=bluegrass-ctc"); d.wait_for_timeout(400)
     check("schools KY: a nurse-midwifery route renders without NaN or undefined",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Alabama (thirty-first state, one wave incl. graduate APRN): Alabama Board of Nursing roster and its yearly pass-rate report; compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=AL"); d.wait_for_timeout(500)
+    check("schools AL: comparison lists 25+ Alabama start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 25)
+    check("schools AL: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=AL&school=wallace-hanceville"); d.wait_for_timeout(400)
+    check("schools AL: pass rates come from the Alabama Board of Nursing report",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"abn.alabama.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=AL&school=wallace-hanceville"); d.wait_for_timeout(400)
+    check("schools AL: a Family NP route from Wallace State stays in Alabama",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Alabama')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=AL&school=wallace-hanceville"); d.wait_for_timeout(400)
+    check("schools AL: a nurse anesthesia route finishes at an Alabama program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Alabama')"))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
