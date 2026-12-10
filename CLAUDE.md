@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky and Alabama**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama and Ohio**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -379,9 +379,18 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   College, South University (for-profit per Scorecard). South Alabama's dual FNP/Emergency NP track is a note on its FNP card (an ENP record
   would break the site's "no verified program" tests; owner to decide). Admissions 123 filled. NLC state. `AL.tuition` covers 39 schools.
   Details in docs/DATA_SOURCES.md.
+- Ohio wave 1: built in `data/schools/oh.js` (`window.SCHOOLS.OH`), **79 schools / 175 programs / 64 agreements** (verified 2026-12-09;
+  pre-licensure + RN-to-BSN; graduate APRN programs are wave 2) from the Ohio Board of Nursing's approved RN programs list (Sept 17, 2026),
+  with NCLEX-RN from the board's yearly "within 6 months" spreadsheets (2023-2025, counts, matched by NCLEX program code; 2025 checked against
+  the board's pass-rate memo because the sheet's Grand Total cell is wrong). 21 community/technical colleges (many with their own RN-to-BSN),
+  15 career-center LPN-to-RN diplomas plus Firelands and Trinity hospital diplomas, 8 private nursing colleges, 33 universities (6
+  direct-entry master's), Heidelberg (RN-BSN only). Excluded: 18 for-profits (Fortis, Galen, Felbry, Hondros, Chamberlain, Arizona College,
+  etc.); Bryant & Stratton pending ownership check (Scorecard now says nonprofit); Lourdes (closing); Franklin (site 403). Admissions 162
+  filled + 13 placeholders. NLC state (Jan 1, 2023). `OH.tuition` covers 62 schools (career centers have none on Scorecard). Details in
+  docs/DATA_SOURCES.md.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
-  prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL. The scheduled task
+  prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH. The scheduled task
   re-researches the other built states one per run (docs/REFRESH_ADMISSIONS.md; queue in docs/STATE_QUEUE.md), then new states
   get the block as part of docs/ADD_A_STATE.md step 5b. Program cards (js/schools.js `admAdmissionHTML`/`admPrereqHTML`) show it in place of the
   older prerequisite/admission text; unreachable schools keep the old text plus a "couldn't re-check" note. Owner approved
