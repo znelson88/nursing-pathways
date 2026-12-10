@@ -3063,3 +3063,85 @@ research agents), with structured admissions for every program. One wave: pre-li
   University of Mobile's ASN accreditation is unclear (CCNE covers only its bachelor's and graduate programs). Drake State's page calls its ADN
   both continuing-accredited and a candidate. Wallace Selma's catalog and 2026 packet disagree on prerequisites and deadlines (only past 2026
   dates are posted).
+
+## Ohio wave 1 (added 2026-12-09)
+
+**79 schools / 175 programs / 64 agreements** in `data/schools/oh.js` (verified 2026-12-09 from each school's own site by ten parallel
+research agents), with structured admissions for every program. Wave 1 = every public/nonprofit pre-licensure RN program plus RN-to-BSNs;
+graduate APRN programs (NP, CRNA, CNM, CNS) are wave 2.
+
+- **Roster:** Ohio Board of Nursing "Approved RN Programs List" (Registered Nursing Education Programs as of September 17, 2026;
+  dam.assets.ohio.gov/image/upload/nursing.ohio.gov/uploads/Nursing%20Education%20Programs/Program%20Lists_RN_LPN/Approved_RN_Program_List.pdf,
+  linked from nursing.ohio.gov RN Education Programs). 125 programs (associate degree, baccalaureate, diploma, pre-licensure master's), each with
+  its NCLEX program code and approval status (Full / Provisional / Conditional). nursing.ohio.gov answers 404 to a bare curl user agent but
+  loads with a normal browser user agent; the PDFs on dam.assets.ohio.gov download with curl.
+- **NCLEX-RN:** the board's yearly spreadsheets of **first-time candidates who tested within 6 months of completing the program** (the figure
+  the board uses for its 95%-of-national benchmark, Rule 4723-5-23 OAC), "RN" sheet, matched by NCLEX program code: 2025
+  (uploads/EDU_Annual_NCLEX%20Reports/NCSBN%20NCLEX%20Reports/2025_Pass_Rate_6_months.xlsx), 2024 (.../NCLEX%20Reports/NCSBN%20NCLEX%20Reports/2024_Pass_Rate_6months.xlsx)
+  and 2023 (.../2023_Pass_Rate_6_months.xlsx), all linked from nursing.ohio.gov "Education NCLEX and Annual Reports". Cards show counts and
+  rates for 2023-2025 ("All sites"). Cross-check: the 2023 and 2024 rows add up exactly to each sheet's Grand Total (7,429/8,436 and
+  7,560/8,323). The 2025 sheet's Grand Total cell (4,570/5,337) does not match its own rows (6,947/8,179), so the rows were checked against the
+  board's March 11, 2026 pass-rate memo (2025_Pass_Rate_Report.pdf) instead: every program the memo names (Aultman ADN 27/20, Aultman BSN 17/14,
+  East Ohio College 25/19, Collins paramedic 7/4, Firelands 28 at 100%, Ohio State Grad Entry 52 at 100%, Northwest State 36 at 100%...) matches.
+  The memo's state figures (84.04% of 8,529) count all first-time takers, so they are larger than the 6-month totals. ADN codes are stored per
+  school (`<id>|adn`), so a school's LPN-bridge track shows the same board figure as its ADN; BSN likewise; ABSN, direct-entry master's and
+  diploma programs use their own codes. New, no results yet: Wayne County Schools Career Center diploma, Butler Tech diploma, Wittenberg ABSN,
+  Ohio State ABSN, John Carroll BSN (first class 2026), University of Akron ADN (Wayne College).
+- **Scope and exclusions:** excluded as private for-profit (College Scorecard ownership 3): American Institute of Alternative Medicine, Fortis
+  (Centerville, Cincinnati, Westerville, Cuyahoga Falls), ATA College, Davis College, ETI Technical College, Felbry College (ADN and BSN), Galen
+  (ADN and BSN), Hondros, Ohio Medical Career College, Professional Skills Institute, Ross College, Arizona College of Nursing (Cincinnati,
+  Cleveland, Columbus), Chamberlain, Academia Medical Institute, Athena Career Academy, Ohio Business College, East Ohio College.
+  **Bryant & Stratton (Solon ADN, Akron ADN, Parma BSN) left out pending an ownership check:** Scorecard now lists its Ohio campuses as private
+  nonprofit, but the site excluded Bryant & Stratton as for-profit in Wisconsin (owner to decide). Included: OIAH (Ohio Institute of Allied
+  Health; nonprofit 501(c)(3) per its catalog and Scorecard; LPN-only ADN, on provisional approval for low NCLEX) and Herzing Akron (nonprofit).
+  **Lourdes University is closing** (home page: closing at the end of 2025-26; Chapter 11 filed Aug 10, 2026) and was left out although its BSN
+  is still on the board list. Franklin University (nonprofit) was left out: franklin.edu returned 403, so its RN-to-BSN could not be confirmed
+  on its own site. Discovery found one RN-to-BSN-only nonprofit, **Heidelberg University** (online RN-BSN; "1-2-1" pathway with Terra State).
+  No RN-to-BSN on the school's own site: Ohio Christian, Ohio Dominican, UNOH, Tiffin, Central State, Wilmington (pre-nursing routes only),
+  Bluffton (only a dual degree with Rhodes State); Defiance College nursing appears discontinued; Notre Dame College, Urbana and Union
+  Institute are closed. Not added as programs: Ashland's RN-to-BSN (catalog: no new students since 2024-25) and accelerated BSN (pages
+  redirect; closure only in a search excerpt), Mount St. Joseph RN-to-BSN (broken link, only 2014-era pages), Miami RN-BSN (cost page only,
+  no program page), Wright State RN-BSN (old page now shows only the BSN), Malone RN-BSN (2019-20 catalog only).
+- **Programs:** 21 community/technical colleges (ADN at each; most also run LPN, LPN/paramedic or paramedic bridge tracks, recorded as
+  bridges; Tri-C, Owens, Rhodes State, North Central State, Columbus State, COTC, Marion Tech, Sinclair, Clark State, Edison State,
+  Cincinnati State and Stark State also run their own RN-to-BSN, several still ACEN candidates), 15 career-technical centers with RN diplomas
+  (almost all LPN-to-RN only; Collins also has a paramedic-to-RN diploma) plus two hospital diploma schools (Firelands, Trinity Health System),
+  eight private nursing colleges (Aultman, Christ College, Good Samaritan, Mercy College of Ohio, Kettering College, Mount Carmel, OIAH, Herzing
+  Akron), and 33 universities. Direct-entry master's: Case Western (MN), Ohio State (Graduate Entry), UC (accelerated direct-entry MSN),
+  UToledo (graduate-entry MSN), Xavier (MIDAS) and Mount St. Joseph (MAGELIN). Accelerated BSNs: Christ College, Xavier, Ohio State,
+  Wittenberg (new), Muskingum, Mercy, Mount Carmel, Capital, Kettering, Cleveland State, Ursuline, Baldwin Wallace, Kent State, Akron, Walsh
+  (Fast Track), Malone, Mount Union. Kent State: ADN at Ashtabula, East Liverpool, Tuscarawas and Twinsburg (with LPN and paramedic bridges);
+  BSN at Kent, Geauga, Salem, Stark and Trumbull plus an "LPN and Allied Health" concentration (recorded as a bridge; it also admits other
+  allied-health credentials, noted on the card).
+- **Agreements (64):** 16 internal (a school's ADN or diploma into its own RN-to-BSN) and 48 articulation pathways named on a school's own page:
+  Muskingum's RN-to-BSN partnerships page (ADN colleges and career centers), Southern State's transfer partners (Ohio State, Ohio University,
+  Shawnee State, Akron, UC, Wittenberg, Muskingum), Ohio University RN-to-BSN partners (Sinclair, Clark State, Washington State and North Central State from Ohio University's
+  "<college> – Ohio University Plan" guides; Terra State and Owens from their own pages), Owens (UToledo dual admission, BGSU, Mercy), Terra State (UC, Mount Carmel),
+  COTC (Ohio State, Akron), EHOVE and Firelands (BGSU), Lakeland and A-Tech (Ursuline dual enrollment; A-Tech's from a 2022-23 brochure),
+  Heidelberg (Terra State). Two dropped because the partner program isn't in the data (Ashland RN-BSN closed; Wright State RN-BSN not found).
+  Statewide TAG/Ohio Transfer 36 guides were not turned into nursing agreements.
+- **Admissions:** 175 records, 162 filled from the schools' own pages and **13 "couldn't be checked" placeholders**: Lorain County CC ADN
+  (site 403, catalog refused), Belmont ADN (site 403), Northwest State ADN and LPN bridge (catalog 403, old pages gone), Firelands diploma
+  (site 403), Tri-Rivers diploma (site 403), Mid-East CTC diploma (site 403), Washington State ADN (site down all run), Upper Valley diploma (page
+  built by script), Collins diploma and paramedic diploma (site 403), Xavier ABSN (pages now redirect; may have closed), Ohio State Graduate
+  Entry (nursing.osu.edu 403). Thin but not placeholders: Buckeye Hills (page publishes no requirements), Malone (catalog 403), Hiram
+  (catalog 403). One conflict surfaced by apply_admissions: Cincinnati State recency (program page 7 years; worksheet, FAQ and info sheet 5).
+- **Flags for the owner:** Xavier ABSN may have closed (still board-approved, provisional); Lourdes closing (left out); Bryant & Stratton
+  ownership; Ashland RN-BSN closed; Wayne County CC and Wittenberg ABSN on conditional approval; programs on provisional approval for low
+  NCLEX (Shawnee State ADN, UC Blue Ash ADN, OIAH, Xavier ABSN; noted from the board list); Vantage's next LPN-RN class starts September 2028
+  and Sandusky Career Center's 2027 cohort is closed; Mercy's Youngstown site closed in 2024 (board list still names it); Edison State
+  RN-BSN's ACEN candidacy was due to expire Oct 16, 2026; Trinity Health System moving from CommonSpirit to UPMC; conflicting pages at
+  Shawnee State (deadlines), Mount Carmel, Kettering, Capital, Marion Tech, Terra State (TEAS level), Owens, Lakeland, Cleveland State,
+  Kent State, Baldwin Wallace and others (each card says "check with the school").
+- **Spot check (2026-12-09, against the cited pages):** Sinclair ADN (5 semesters, 65-66 credits, ACEN, HESI A2 75% + Critical Thinking 750
+  valid 5 years, GPA 2.5, five courses before the eligibility list with C or higher and BIO/CHE/MAT within 5 years, first-come by eligibility
+  date, 3 attempts, $156.03 per credit Fall 2026; the Spring 2027 rate of $161.03 was added as a note), Cleveland State BSN (3.00 prerequisite
+  / 2.50 cumulative GPA, packet's B-/C grades with the web page's "B" noted as a conflict, 10-year science limit, 1 repeat, 2 of 5 sciences
+  graded by the deadline, Jan 1 / Mar 1 / Sep 1 deadlines, 80 + 64 seats, $6,828 per semester guarantee rate; CCNE confirmed on the School of
+  Nursing page and cited), Columbus State RN-to-BSN (online 8-week terms, ADN/diploma + 2.0 GPA, $202.93 per credit and $9,878 estimate, ACEN
+  candidacy to Apr 10, 2027, letter of intent for recent graduates). All matched.
+- **Tuition:** College Scorecard 2025-26 for 62 of 79 schools. In-district (county) rates for Tri-C, Lakeland, Lorain County CC and Sinclair;
+  other Ohio community colleges labeled in-state. Fixed matches by unit id (Ohio State, Kent State, Akron, Ohio University, BGSU, UC, Miami,
+  Wright State, Rhodes State, Tri-C, Herzing Akron). Career-technical centers have no Scorecard tuition (their cards carry the program cost
+  from their own sites); Rio Grande skipped (Scorecard gives the private university's rate, while its nursing courses use the community
+  college rate). NLC member, implemented Jan 1, 2023 (nursecompact.com NLC map PDF).
