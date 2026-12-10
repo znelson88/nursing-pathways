@@ -388,6 +388,12 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   etc.); Bryant & Stratton pending ownership check (Scorecard now says nonprofit); Lourdes (closing); Franklin (site 403). Admissions 162
   filled + 13 placeholders. NLC state (Jan 1, 2023). `OH.tuition` covers 62 schools (career centers have none on Scorecard). Details in
   docs/DATA_SOURCES.md.
+- Ohio (wave 2, 2026-12-10): graduate APRN layer added from each school's own site (cross-checked with the COA and ACME lists): 119
+  NP/CRNA/CNM/CNS programs at 22 schools (Case Western incl. midwifery and two nurse anesthesia programs, Ohio State incl. midwifery, UC incl.
+  midwifery, Kent State, Herzing Akron's online tracks, Akron, Wright State, Cedarville, UToledo, Ursuline, YSU with St. Elizabeth anesthesia and
+  others), plus one new school, **Antioch University** (Otterbein's former NP programs; not yet CCNE-accredited). Ohio now **80 schools / 294
+  programs / 64 agreements**; all nine COA nurse anesthesia programs included. Ohio State's on-campus BSN-to-DNP tracks, Malone's MSN and
+  Franklin (site 403) left out; Ohio State's four on-campus MSN tracks are admissions placeholders (nursing.osu.edu 403).
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH. The scheduled task

@@ -3145,3 +3145,62 @@ graduate APRN programs (NP, CRNA, CNM, CNS) are wave 2.
   Wright State, Rhodes State, Tri-C, Herzing Akron). Career-technical centers have no Scorecard tuition (their cards carry the program cost
   from their own sites); Rio Grande skipped (Scorecard gives the private university's rate, while its nursing courses use the community
   college rate). NLC member, implemented Jan 1, 2023 (nursecompact.com NLC map PDF).
+
+## Ohio wave 2 — graduate APRN programs (added 2026-12-10)
+
+Ohio now totals **80 schools / 294 programs / 64 agreements**. Wave 2 added **119 graduate APRN programs at 22 schools** (21 already on
+the site plus one new school, Antioch University; verified 2026-12-10 from each school's own site by eight parallel research agents; merged
+into the wave-1 file with the same rules as build_state.py: graduate programs are open entry and carry no NCLEX figure; wave-1 records,
+pass rates, admissions and tuition are unchanged).
+
+- **Roster:** the Ohio board's approved-programs list covers pre-licensure only, so each built school's own site was checked, cross-checked
+  with COA's list of accredited nurse anesthesia programs (Dec 1, 2026: nine Ohio programs, all included — Akron, Ohio University-OhioHealth
+  Grant Medical Center, UC, Case Western's two programs (FPB and Cleveland Clinic/FPB), Ohio State, Ursuline with Somnia, UToledo, and
+  Youngstown State with the St. Elizabeth Health Center School for Nurse Anesthetists, whose DNP YSU grants) and ACME (Case Western, Ohio
+  State, UC). A discovery agent found one new nonprofit: **Antioch University** (Yellow Springs; Otterbein's graduate NP programs moved to
+  Antioch's Graduate School of Nursing and Health Professions from January 2026).
+- **Programs:** Case Western 11 (FNP, AGPCNP, AGACNP, PNP primary and acute, PMHNP, NNP, WHNP, nurse-midwifery MSN; two nurse anesthesia
+  DNPs), Ohio State 15 (online FNP, AGPCNP, acute care PNP, NNP, PMHNP as MSN and BSN-to-DNP; on-campus AGACNP, primary care PNP, WHNP and
+  nurse-midwifery MSN; nurse anesthesia DNP), UC 10 (online FNP, AGPCNP, WHNP, nurse-midwifery MSN; AGACNP MSN; FNP, AGPCNP, PMHNP, AGACNP
+  BSN-to-DNP; nurse anesthesia DNP), Kent State 12 (FNP, AGPCNP, AGACNP, PMHNP, WHNP, adult-gero CNS as MSN and BSN-to-DNP), Herzing Akron 12
+  (FNP, AGPCNP, AGACNP, PMHNP, primary care PNP, WHNP as MSN and BSN-to-DNP, online through Herzing University Online, which lists Ohio as
+  eligible), Akron 6 (AGPCNP, PNP primary/acute/combined, PMHNP, nurse anesthesia), Wright State 6, Cedarville 6, UToledo 5, Ursuline 5,
+  Ohio University 4, Ashland 4, Antioch 4 (online FNP and PMHNP, MSN and BSN-to-DNP), Mount Carmel 3, Xavier 3, Youngstown State 3, Cleveland
+  State 2, Walsh 2, Miami 2, MVNU 2 (BSN-to-DNP only), Mount Union 1, Franciscan 1. By credential: FNP 29, PMHNP 24, AGACNP 15, PNP 14,
+  AGPCNP 12, CRNA 9, WHNP 7, NNP 4, CNM 3, CNS 2.
+- **No APRN program:** Baldwin Wallace, John Carroll (DNP only "proposed"), Hiram, Aultman, Capital (MSN not accepting applications),
+  Otterbein (NP programs moved to Antioch; its OhioHealth nurse anesthesia program is closed to new applicants, Class of 2026 is the last),
+  Ohio Northern, Muskingum, Shawnee State, Mount St. Joseph, Christ College, Good Samaritan, Wittenberg, Kettering, BGSU, Mercy College,
+  Findlay, Heidelberg, the hospital diploma schools, OIAH, and all community colleges/career centers. Discovery: Lake Erie, Ohio Dominican,
+  Ohio Christian, Tiffin, Wilmington, Defiance, Bluffton and Central State have none; Lourdes, Notre Dame College and Union Institute closed.
+- **Left out:** Ohio State's on-campus AGACNP, primary care PNP, WHNP and nurse-midwifery BSN-to-DNPs (only sample plans of study in the
+  2026-27 DNP handbook; nursing.osu.edu 403, admitting status unconfirmed); Kent State's pediatric primary care NP ("not being accepted");
+  Malone's MSN (FNP/AGACNP; no longer on the redesigned site, old pages 404, catalog 403 — may be discontinued); Walsh's BSN-to-DNP FNP (not
+  on current pages); YSU's old nurse anesthesia MSN (closed to applications); Franklin University's MSN FNP (franklin.edu 403 on every page);
+  UC PMHNP MSN (only a post-master's certificate). Post-master's certificates and DNPs, education/leadership MSNs and PhDs are out of scope.
+- **Known gaps:** nursing.osu.edu returned 403, so Ohio State records come from online.osu.edu pages, the 2026-27 MS and DNP handbooks and
+  the registrar's fee table; its four on-campus MSN tracks are "couldn't be checked" admissions placeholders. bulletin.case.edu,
+  catalog.kent.edu, bulletin.uakron.edu, catalog.ysu.edu, catalog.wright.edu, catalog.utoledo.edu, catalog.walsh.edu, catalog.malone.edu and
+  catalog.hiram.edu refused or returned 403 (Case MSN minimum GPA, Akron NP credits/length/deadlines and UToledo MSN credits not published on
+  readable pages).
+- **Flagged for the owner:** Antioch's graduate nursing program is **not yet CCNE-accredited** (seeking initial accreditation, decision
+  expected late spring 2028), and its programs are online nationwide (the Ohio link is its Yellow Springs address and the Otterbein origin);
+  MVNU's new DNP shows no CCNE accreditation; Ashland's MSN is "pursuing initial accreditation" (its DNP is accredited); UToledo's nurse
+  anesthesia program recently transferred to the university ("new for Summer 2027" vs a Summer 2028 cycle); Herzing's 12 online programs are
+  counted under its Akron campus. Conflicts on schools' own pages (in each card's notes): Kent State MSN GPA (2.75 on kent.edu vs 3.0 on its
+  online-degrees page, which also lists statistics), UToledo RN license (Ohio and Michigan vs state of residence/clinicals), Case Western
+  credits and CRNA experience rules, Ohio State CRNA deadline and NNP format, Akron CRNA GPA (3.0 vs 3.4 in nursing courses), YSU GRE rule and
+  accreditation labels, Ohio University CRNA deadline and FNP length, Mount Carmel PMHNP credits and deadlines, Xavier start terms, Miami
+  PMHNP GPA wording, UC FNP experience wording, Ursuline MSN start terms, Walsh PMHNP state list, MVNU tuition.
+- **Spot check (2026-12-10, against the cited pages):** Xavier MSN FNP (46 credits, 600 practicum hours, 28 months, 100% online, no minimum
+  GPA with "a strong applicant will have a 3.0", no GRE, statistics with C, 1 year of experience, Spring 2027 Dec 18, 2026 / Summer 2027
+  May 3, 2027 deadlines, $739 per credit 2026-27, CCNE: match), Ursuline/Somnia nurse anesthesia DNP (36 months hybrid with a yearly campus
+  visit, 3.0 cumulative and 3.2 prerequisite GPA, 10-year recency, one year of critical care within three years of start, CCRN with the
+  testing-suspension note, 8 hours shadowing, interview, January 2028 cohort due April 1, 2027, COA next review Spring 2029: match), Kent
+  State MSN FNP (competitive, no exam, March 1/October 1/March 1 priority deadlines, 4-5 semesters, 35-credit concentration, CCNE, $631 per
+  credit Ohio resident, pediatric primary care not accepting: match; GPA corrected from 2.75 to "2.75 or 3.0, check with the school" for all
+  six Kent MSN records after the online-degrees page gave 3.0).
+- **Admissions:** 119 records (115 filled, 4 placeholders: Ohio State's on-campus MSN tracks). Ohio now has 294 admissions records (277
+  filled, 17 placeholders).
+- **Tuition:** `OH.tuition` unchanged (62 schools); Antioch is graduate-only, so it has no Scorecard undergraduate tuition (left out, as
+  with Frontier in Kentucky).
