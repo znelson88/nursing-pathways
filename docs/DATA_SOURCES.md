@@ -3204,3 +3204,59 @@ pass rates, admissions and tuition are unchanged).
   filled, 17 placeholders).
 - **Tuition:** `OH.tuition` unchanged (62 schools); Antioch is graduate-only, so it has no Scorecard undergraduate tuition (left out, as
   with Frontier in Kentucky).
+
+## Florida wave 1 — public institutions (added 2026-12-10)
+
+**51 schools / 122 programs / 22 agreements** in `data/schools/fl.js` (verified 2026-12-10 from each school's own site by eight parallel
+research agents), with structured admissions for every program. Florida is very large (313 approved RN programs, most of them private
+for-profit), so it is split into waves: **wave 1 = every public institution** (the 28 Florida College System colleges, 10 state
+universities, 13 district technical colleges) with its pre-licensure programs and RN-to-BSN; **wave 2 = private nonprofits**
+(e.g. Keiser, Nova Southeastern, Barry, University of Miami, AdventHealth, Jacksonville, Herzing, Saint Leo, Southeastern, University of Tampa,
+plus an ownership check of the small schools Scorecard doesn't list); **wave 3 = graduate APRN programs**.
+
+- **Roster:** the Florida Board of Nursing's "Nursing Education Programs" search (mqa-internet.doh.state.fl.us/MQASearchServices/NursingPrograms,
+  linked as "Program Search" from floridasnursing.gov/education-and-training-programs/; "View List" with no filters), read 2026-12-10: 313 RN
+  programs (172 associate, 123 baccalaureate, 13 diploma, 5 direct-entry master's), status Accredited 171 / Approved 120 / Probationary 22.
+  Board license numbers map to NCSBN program codes (704063 -> US70406300; five-digit numbers such as 70482 -> US70408200).
+- **NCLEX-RN:** the NCSBN "Report 4 - Jurisdiction Program Summary of all First-Time Candidates" yearly files the board posts on the same page
+  (calendar 2025: pdfs/2025 RN Report 4 ...; 2024: pdfs/Report4–RN-2024-JurisdictionProgramSummary.pdf; 2023: forms/2023 RN Report 4 ... (2).pdf).
+  Each program page's grand-total row gives first-time tested/passed for the year; cards show 2023-2025 with counts. **Cross-check:** for 2025 the
+  named programs plus the "special program codes" row add up to 17,412 tested / 14,244 passed against the board-posted annual Report 6 Florida
+  total of 17,402 / 14,239 (within 0.06%). ADN and BSN figures are stored per school (`<id>|adn`, `<id>|bsn`), so a college's LPN/paramedic
+  bridge and a university's accelerated BSN show the school's board figure (Florida reports one code per program). Palm Beach State (Lake Worth,
+  Belle Glade) and College of Central Florida (Ocala, Lecanto) are shown by campus. Not used: FAU's second code US70517200 (not on the roster
+  any more; 14 takers in 2025) and a second Tallahassee code US70416300 (no 2025 takers). New, no results yet: the RN diplomas at Immokalee,
+  Lorenzo Walker, Pinellas, Suncoast, Withlacoochee, First Coast, RiverOak, Marion, Lively, Emerald Coast and Okaloosa technical colleges, and
+  UWF's Direct Entry MSN. Big Bend and Fort Myers technical colleges have their first (2025) results.
+- **Board probation (shown in the notes):** Miami Dade College ADN, Broward College ADN, South Florida State College ADN, Tallahassee State
+  College ADN (Tallahassee's own page cites first-time rates of 71.7% and 69.89%).
+- **Programs not recorded / closed:** UNF's accelerated second-degree BSN (discontinued; final cohort Spring 2025); USF's online RN-to-BSN (USF's
+  current pathways page lists none; catalog blocked); FSU has no RN-to-BSN and no separate accelerated BSN today; FGCU lists no RN-to-BSN;
+  USF Sarasota-Manatee's accelerated BSN is no longer accepting applications (Tampa and St. Petersburg still run); SCF's evening/weekend RN track
+  is paused; Broward's part-time ADN is on hold; MDC's Professional Nursing (LPN-RN) certificate pages return 404 (not recorded).
+- **Agreements:** 20 internal ADN-to-own-RN-to-BSN steps and 2 named articulations (Valencia and Seminole State concurrent ASN-to-BSN with
+  UCF). UCF's statewide concurrent track (any Florida College System ASN), DirectConnect to UCF (general AA guarantee) and the statewide
+  RN-to-BSN articulation agreement name no specific nursing partner, so they are not agreements.
+- **Technical colleges:** typed community college (no technical-college type). Their RN diplomas are LPN-to-RN programs (`bridge_from: "lpn"`
+  where the school's own page or program title says LPN-RN). **Couldn't be checked** (placeholders): Immokalee and Lorenzo Walker
+  (collierschools.com 403), Pinellas (myptc.edu 403), Suncoast, Emerald Coast and RiverOak (pages built by script, title only), First Coast and
+  Okaloosa (no RN page on the school's site although the board lists the program — owner may want to confirm), Big Bend (no exam/selection/
+  deadline published), Tallahassee State's LPN bridge (catalog 403). Pinellas and Suncoast carry no `bridge_from` (only search snippets say LPN-only).
+- **Odd items kept with "check with the school":** MDC's transition track is for holders of "a license or certificate in specific healthcare
+  fields" (shown to LPN and paramedic starters); FGC runs two LPN bridges (day, and part-time evening `fgc-adn-lpn-bridge-evening`); MDC's
+  Accelerated Option (`mdc-adn-accelerated`) is an AS for bachelor's holders; FIU's foreign-educated-physician track is stored as an ABSN;
+  Pensacola State's college-wide sheet ranks by completion date while its program page uses points; FGC and Tallahassee State ADNs report ACEN
+  "Continuing Accreditation with Conditions"; Valencia dropped its points rubric from Fall 2026 (TEAS 78, ranked by TEAS then prerequisite GPA).
+- **Blocked catalogs (403):** Broward, Valencia, Lake-Sumter, Polk State, USF, SFSC, FGCU, Tallahassee State, FAMU, St. Johns River, Pensacola
+  State; program pages were used instead.
+- **Spot check (2026-12-10, against the schools' pages):** Valencia ADN (TEAS 78, 3 attempts in 12 months, ranking, 3.0 prerequisite GPA,
+  course list, 4 semesters, ACEN, Summer 2027 window Jan 1-15, $15 fee, $4,460 non-tuition costs, UCF concurrent option — all confirmed from the
+  admission guide PDF and program page); UF traditional BSN (3.0 GPAs, HESI A2 once/no minimum, Feb 1, 2027 deadline, eight prerequisites,
+  bachelor's holders to the ABSN, $212.74/credit, CCNE confirmed; fixed the foreign-language wording and dropped an unstated "60 credits");
+  UCF online RN-to-BSN (2.8 GPA, license, Mar 1/Jun 1/Nov 1 deadlines, 30 credits, prerequisites, all qualified admitted, UCF Online $179.19/credit
+  2026-27, CCNE — confirmed).
+- **Admissions:** 122 records: 112 filled from the schools' pages, 10 "couldn't be checked" placeholders (listed above).
+- **Tuition:** College Scorecard 2025-26 for 38 schools (the 28 colleges and 10 universities, mapped by unit id). Florida College System
+  colleges charge one statewide resident rate (no district rate), so they are labeled in-state. The 13 district technical colleges have no
+  Scorecard tuition (clock-hour programs).
+- **NLC:** Florida is a compact state (implemented Jan 19, 2018, nursecompact.com NLC map).
