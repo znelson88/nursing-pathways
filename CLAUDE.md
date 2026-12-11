@@ -409,6 +409,11 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   Florida now **78 schools / 177 programs / 24 agreements**; `FL.tuition` covers 58 schools. Utica's St. Petersburg site (closed), LMU's Tampa ASN
   (closing) and NSU's direct-entry MSN (not on NSU's site) not recorded; small schools not on College Scorecard left out (ownership unconfirmed).
   **Graduate APRN programs are wave 3.**
+- Florida wave 3 (2026-12-11): graduate APRN layer added from each school's own site (cross-checked with the COA and ACME lists): 95
+  NP/CRNA programs at 22 schools (FIU, Herzing's online tracks, USF, UM, NSU, PBA, UF, Barry, FAU, FGCU, JU, UNF, FSU, UCF, Keiser and others; no
+  new schools). Florida now **78 schools / 272 programs / 24 agreements**; FNP, adult-gero, peds, PMHNP, WHNP and CRNA (all nine COA programs)
+  routes stay in Florida; no midwifery, neonatal NP or CNS program is open in Florida. St. Thomas's MSN NP tracks, FSU's BSN-to-DNP PMHNP,
+  AdventHealth's online FNP (site 403) and LMU Tampa/NSU nurse anesthesia (not on COA's list) left out and flagged.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL. The scheduled task
