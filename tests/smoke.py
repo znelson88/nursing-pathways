@@ -440,6 +440,14 @@ with sync_playwright() as p:
     check("schools FL: pass rates come from the Florida Board of Nursing reports",
           d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"floridasnursing.gov\"]')") and "2025" in d.inner_text("#route .pcard")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Florida wave 2: private nonprofits (Keiser's many campuses as one school; board figures shown by campus).
+    d.goto(BASE + "/schools.html?job=rn&state=FL"); d.wait_for_timeout(500)
+    check("schools FL: comparison now lists 60+ Florida start schools incl. private nonprofits",
+          d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 60 and "Keiser" in d.inner_text("#route"))
+    d.goto(BASE + "/schools.html?job=rn&state=FL&school=keiser"); d.wait_for_timeout(400)
+    check("schools FL: Keiser route shows board pass rates by campus without NaN or undefined",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"floridasnursing.gov\"]')") and "Tallahassee" in d.inner_text("#route")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
