@@ -3372,3 +3372,78 @@ CNS program is open in Florida, so those routes fall back out of state.
   Johns/Clay/Nassau placements: match; the 3.0 minimum is a nursing GPA, so the overall-GPA field became "see_text" on all four JU records).
 - **Admissions:** 95 records (94 filled, 1 placeholder: AdventHealth DNAP). Florida now has 272 admissions records (254 filled, 18 placeholders).
 - **Tuition:** `FL.tuition` unchanged (58 schools).
+
+## West Virginia (added 2026-12-11)
+
+**22 schools / 73 programs / 10 agreements** in `data/schools/wv.js` (verified 2026-12-11 from each school's own site by five parallel
+research agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** West Virginia Board of Registered Nurses "WV State Approved Nursing Programs" page
+  (wvrnboard.wv.gov/education/wv-state-approved-nursing-programs, read 2026-12-11) and its "Approved Prelicensure Nursing Education Programs
+  List" PDF (wvrnboard.wv.gov/media/464/download, created Oct 30, 2026): 11 BSN schools, 21 ADN schools/sites and one diploma program
+  (WVU Medicine Center for Nursing Education). Track-level detail (campuses, LPN/paramedic bridges, approval status, closed tracks) comes from the
+  board's pass-rate table below. Graduate tracks were confirmed on each school's site and against the COA list (Dec 1, 2026: WVU DNP and
+  CAMC/University of Charleston DNAP) and the ACME directory (no West Virginia program).
+- **NCLEX-RN:** the board's "Nursing Education Programs NCLEX-RN Licensure Exam Pass Rate and Approval Status Table"
+  (wvrnboard.wv.gov/media/130/download, linked from the In-State Nursing Education Program Resources page; created Nov 5, 2026): first-time
+  pass rates for every program track by calendar year 2011-2025, with first-time counts ("x of y") for 2025 only. Parsed row by row (each row
+  runs consecutively up to 2025); every 2025 rate matches its own count, and the 60 rows with 2025 counts add up to 1,430 of 1,658 against the
+  board's printed state total of 1,429 of 1,657 (one tester apart). Cards show 2023-2025 by campus or track (2025 with counts). New, no
+  graduates tested yet: WVU's Beckley/Keyser LPN-to-BSN, WVU Medicine's diploma (Morgantown, Martinsburg [board: Berkeley], Wheeling),
+  Concord's BSN, WV State's LPN-to-BSN, Davis & Elkins's accelerated BSN, WV Wesleyan's LPN-to-BSN and Bethany campus BSN, Eastern's LPN-to-ADN
+  hybrid and Southern's LPN-to-ADN. No board figure 2023-2025: Fairmont State BSN (last tested 2022), WV Northern's Wheeling LPN-to-ADN (none
+  tested since 2014; the school advertises a May 2027 cohort) and Fairmont's Hybrid/Weekend ASN (no separate board row).
+- **Scope and exclusions:** excluded as private for-profit: **Laurel College of Technology** (College Navigator 250027, private for-profit;
+  catalog names an individual owner), **Salem University** (WV Economic Development Authority filing, July 2025: "a private for-profit
+  university"), **West Virginia Junior College** (its Statement of Legal Control: "a private, proprietary corporation") and **Med-Care Training
+  Center** (catalog lists an individual owner/administrator; nothing says nonprofit; its LPN-to-ADN is "upcoming" with provisional approval).
+  **Valley College** is included: its 2026-27 catalog says it "achieved non-profit status from the US Department of Education" in 2025
+  (owned since 2023 by Franciscan Services, a Hilbert College subsidiary), and College Scorecard lists Valley College-Beckley as private
+  nonprofit. Not recorded: **Pierpont CTC** (provisional LPN/paramedic-to-ADN hybrids; its board minutes target an AY2027-28 start; no program
+  page), **Glenville State** (provisional ADN; HLC review pending; no application yet), WV Northern's New Martinsville ADN ("No Admissions"),
+  Marshall's MOVC BSN and the Glenville cooperative BSN (board: Closed), WVJC Bridgeport (Closed), Salem's original ADN (Closed), Shepherd's
+  RN-to-BSN (discontinued), the Marshall/CAMC nurse anesthesia program (last students finish Spring 2026; CAMC now partners with UC), WVU's PMHNP
+  (post-graduate certificate only), WVU/Marshall DNPs (post-master's), MSN education/leadership tracks, and BridgeValley's "Vo Tech Practical
+  Nurse to ADN" and "High School to Accelerated ADN" (WIN Academy) tracks (no admission details readable).
+- **Programs:** 7 public community/technical colleges and branch campuses (BridgeValley, Southern WV, New River, Blue Ridge, Eastern, WV
+  Northern, WVU Parkersburg), 9 public universities (WVU incl. Beckley, Keyser and Bridgeport; Marshall; Shepherd; Concord; Bluefield State;
+  WV State; Fairmont State; West Liberty), 4 private nonprofit colleges (Davis & Elkins, University of Charleston, WV Wesleyan, Wheeling),
+  the St. Mary's/Marshall cooperative ADN (St. Mary's Medical Center, nonprofit; Marshall awards the degree), the WVU Medicine diploma school
+  and Valley College. Graduate: FNP at WVU, Marshall, Shepherd (BSN-to-DNP), UC, WV Wesleyan (MSN and BSN-to-DNP) and Wheeling; PMHNP at
+  Marshall, Shepherd and WV Wesleyan; nurse-midwifery at Marshall and WV Wesleyan; nurse anesthesia at WVU (DNP) and UC/CAMC (DNAP).
+  **Marshall's and WV Wesleyan's PMHNP and nurse-midwifery tracks are delivered with Shenandoah University (Virginia)**, noted on the cards.
+- **Agreements (10):** WVU RN-to-BSN partner pathways listed on WVU's page (BridgeValley 3+1, Blue Ridge, Eastern, New River, WV Northern;
+  WV Northern also from a 2021-22 WVNCC/WVU articulation PDF) and internal steps (WVUP, Bluefield State, UC ADN to RN-BSN; Wheeling RN-BSN to
+  MSN-FNP; WV Wesleyan BSN early assurance into its MSN).
+- **Nurse Licensure Compact:** West Virginia **is** a member (board's Multistate Licensure page: "an active member of the Nurse Licensure
+  Compact"). Added `WV` to `NLC`.
+- **Admissions:** 73 of 73 programs filled; no "couldn't be checked" placeholders, but some records are thin: **BridgeValley** (the
+  research agent's fetches got 403; the program page reads fine directly, so all three BridgeValley records use its general AAS
+  requirements - 3.0 high-school / 2.5 college GPA, TEAS VII 60%, Feb 28 / Sept 15 priority deadlines - and say option-specific rules are in the
+  unreadable catalog; an older 2021 advanced-placement PDF the agent cited is now 404 and was dropped), **Bluefield State's accelerated ADN**
+  (page content loads by script: only the school's 2026 TEAS sheet, 58.7 minimum, was readable; GPA, prerequisites, length and deadline left
+  blank rather than taken from search snippets), **St. Mary's** (st-marys.org fails with a certificate error; its packet couldn't be read),
+  **Shepherd BSN** (prerequisites listed by course code only; titles couldn't be confirmed, so the codes are shown and filed as "other"),
+  WV Wesleyan's Bethany cohort (no published criteria) and Concord's RN-to-BSN (2023 brochure). Concord's 70% TEAS was confirmed on the page
+  directly. Deadlines keep only years the schools print.
+- **Spot check (2026-12-11):** Southern WV CTC ADN (60 credits over four semesters from the curriculum sheet, $215 per credit in-state plus
+  $75 per credit nursing fee 2026-27 from the business office page, TEAS 60%, 2.0 college GPA, October 2026 - March 15, 2027 window, ACEN
+  continuing) matched; fixed: the high-school GPA counts when no college courses have been taken (the record had said "fewer than 12
+  credits"). Marshall BSN (2.5 GPA + ACT 21, ACT 24+ automatic admit, Nov 15 - Jan 15, freshman courses C or better by July 15, score sheet
+  points for CHM 205/BSC 227/BSC 228/MTH 121 grades, GPA by credit hours, ACT 22-24/25-29/30+ = 3/5/7, degree and LPN/medic points, ACEN)
+  matched. UC/CAMC nurse anesthesia DNAP (36 months / nine semesters, 3.0 GPA, BSN, RN license, ICU experience and currently working in ICU,
+  ACLS/BLS/PALS, Dec 14, 2026 deadline for Fall 2027, review then in-person interview, $35,655 per year 2026-27, COA) matched; fixed: the page
+  asks for one year of ICU experience, not "full-time".
+- **Tuition:** `WV.tuition` covers 18 schools (College Scorecard 2025-26). WV community and technical colleges charge one statewide in-state
+  rate, so no in-district labels. Left out: WVU Medicine CNE and St. Mary's (hospital schools; Scorecard matched unrelated practical-nursing
+  schools) and Valley College (Scorecard has no tuition figure).
+- **Known gaps / owner attention:** **Low board pass rates** (board standard: 80% first-time): **Wheeling University BSN** 68.4% (2025),
+  46.2% (2024), 28.6% (2023); Bluefield State LPN-to-ADN 50% (2025) and 66.7% (2024), Beckley LPN-to-ADN 70% (2025), Bluefield ADN 72.4% and
+  Beckley ADN 78.3% (2025); BridgeValley ADN 72.4% and its Vo Tech PN-to-ADN 66.7% (2025); New River LPN-to-ADN 68.4% (2025); Shepherd BSN 78.1%
+  (2025); Valley College Beckley 79.3% (2025); Blue Ridge accelerated ADN 77.8% (2024). **Fairmont:** the board's 2026 list calls the BSN school
+  "Fairmont University" while the school still says Fairmont State University (no rename found). **New River's** page says initial ACEN
+  accreditation while its March 2026 fact sheet says candidacy to March 2027. **WV State** calls its LPN-to-BSN provisionally approved (board
+  table: full approval) and its deadline pages still show 2025 cohorts. **Eastern's** ADN admits every two years (Fall 2026 closed; next dates
+  not posted). **Davis & Elkins's** "accelerated BSN" is a 3-year BSN for first-time students, recorded as a BSN, not a second-degree ABSN.
+  Conflicting school pages are noted on the cards (WVU minimum grade C vs C-, Shepherd Sept 1 vs Sept 15 spring deadline, UC TEAS 58.7% vs 60%,
+  Bluefield TEAS sheet vs page, WV Wesleyan graduate tuition, Wheeling second-degree cost).

@@ -459,6 +459,22 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=pmhnp&state=FL&school=valencia"); d.wait_for_timeout(400)
     check("schools FL: a psychiatric NP route renders without NaN or undefined",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # West Virginia (thirty-fourth state, one wave incl. graduate APRN): WV Board of Registered Nurses approved-programs list
+    # and its program pass-rate and approval table (2011-2025); compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=WV"); d.wait_for_timeout(500)
+    check("schools WV: comparison lists 15+ West Virginia start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 15)
+    check("schools WV: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=WV&school=southern-wv-ctc"); d.wait_for_timeout(400)
+    check("schools WV: pass rates come from the WV Board of Registered Nurses table",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"wvrnboard.wv.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=WV&school=southern-wv-ctc"); d.wait_for_timeout(400)
+    check("schools WV: a Family NP route from Southern WV stays in West Virginia",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='West Virginia')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=WV&school=southern-wv-ctc"); d.wait_for_timeout(400)
+    check("schools WV: a nurse anesthesia route finishes at a West Virginia program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='West Virginia')"))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
