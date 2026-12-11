@@ -3316,3 +3316,59 @@ method (board-posted NCSBN Report 4 files, 2023-2025 first-time with counts) as 
 - **Tuition:** College Scorecard 2025-26 added for 20 schools (Keiser mapped to its Fort Lauderdale main campus, Herzing to Orlando); ANHO and
   SABER have no Scorecard tuition; the out-of-state universities (Inter American, Excelsior, LMU, WGU, Indiana State) are left out because their
   Scorecard figures are for other states' campuses. Florida now has tuition for 58 schools.
+
+## Florida wave 3 — graduate APRN programs (added 2026-12-11)
+
+Florida now totals **78 schools / 272 programs / 24 agreements**. Wave 3 added **95 graduate APRN programs at 22 schools already on the
+site** (no new schools; verified 2026-12-11 from each school's own site by eight parallel research agents; merged into the wave-1/2 file with
+the same rules as build_state.py: graduate programs are open entry and carry no NCLEX figure; earlier records, pass rates, admissions and
+tuition are unchanged). By credential: FNP 29, AGPCNP 17, PMHNP 16, AGACNP 14, CRNA 9, PNP 6, WHNP 4. No nurse-midwifery, neonatal NP or
+CNS program is open in Florida, so those routes fall back out of state.
+
+- **Roster:** the Florida board lists pre-licensure programs only, so each built school's own site was checked and cross-checked with COA's
+  List of Accredited Educational Programs (Dec 1, 2026): nine Florida nurse anesthesia programs, all included — University of Miami,
+  FGCU, Barry (Hollywood), UNF, FIU, Keiser (Naples), AdventHealth University (Orlando), FSU (Panama City) and USF (Lincoln Memorial's
+  program is listed under Harrogate, TN; see below). ACME's directory lists no Florida midwifery program. Wolford College (Naples) is not
+  on the COA list and has no current program.
+- **Programs by school:** FIU 10 (MSN FNP, AGPCNP, AGACNP, primary care PNP, PMHNP; BSN-to-DNP FNP, AGPCNP, PNP, PMHNP; nurse anesthesia DNP),
+  Herzing 12 (online MSN and BSN-to-DNP in FNP, AGACNP, AGPCNP, PMHNP, PNP, WHNP, counted under its Orlando/Tampa campuses as in Ohio; Florida
+  listed as eligible), USF 7 (MSN and BSN-to-DNP FNP, AGACNP, AGPCNP; nurse anesthesiology DNP), University of Miami 7 (MSN and BSN-DNP FNP,
+  AGACNP, AGPCNP; nurse anesthesia DNP), NSU 6 (MSN and BSN-to-DNP FNP, AGACNP, PMHNP), PBA 6 (MSN and BSN-entry DNP FNP, PMHNP, AGPCNP), UF 5
+  (BSN-to-DNP FNP, AGACNP, acute and primary care PNP, PMHNP), Barry 5 (MSN and post-baccalaureate DNP FNP, AGACNP; nurse anesthesiology DNP),
+  FAU 5, FGCU 4 (BSN-to-DNP FNP, PMHNP, new AGPCNP; nurse anesthesiology), Jacksonville 4, UNF 3, FSU 3 (BSN-to-DNP FNP, AGACNP; nurse anesthesia
+  DNAP), UCF 3 (BSN-to-DNP FNP, AGPCNP, AGACNP), Keiser 3 (MSN FNP, WHNP; DNAP), Florida Southern 3, FAMU 2 (MSN AGPCNP, WHNP), UTampa 2, WGU 2
+  (online MSN FNP, PMHNP; Florida eligible), AdventHealth 1 (DNAP), UWF 1 (MSN FNP), Ana G. Méndez 1 (MSN FNP).
+- **No open APRN program:** Bethune-Cookman (MSN education only), St. Thomas (see below), Southeastern (MSN administration/education; seu.edu
+  403), Saint Leo, Webber, Ave Maria, Excelsior, Baptist University of Florida, Florida College, Pensacola Christian (MSN education for employees),
+  Inter American Orlando, all Florida College System and technical colleges. UCF has no MSN NP tracks and no nurse anesthesia program.
+- **Left out (flagged for the owner):** **St. Thomas University** — its 2025-26 catalog still lists MSN FNP/AGNP/PMHNP and BSN-to-DNP, but its
+  current site shows only post-master's routes, the old pages 404 and its CCNE statement names only baccalaureate, post-master's certificate and
+  DNP programs (likely discontinued; check). **FSU PMHNP BSN-to-DNP** — the track page shows a BSN-to-DNP plan but also asks for an APRN
+  license, and FSU's How to Apply page gives PMHNP requirements only for certified APRNs (unclear whether BSN applicants are admitted).
+  **AdventHealth University's online MSN and BSN-to-DNP FNP** — ahu.edu returned 403 on every page, open status for the next term unconfirmed.
+  **Lincoln Memorial's Tampa nurse anesthesia DNP** — in LMU's June 2026 Tampa catalog, but no first Tampa cohort is published, LMU says it is
+  still seeking approval to add 25 students, and COA lists only the Harrogate program. **NSU nurse anesthesia DNP** — announced in October 2025,
+  but the program page 404s and COA does not list it. Jacksonville's AGACNP ("not accepting new applications") and its BSN-to-DNP AGACNP. Ana G.
+  Méndez–Gurabo's separate Florida branch FNP ("not admitting new students"). Post-master's certificates and DNPs, education/leadership MSNs and
+  PhDs are out of scope.
+- **Excluded — for-profit or ownership unconfirmed:** South University (Tampa MSN FNP; excluded as for-profit, as in wave 2), Miami Regional
+  University and Florida National University (for-profit, wave 2), University of St. Augustine (Miami; not researched, ownership unconfirmed).
+- **Known gaps:** ahu.edu returned 403, so AdventHealth's DNAP card carries only what COA's list states (36 months, May start, Orlando,
+  continued accreditation to May 2030); its admissions record is a "couldn't be checked" placeholder. FAU's BSN-to-DNP admission pages load by
+  script, so their GPA, deadline and start term are left blank (GRE not required is confirmed). catalog.fgcu.edu, catalog.uwf.edu,
+  catalog.pba.edu, nursinghelp.stu.edu and nursing.flsouthern.edu refused or returned 403; the schools' program pages were used instead.
+- **Conflicts on schools' own pages (in each card's notes, "check with the school"):** UF DNP credits (75-78 vs 75-76), UCF FNP/AGPCNP clinical
+  hours and credits, FGCU BSN-to-DNP credits (72-74 vs 81/83), FAU AGPCNP MSN credits (52 vs 49), Keiser DNAP start months and FNP clinical
+  hours, UM FNP statistics prerequisite and DNP length, Barry post-baccalaureate DNP requirements and CRNA chemistry rule, Barry AGACNP credits,
+  Jacksonville BSN-to-DNP PMHNP (listed in catalog, missing from the DNP FAQ), UWF FNP clinical hours and GRE/MAT rule, Florida Southern PMHNP
+  deadline year, FIU and FGCU nurse anesthesia review dates (school pages vs COA).
+- **Spot check (2026-12-11, against the cited pages):** FIU nurse anesthesia DNP (nine semesters/110 credits, 3.0 in the last 60 credits, one
+  year of critical care incl. PICU/NICU, CCRN, Feb 1 deadline, 55 admitted a year, COA continued accreditation to Fall 2033, 95% first-time pass
+  and 19% attrition: match; tuition figures confirmed on FIU's Tuition & Aid page, now cited in the cost basis). Barry MSN FNP (48 credits, 3.0,
+  nursing research and statistics with B or better, statistics within five years, one year of RN experience, one letter, interview, $1,050 per
+  credit, CCNE: match; length now notes the three-year course plan vs "about 24 months", and the deadline now says complete by August 15 for
+  fall, later applications space-available — fixed for the FNP and AGACNP MSNs). Jacksonville MSN FNP (24 months, fall-only on campus, GRE 290
+  waived at a 3.0 nursing GPA, statistics, one year of RN experience before clinicals, interview, $825 per credit 2026-27 plus NP fees, Duval/St.
+  Johns/Clay/Nassau placements: match; the 3.0 minimum is a nursing GPA, so the overall-GPA field became "see_text" on all four JU records).
+- **Admissions:** 95 records (94 filled, 1 placeholder: AdventHealth DNAP). Florida now has 272 admissions records (254 filled, 18 placeholders).
+- **Tuition:** `FL.tuition` unchanged (58 schools).

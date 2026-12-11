@@ -448,6 +448,17 @@ with sync_playwright() as p:
     check("schools FL: Keiser route shows board pass rates by campus without NaN or undefined",
           d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"floridasnursing.gov\"]')") and "Tallahassee" in d.inner_text("#route")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Florida wave 3 (graduate APRN programs checked on each school's site): NP and nurse anesthesia routes stay in Florida.
+    d.goto(BASE + "/schools.html?job=fnp&state=FL&school=valencia"); d.wait_for_timeout(400)
+    check("schools FL: a Family NP route from Valencia stays in Florida",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Florida')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=FL&school=valencia"); d.wait_for_timeout(400)
+    check("schools FL: a nurse anesthesia route finishes at a Florida program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Florida')"))
+    d.goto(BASE + "/schools.html?job=pmhnp&state=FL&school=valencia"); d.wait_for_timeout(400)
+    check("schools FL: a psychiatric NP route renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
