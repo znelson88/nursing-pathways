@@ -3447,3 +3447,79 @@ research agents), with structured admissions for every program. One wave: pre-li
   not posted). **Davis & Elkins's** "accelerated BSN" is a 3-year BSN for first-time students, recorded as a BSN, not a second-degree ABSN.
   Conflicting school pages are noted on the cards (WVU minimum grade C vs C-, Shepherd Sept 1 vs Sept 15 spring deadline, UC TEAS 58.7% vs 60%,
   Bluefield TEAS sheet vs page, WV Wesleyan graduate tuition, Wheeling second-degree cost).
+
+## South Carolina (added 2026-12-11)
+
+**34 schools / 86 programs / 21 agreements** in `data/schools/sc.js` (verified 2026-12-11 from each school's own site by five parallel
+research agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** South Carolina Board of Nursing (SC LLR) "Registered Nursing Programs Approved by the State Board of Nursing for South
+  Carolina" PDF (llr.sc.gov/nurse/pdf/NursingPrograms/RNPrograms.pdf, linked from the Board Approved Programs page; "Last Updated: July 2026"):
+  every ADN/AAS, BSN and entry-level master's (MEPN / "MSN-RN") program with its board approval status (Initial, Full, Conditional, Seeking
+  Approval) and national accreditation. Graduate APRN programs aren't on the roster; they come from each school's own site (MUSC's nurse
+  anesthesia program from its own page, which states COA accreditation).
+- **NCLEX-RN:** the board's two "NCLEX - RN Passing Rate" tables on its Examinations page: Associate Degree programs
+  (llr.sc.gov/nurse/pdf/NursingPrograms/NCLEXRNPassRate.pdf) and Baccalaureate programs ("NCLEX for RN bsn LLR BON web page.pdf"); first-time
+  takers testing Jan 1-Dec 31, calendar 2021-2025 with passed/tested counts. Cross-check: the per-program rows add up to the board's printed
+  South Carolina totals exactly for 2023 (2,577 of 2,741) and 2024 (2,807 of 2,964); for 2025 the passed count matches (2,946) and tested is
+  3,218 against the printed 3,215 (the three-tester gap sits in the garbled, excluded Southeastern College rows). Williamsburg Tech's row is
+  run together in the PDF text ("9 9 100.00% 71 1 63.64% ... 77 100.00%") and was read as 7/11 (2022) and 7/7 (2025); each rate confirms its
+  split. Every parsed rate was checked against the board's printed percentage. Cards show 2023-2025 (with counts); the board reports one
+  figure per school (all campuses), so USC Columbia's BSN and MEPN and Coker's BSN and MSN-RN have their own rows but other schools' BSN and
+  accelerated BSN tracks share one. BSN cards link the BSN table. New, no graduates tested yet: Coastal Carolina BSN, Clinton College BSN,
+  Southern Wesleyan BSN.
+- **Scope and exclusions:** excluded as private for-profit (College Scorecard ownership): **ECPI University** (Charleston ADN + BSN,
+  Columbia, Greenville), **Fortis College** (Columbia), **Galen College of Nursing** (Daniel Island, Myrtle Beach), **South University**
+  (Columbia), **Southeastern College** (Charleston, Columbia); **Arizona College of Nursing** (Greenville BSN, Initial) and **Chamberlain
+  University** (Greenville, Seeking Approval) aren't on Scorecard yet in SC and are excluded as for-profit chains, as in other states. Not
+  recorded: the **College of Charleston / MUSC BSN** (board: Seeking Approval; MUSC news says the SC Commission on Higher Education approved it
+  Nov 5, 2026, first class fall 2027), **Francis Marion's MSN AGACNP** (catalog: no longer enrolling), **Bob Jones's MSN AGACNP** (enrollment
+  contingent on approvals), **Southern Wesleyan's RN-to-BSN** (no longer offered), **USC Beaufort's RN-to-BSN** (not in the 2026-27 bulletin),
+  **Trident Tech's LPN-to-ADN** (couldn't be confirmed: site 403), post-master's certificates and DNPs, MSN education/leadership/CNL tracks.
+  **Claflin University** (private nonprofit, Orangeburg) was added for its online RN-to-BSN and MSN FNP (no pre-licensure program on the
+  roster).
+- **Programs:** 15 SC Technical College System colleges (ADNs; 12 LPN or LPN/paramedic bridges), USC Columbia (BSN incl. the USC Lancaster
+  collaborative site, MEPN, online RN-BSN, MSN FNP/AGACNP/PMHNP with BSN-to-DNP paths, new nurse-midwifery, and the Doctor of Nurse Anesthesia
+  Practice run with Prisma Health), USC Aiken (BSN also at USC Sumter and USC Union; RN-BSN), USC Beaufort (BSN at Bluffton, Beaufort and
+  Salkehatchie), USC Upstate (BSN; the Palmetto College RN-BSN), Coastal Carolina (new BSN; RN-BSN), Clemson (BSN, accelerated second degree in
+  Greenville, RN-BS, FNP/AGPCNP/PNP), MUSC (accelerated BSN, RN-BSN, MSN/DNP NP tracks incl. the new acute care PNP, nurse anesthesia DNAP),
+  Francis Marion (BSN, RN-BSN, FNP, PMHNP), Lander (BSN, RN-BSN), The Citadel (cadet BSN and the civilian evening BSN), and private nonprofits
+  Anderson (BSN, ABSN, RN-BSN, FNP and PMHNP as MSN and BSN-to-DNP), Bob Jones, Charleston Southern (BSN, ABSN), Clinton College (new BSN),
+  Coker (BSN, Health Professional-to-BSN bridge, RN-BSN, MEPN), Columbia International (BSN, RN-BSN), Newberry (BSN, RN-BSN), Southern Wesleyan
+  (new BSN) and Claflin.
+- **Agreements (21):** technical-college ADN to university RN-to-BSN links documented on the schools' own pages: Greenville Tech's "BSN
+  Bound" partners (Anderson, Clemson, Lander, MUSC, USC Aiken, USC Upstate), Lander's 2023 agreement with the SC Technical College System
+  (Spartanburg, Tri-County, York, Aiken, Midlands, Piedmont), USC Upstate (Spartanburg's Upstate Direct Connect, Tri-County's articulation
+  sheet, Piedmont, OCtech's AS RN-to-BSN transfer program), MUSC (Piedmont, Aiken), USC Aiken (Aiken), USC Columbia (Midlands) and Coastal
+  Carolina (Horry-Georgetown: HGTC's University Transfer page still lists it, though Coastal's old "1+2+1" pages are gone). The statewide SC
+  Nursing Transfer Block (at least 60 hours accepted from SC public ADN graduates) is noted on Francis Marion's RN-to-BSN card, not stored as agreements.
+  Greenville Tech → Lander rests on a 2019 Lander news release (Lander's handbook says to contact the school about current agreements).
+- **Nurse Licensure Compact:** South Carolina **is** a member (board's Nurse Licensure Compact page). Added `SC` to `NLC`.
+- **Admissions:** 77 of 86 programs filled; 9 "couldn't be checked" placeholders: **Trident Tech ADN** (tridenttech.edu and its catalog
+  403), **Central Carolina Tech** ADN and Transition (catalog 403; web pages state no criteria), **OCtech ADN** (its 2027-28 Admissions
+  Overview PDFs are encrypted), **Williamsburg Tech ADN** (criteria sections don't render), **Columbia International** BSN and RN-BSN
+  (catalog 403) and **Claflin** RN-BSN and FNP (nursing pages 404). Trident's program card rests only on the board roster (no school facts
+  could be read; values seen only in search-engine summaries were not used). Several schools print application windows without years; the
+  deadline text says so.
+- **Spot check (2026-12-11):** Midlands Tech ADN (68 credits, ACEN continuing, $14,008 estimated tuition excluding fees, ENG 101/PSY 201/BIO
+  210/MAT 110 with no grade below C, BIO/math within 5 years, 2.0 GPA, Jan 15-May 15 / May 25-Aug 25 / Sept 15-Jan 10 windows, retake rule)
+  matched; fixed: length (the page lays the 68 credits over six semesters; "5 semesters / 28 months" is only its on-time completion goal).
+  Clemson accelerated second degree (20 months, May start, Greenville, 3.0 cumulative or last-60-hours GPA, transfer application, Summer
+  2028 window Aug 1-Sept 15, 2027) matched; fixed: Clemson's only published figure is a $1,000-per-semester program fee on top of tuition, so
+  it is no longer shown as the program's cost (BSN and ABSN). MUSC nurse anesthesia DNAP (118 credits / nine semesters, 3.0 GPA, GRE below 3.6
+  within 5 years, one year of critical care excluding ER/PACU, prerequisites within ten years with C or better, up to 40 a year, July 1-Sept
+  15, 2027 for Summer 2028, $7,724 in-state per semester 2026-27 plus $1,600 fee, COA full accreditation June 2020) matched; fixed: an
+  "admitted average 3.5 GPA / 24 months ICU" line that couldn't be found on the page was removed.
+- **Tuition:** `SC.tuition` covers 33 schools (College Scorecard 2025-26). USC Columbia was matched by hand (UNITID 218663; the name match
+  picked USC Aiken). Left out: MUSC (Scorecard has no tuition figure). SC technical colleges charge separate in-county rates, but College
+  Navigator showed a high-traffic notice when checked, so their figures are labeled in-state rather than in-district (check before relabeling).
+- **Known gaps / owner attention:** **Board approval status:** The Citadel BSN, Coker BSN and Newberry BSN are on **Conditional** approval
+  (noted on the cards). **Low board pass rates** (board's 2025 deficiency line: 82.37%): **Florence-Darlington Tech ADN 52.5% (2025)**, Coker
+  BSN 61.5% (2025) and 68.4% (2024), Coker MSN-RN 60% (2025, 10 tested), Newberry BSN 65.4% (2025), OCtech ADN 75.8% (2025), The Citadel 75%
+  (2025 and 2024), Northeastern Tech 81.5% (2025). **Accreditation conflicts:** Francis Marion's 2026-27 catalog says ACEN, the board roster
+  says CCNE; USC's nurse-midwifery page says both "preaccredited" by ACME and "the state's only accredited" program; Coker's programs hold
+  NLN CNEA pre-accreditation (to Feb 28, 2027); Coastal Carolina states ACEN "Continuing Accreditation with Conditions"; Northeastern and
+  Williamsburg Tech list no national nursing accreditation (matches the roster). **Conflicting school pages** are noted on the cards (Anderson
+  graduate GPA 3.2 vs deadlines May 31/March 15; Coker RN-BSN GPA 3.0 vs 2.5; Charleston Southern TEAS vs Kaplan; York and TCL application
+  windows; Piedmont 36 vs 32 seats; Aiken Tech PSY 203). **Blocked sites:** fmarion.edu (Francis Marion facts from its catalog PDF),
+  tridenttech.edu, catalog.cctech.edu, catalog.ciu.edu, newberry.edu pages, bju.edu nursing page, several catalogs.

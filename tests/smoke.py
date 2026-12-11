@@ -475,6 +475,19 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=crna&state=WV&school=southern-wv-ctc"); d.wait_for_timeout(400)
     check("schools WV: a nurse anesthesia route finishes at a West Virginia program",
           d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='West Virginia')"))
+    # South Carolina (thirty-fifth state, one wave incl. graduate APRN): SC Board of Nursing approved RN programs list
+    # (July 2026) and its ADN and BSN NCLEX-RN passing-rate tables (2021-2025); compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=SC"); d.wait_for_timeout(500)
+    check("schools SC: comparison lists 25+ South Carolina start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 25)
+    check("schools SC: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=SC&school=greenville-tech"); d.wait_for_timeout(400)
+    check("schools SC: pass rates come from the SC Board of Nursing table",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"llr.sc.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=SC&school=greenville-tech"); d.wait_for_timeout(400)
+    check("schools SC: a Family NP route from Greenville Tech stays in South Carolina",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='South Carolina')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
