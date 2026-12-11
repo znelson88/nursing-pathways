@@ -3260,3 +3260,59 @@ plus an ownership check of the small schools Scorecard doesn't list); **wave 3 =
   colleges charge one statewide resident rate (no district rate), so they are labeled in-state. The 13 district technical colleges have no
   Scorecard tuition (clock-hour programs).
 - **NLC:** Florida is a compact state (implemented Jan 19, 2018, nursecompact.com NLC map).
+
+## Florida wave 2 — private nonprofits (added 2026-12-10)
+
+**27 more schools / 55 more programs / 2 more agreements**, so Florida is now **78 schools / 177 programs / 24 agreements** (verified
+2026-12-10 by six parallel research agents, each school's own site only). Same roster (board "Nursing Education Programs" search) and NCLEX
+method (board-posted NCSBN Report 4 files, 2023-2025 first-time with counts) as wave 1. Wave 3 (graduate APRN programs) is still to come.
+
+- **Included (ownership from College Scorecard, ownership 2 = private nonprofit, and the schools' own disclosures):** Keiser University (one
+  school: ADN at 16 board-listed campuses and BSN at 14, shown by campus; its catalog calls it a 501(c)(3) not-for-profit), University of Miami,
+  Barry, Nova Southeastern (BSN at Fort Lauderdale/Davie, Miami and Fort Myers), St. Thomas, Palm Beach Atlantic, Academy for Nursing and Health
+  Occupations ("a private, not for profit college"), SABER College, Ana G. Méndez University (ADN at Orlando, Miami Lakes, Tampa Bay; online
+  RN-to-BSN), Herzing (Orlando/Winter Park and Tampa: ADN, BSN, ABSN, LPN bridges, online RN-to-BSN), Ave Maria, AdventHealth University,
+  Bethune-Cookman, Florida Southern, Southeastern University, Webber International, Inter American University of Puerto Rico's Orlando
+  center (online, primarily Spanish; enrolled through a Puerto Rico campus), University of Tampa, Saint Leo (incl. a new direct-entry MSN),
+  Florida College, Excelsior University (new hybrid pre-licensure BSN in St. Petersburg, Florida residents only), Lincoln Memorial
+  University's Tampa/Brandon site (BSN, ABSN starting May 2027, RN-to-BSN), WGU's Florida pre-licensure BSN (board PROBATION) and RN-to-BSN,
+  Jacksonville University (BSN, ABSN with hospital partners, direct-entry MSN with Mayo Clinic), The Baptist University of Florida (new ADN
+  and BSN), Pensacola Christian College (CCNE program at a TRACS-accredited college) and Indiana State University (public; its online
+  LPN-to-BSN track lists Florida as an eligible state — the roster's Indiana State listing has no Florida NCLEX code, so which ISU program it
+  covers is unconfirmed).
+- **Excluded — private for-profit (Scorecard ownership 3 or the school's own disclosures):** Chamberlain, Galen, Rasmussen, South College,
+  South University, Arizona College, Jersey College, Florida National University, Miami Regional University, Daytona College, Southeastern
+  College, Florida Academy of Nursing, HCA Florida Mercy Hospital College of Nursing (HCA), FVI, Cambridge, Concorde and others with
+  Scorecard ownership 3. Grand Canyon University's Jacksonville BSN is excluded as in other states.
+- **Excluded — ownership not confirmed (owner to decide):** several dozen small schools on the roster that College Scorecard does not list (not
+  federal-aid schools), e.g. Aurora School of Nursing, Larkin School of Nursing LLC, Trinity School of Nursing, Trinity Global College, Palm
+  Beach Career College, Sharron Nursing Academy, Brilliant Academy, Evolution Health Academy, Tampa Medical College, Hebron, Horizon
+  Healthcare Institute, Northbridge, Emiraza, Gladstone and others; several have "LLC" or "Inc." in their roster names. They were not researched.
+- **Closed or not admitting (not recorded; flagged):** Utica University's St. Petersburg ABSN and direct-entry MSN (Utica's own Florida page:
+  Florida operations consolidate to New York effective August 31, 2026); Lincoln Memorial's Tampa ASN (no new ASN students from Spring 2027).
+  **Nova Southeastern's direct-entry MSN** (board-listed at Miami and Fort Myers) appears nowhere on NSU's current site or 2026-27 catalog — not
+  recorded; owner may want to check. Herzing's Miami/Hialeah BSN (board-listed, new) is not on Herzing's site (note on the Herzing BSN).
+- **Not found / not recorded:** Florida Southern accelerated BSN and RN-to-BSN (catalog lists neither); AdventHealth accelerated BSN and
+  RN-to-BSN (ahu.edu 403, not confirmed); RN-to-BSN at UM, Barry, NSU, PBA, UTampa, Saint Leo, Florida College, Bethune-Cookman (current catalog
+  403) and Inter American Orlando. Herzing's online direct-entry MSN (Florida eligible) is not on the Florida roster, so not recorded. A
+  discovery check of 11 other Florida private colleges (Florida Memorial, Edward Waters, Warner, Stetson, Rollins, Flagler, Lynn, Eckerd,
+  Florida Tech, Trinity College of Florida, Everglades) found no RN-to-BSN (Warner, Stetson, Lynn and Florida Tech pages partly 403).
+- **NCLEX notes:** Keiser, Nova Southeastern, Herzing (Orlando/Tampa) and Ana G. Méndez (only Tampa Bay has 2025 takers) are shown by campus;
+  board BSN figures cover each school's accelerated BSN too. New, no results yet: St. Thomas ABSN, Inter American ADN/BSN, Saint Leo direct-entry
+  MSN, Excelsior BSN, Baptist University of Florida ADN/BSN, LMU Tampa ABSN. Jacksonville's direct-entry MSN has no separate board figure; Indiana
+  State has no Florida code. Board probation: Keiser ADN at Fort Myers, Miami and Sarasota and BSN at Pembroke Pines; WGU's Florida BSN.
+- **Odd items kept with "check with the school":** Keiser's BSN accreditation (ACEN "initial accreditation" on its accreditation list vs.
+  "candidacy" on some program pages) and Wonderlic retake rules (catalog 4 attempts vs. FAQ 3); St. Thomas catalog's two TEAS minimums and
+  grade rules, and its RN-to-BSN price ($230 vs. $237 per credit); NSU fall deadline (Aug 7 vs. Aug 1); Bethune-Cookman's page shows low
+  completion rates; Webber RN-to-BSN length; LMU per-credit price ($1,119 vs. $1,140).
+- **Spot check (2026-12-10, against the schools' pages):** University of Tampa BSN (3.25/2.5 GPAs, TEAS no minimum and 2 attempts, Jul 15-Oct 15
+  spring cycle, 92 seats, prerequisite list, $34,716 tuition, CCNE, 5 semesters/125 credits — all confirmed); ANHO ADN (96 weeks/72 credits,
+  competency test, first come first served, $49,205.88, ACEN, nonprofit, age 17+ confirmed; fixed the class schedule — catalog says Mon-Thu, the
+  schedule page Mon-Fri, both now shown — and dropped an unconfirmed "no wait list or point system"); St. Thomas online RN-to-BSN (12 months,
+  2.5 GPA, license, 1/9/27 start with 12/18/26 deadline, $230 vs. $237, CCNE confirmed; fixed "36 nursing credits" to 30 nursing + 6
+  university-required + 24 general education, added the two precepted practicums, and corrected the prerequisites wording).
+- **Admissions:** 55 new records; 48 filled from the schools' pages, 7 placeholders (AdventHealth ADN/BSN and Southeastern ADN/BSN/RN-to-BSN:
+  sites returned 403; Baptist University of Florida ADN/BSN: no criteria published).
+- **Tuition:** College Scorecard 2025-26 added for 20 schools (Keiser mapped to its Fort Lauderdale main campus, Herzing to Orlando); ANHO and
+  SABER have no Scorecard tuition; the out-of-state universities (Inter American, Excelsior, LMU, WGU, Indiana State) are left out because their
+  Scorecard figures are for other states' campuses. Florida now has tuition for 58 schools.

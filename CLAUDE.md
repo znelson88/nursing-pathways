@@ -402,6 +402,13 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   BSNs, UWF Direct Entry MSN) and 13 district technical colleges (new LPN-to-RN diplomas). Board probation: MDC, Broward, SFSC, Tallahassee State
   ADNs. Admissions 112 filled + 10 placeholders (mostly technical colleges). NLC state. `FL.tuition` covers 38 schools (technical colleges have
   none on Scorecard). Details in docs/DATA_SOURCES.md.
+- Florida wave 2 (2026-12-10): private nonprofits added (27 schools / 55 programs): Keiser (one school, ADN at 16 and BSN at 14 board-listed
+  campuses, board figures by campus), University of Miami, Barry, Nova Southeastern, St. Thomas, Palm Beach Atlantic, ANHO, SABER, Ana G. Méndez,
+  Herzing, Ave Maria, AdventHealth, Bethune-Cookman, Florida Southern, Southeastern, Webber, Inter American (Orlando, Spanish), UTampa, Saint Leo,
+  Florida College, Jacksonville, Baptist University of Florida, Pensacola Christian, and the Florida programs of Excelsior, LMU, WGU and Indiana State.
+  Florida now **78 schools / 177 programs / 24 agreements**; `FL.tuition` covers 58 schools. Utica's St. Petersburg site (closed), LMU's Tampa ASN
+  (closing) and NSU's direct-entry MSN (not on NSU's site) not recorded; small schools not on College Scorecard left out (ownership unconfirmed).
+  **Graduate APRN programs are wave 3.**
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL. The scheduled task
