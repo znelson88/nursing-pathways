@@ -3602,3 +3602,70 @@ research agents), with structured admissions for every program. One wave: pre-li
   current page still links to; Radford's prerequisite list from its October 2024 application form. **Blocked sites:** centrahealth.com, mecc.edu,
   marymount.edu (2026-27 online catalog used), the VCU Bulletin and the JMU, Radford, GMU, ODU, NSU, UVA Wise, Reynolds, Laurel Ridge, Rappahannock and
   several other community-college catalogs.
+
+## Pennsylvania wave 1 — public institutions, private two-year colleges and hospital diploma schools (added 2026-12-12)
+
+**39 schools / 74 programs / 38 agreements** in `data/schools/pa.js` (verified 2026-12-12 from each school's own site by seven parallel
+research agents), with structured admissions for every program (70 filled, 4 "couldn't be checked" placeholders). Pennsylvania is very
+large (83 public/nonprofit schools on the board roster), so it is split like Florida: **wave 1** = public community colleges and universities,
+the private two-year colleges and the hospital RN diploma schools, with their RN-to-BSNs; **wave 2** = private nonprofit universities (Drexel,
+Jefferson, Penn, Villanova, Duquesne, Carlow, La Roche, Gannon, Mercyhurst, Mount Aloysius, Saint Joseph's, Harcum and the rest);
+**wave 3** = graduate APRN programs.
+
+- **Roster:** Pennsylvania State Board of Nursing, "Board Approved Professional Nursing Programs" (board-approved-rn-programs.pdf on the
+  board's Nursing Education Programs page, pa.gov/agencies/dos/.../nursing/nursing-education-programs; "Updated 10/20/26"; 96 programs: 28
+  associate degree, 49 baccalaureate, 14 RN diploma, 5 entry-level master's), with each program's approval status (Full, Initial, Provisional)
+  and secondary sites.
+- **NCLEX-RN:** the board's "2024-2025 NCLEX-RN 5 year spreadsheet" (same page): first-time test takers per program, years running October 1
+  to September 30 (2020-21 to 2024-25), with tested/passed counts. Cards show the last three years, labeled by the year they end (2025 =
+  Oct 2024-Sep 2025). Every row's printed percentage was checked against its counts. **Cross-check:** the 85 program rows add up to 7,757
+  tested / 7,013 passed for 2024-25 against the board's PA Total of 7,797 / 7,051 (0.5% short). Earlier years differ more (2020-21: 7,951 vs
+  8,467), which fits programs that have since closed being dropped from the rows but kept in the totals. Board rows are one per school and
+  degree (Penn State, Pitt, CCAC and HACC report one figure for all campuses; Commonwealth University and PennWest rows are labeled
+  Bloomsburg and Clarion but cover the merged universities). New, no testers yet: Slippery Rock's BSN (Initial approval, first cohort Fall 2026)
+  and Penn College's RN Bridge (replacing its LPN-to-RN).
+- **Scope and exclusions:** excluded as private for-profit (College Navigator / College Scorecard): **Conemaugh School of Nursing** (DLP
+  Conemaugh Memorial Medical Center, Duke LifePoint), **Roxborough Memorial Hospital School of Nursing**, **Jersey College** (Jenkintown,
+  Scranton, York) and **South College** (Cranberry Township ADN and BSN). **Meadville Medical Center Institute for Healthcare Professionals**
+  (Initial approval) left out: not on College Navigator and its site doesn't say whether it is nonprofit (ownership unconfirmed). **Harcum
+  College** moved to wave 2 (its whole site returned HTTP 402 to automated reading; ownership not yet checked). **Kutztown** has no nursing
+  program on its current site (not recorded). Not recorded: Penn State's Fayette and Mont Alto sites (closing after spring 2027, no new
+  students since fall 2025); agreements on Penn State's closing New Kensington, Fayette and Shenango campuses (CCAC 2015, Beaver 2024,
+  Westmoreland 2016, Citizens 2015); Montgomery's 2017 Penn State Abington agreement (current status unconfirmed); partnerships with private
+  universities (listed for wave 2); LPN-only programs. Pitt's School of Nursing and Temple have no RN-to-BSN; IUP's site shows none.
+- **Programs:** 13 county community colleges (ADNs; Bucks, Montgomery, Northampton, Lehigh Carbon, HACC, Luzerne, CCAC, Beaver, Butler,
+  Westmoreland LPN bridges; Community College of Philadelphia's post-baccalaureate and advanced-placement ADN options), Allegany College of
+  Maryland's Bedford County campus in Everett (a Maryland college the PA board lists; classes start in odd-year falls), Lackawanna College
+  (ASN, RN-BSN), Geisinger College (ADN at Lewistown; first Scranton cohort August 2027), Penn College (ADN day and part-time, RN Bridge, BSN,
+  RN-BSN), Pitt-Bradford (ASN at Bradford and Titusville, LPN option, RN-BSN), the state-system universities (Commonwealth ASN incl. LPN-to-RN,
+  BSN at Bloomsburg and Mansfield, RN-BSN; PennWest ASN and BSN at Clarion and Edinboro, RN-BSN; IUP BSN and LPN-to-BS; ESU; West Chester BSN,
+  "M.S. in Nursing with Accelerated B.S.N." recorded as an accelerated BSN, RN-BSN; Slippery Rock new BSN and RN-BSN; Millersville RN-BSN),
+  Penn State (BSN, second-degree BSN at Altoona, Harrisburg and Behrend, World Campus RN-BSN), Pitt (BSN at Pittsburgh, Greensburg,
+  Johnstown; accelerated BSN), Temple (BSN, accelerated BSN), and 12 hospital diploma schools (AHN's Citizens and Western Pennsylvania
+  Hospital schools; UPMC Mercy incl. Altoona, Shadyside incl. Harrisburg, St. Margaret, Jameson incl. Hamot, Washington; Heritage Valley,
+  McCloskey (LVHN/Jefferson), St. Luke's, Reading Hospital).
+- **Board approval flags shown in notes:** Temple BSN, Heritage Valley and McCloskey on **Provisional** approval; Slippery Rock BSN on
+  Initial approval. Northampton's own page says "provisional approval" but the roster lists Full (noted, check with the school).
+- **Agreements (38):** 4 internal (Commonwealth, PennWest, Penn College, Pitt-Bradford ADN to their own RN-BSN) and 34 articulations, mostly
+  Slippery Rock's 3+1 and diploma articulations (CCAC, Beaver, Butler, Westmoreland, Montgomery, Bucks, Heritage Valley, West Penn and four
+  UPMC schools), West Chester concurrent/transfer agreements (Bucks, Delaware County, Montgomery), Millersville (Bucks, Philadelphia, Reading,
+  HACC concurrent enrollment), Commonwealth (Reading, Northampton, Lehigh Carbon, Butler, Luzerne), ESU (Bucks, Northampton, Luzerne's 2005
+  agreement, flagged), PennWest (Beaver, Westmoreland, Heritage Valley, West Penn) and Penn State World Campus/Abington (Bucks, Northampton,
+  McCloskey).
+- **Known gaps:** blocked sites: **Penn State** (nursing.psu.edu and campus sites 403, bulletin refused connections: BSN campus list taken
+  from the board roster, no admission criteria or cost; BSN and second-degree BSN admissions are placeholders), **Geisinger College**
+  (admissions behind a Radware bot-check: placeholder), **Reading Hospital** (Tower Health 403: roster-only record and placeholder), AHN
+  school pages (only their PDFs could be read, so no deadlines), Butler's catalog, ESU and West Chester catalogs. Delaware County CC posts only
+  its Fall 2025 admission packet (recorded with a "may be out of date" note). Conflicts kept in notes: Westmoreland deadlines (checklist vs
+  catalog), Luzerne TEAS 58.7% vs 60%, Heritage Valley TEAS 62% vs 65%, Philadelphia advanced-placement deadline May 15 vs May 31, Penn
+  College RN Bridge first cohort (catalog August 2027 vs program page Fall 2028).
+- **Spot check (2026-12-12):** HACC ADN against its RN-Adm.pdf (revised Aug 4, 2026): TEAS 70 valid 3 years, 2.5 GPA, BIOL 121 + AH 100 +
+  second science with C or better, 105-point scale, Jan 15-Mar 9 and Apr 1-May 8, 2027 windows: all match. Temple accelerated BSN: 3.0 GPA,
+  six prerequisites with C or better and a 10-year limit, March 1 NursingCAS deadline, 16 months / 63 credits, CCNE, no tuition on the page:
+  all match. Millersville RN-BSN: 2.0 GPA, rolling admission with six starts, $347 per credit 2026-27, NLN CNEA: match; the statistics course
+  is 3 or 4 credits (fixed in the length text).
+- **Tuition:** College Scorecard 2025-26 for 33 schools (community colleges labeled in-district: their sponsoring-district rate). Penn State,
+  Pitt and Temple use their main-campus figure. Left out: Geisinger College (Scorecard lists only its medical school unit), Allegany (a
+  Maryland college; Everett students pay its Bedford/Fulton/Somerset rate, shown on the program card), Citizens, McCloskey and St. Luke's (no
+  2025-26 tuition on Scorecard).
+- **NLC:** Pennsylvania fully implemented the Nurse Licensure Compact on July 7, 2025 (board NLC page); added to `NLC`.

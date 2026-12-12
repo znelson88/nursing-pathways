@@ -501,6 +501,18 @@ with sync_playwright() as p:
     check("schools VA: a Family NP route from Tidewater stays in Virginia",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Virginia')")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Pennsylvania wave 1 (thirty-seventh state): public colleges and universities, private two-year colleges and hospital
+    # diploma schools on the PA State Board of Nursing roster; NCLEX = the board's five-year table; compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=PA"); d.wait_for_timeout(500)
+    check("schools PA: comparison lists 30+ Pennsylvania start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 30)
+    check("schools PA: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=PA&school=hacc"); d.wait_for_timeout(400)
+    check("schools PA: pass rates come from the Pennsylvania State Board of Nursing table",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"pa.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=PA&school=upmc-shadyside-son"); d.wait_for_timeout(400)
+    check("schools PA: a hospital diploma school route renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=1") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
