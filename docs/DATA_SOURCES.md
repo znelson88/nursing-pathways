@@ -3523,3 +3523,82 @@ research agents), with structured admissions for every program. One wave: pre-li
   graduate GPA 3.2 vs deadlines May 31/March 15; Coker RN-BSN GPA 3.0 vs 2.5; Charleston Southern TEAS vs Kaplan; York and TCL application
   windows; Piedmont 36 vs 32 seats; Aiken Tech PSY 203). **Blocked sites:** fmarion.edu (Francis Marion facts from its catalog PDF),
   tridenttech.edu, catalog.cctech.edu, catalog.ciu.edu, newberry.edu pages, bju.edu nursing page, several catalogs.
+
+## Virginia (added 2026-12-12)
+
+**50 schools / 153 programs / 71 agreements** in `data/schools/va.js` (verified 2026-12-12 from each school's own site by six parallel
+research agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** Virginia Board of Nursing "RN/PN Education Programs" search (dhp.virginia.gov/Boards/Nursing/EducationPrograms/ProspectiveStudents/
+  RNPNEducation/, read 2026-12-12 by degree type: 43 ADN rows, 39 BSN rows, 5 pre-licensure master's rows, each with its NCSBN program code and
+  approval status: Current Active, Initial or Conditional). The page has no "revised" date. Graduate APRN programs aren't on the roster; they come
+  from each school's own site (COA/ACME status as the school states it).
+- **NCLEX-RN:** the board's "NCLEX Pass Rates for the Past 5 Years" spreadsheets on its Testing Pass Rates page: Associate Degree (ADN_PastFiveYears.xls,
+  calendar 2022-2025, 2026 column empty) and Baccalaureate (BSN_Past5.xls, calendar 2021-2025; it also carries the pre-licensure master's rows), passed
+  and tested counts by NCSBN program code. The spreadsheets don't say "first-time"; the board's matching current-year NCSBN reports (Report 4) count
+  first-time candidates, and the cards say so. **Cross-check:** the tables print no state total, so every row's printed percentage was checked against
+  passed/tested instead. Three cells disagree: Blue Ridge 2022 (38 passed of "35"; not shown), Bryant & Stratton Richmond 2023 (excluded) and **George
+  Mason BSN 2023 (87/103 = 84.5% vs printed 83.65%; the card uses the counts)**. Cards show 2023-2025 with counts. Southside Virginia CC is shown by
+  campus (Christanna, John H. Daniel, South Boston: the board reports each site); Radford's BSN by campus (Radford, Roanoke) and its Roanoke
+  accelerated BSN on its own row; GMU, Liberty and Marymount BSN and accelerated BSN, Averett Danville (BSN) and Norfolk (ABSN), UVA's CNL master's
+  and Sentara's Master's Entry have their own rows; other schools' tracks share one figure. New, no graduates tested yet: Riverside BSN (incl. its
+  LPN track), Bon Secours, GWU and VCU master's entry programs.
+- **Scope and exclusions:** excluded as private for-profit (College Scorecard ownership): **ECPI University** (5 ADN, 3 BSN sites), **Eastern Virginia
+  Career College** (Fredericksburg, Glen Allen), **Fortis** (Norfolk), **Galen** (Richmond, Roanoke, ADN and LPN bridges), **Standard Healthcare Services
+  College** (LPN-to-ADN), **American National University** (Salem BSN, Initial), **Arizona College of Nursing** (Falls Church, Chesapeake, Arlington),
+  **Chamberlain** (Tysons Corner, Conditional) and **South University** (Glen Allen, Virginia Beach). **Bryant & Stratton** (Hampton, Richmond, Virginia
+  Beach ADNs) is left out pending the owner's ownership decision, as in Ohio (Scorecard now lists it as nonprofit; Wisconsin excluded it as
+  for-profit). **Saint Michael College of Allied Health** (Alexandria ADN) isn't on College Scorecard, so its ownership is unconfirmed: left out.
+  **George Washington University** (a DC private nonprofit) is included because the Virginia board lists its Ashburn BSN and new Master's Entry; its
+  cards say it is based in DC. Not recorded: **Centra's Transition program** (Initial; centrahealth.com blocked automated reading, so who it admits
+  couldn't be confirmed), Mountain Empire's LPN track and Centra's RN-BSN (seen only in search excerpts), **Wytheville's LPN-RN bridge** (not accepting
+  applications until Fall 2027), **Laurel Ridge's LPN advanced placement** (not taking 2027 applications), **GMU's adult-gerontology BSN-to-DNP**
+  (admissions suspended), **GWU's AGACNP** (not accepting applications), **Marymount's RN-to-BSN** ("not accepting applications"), **Averett's MSN/FNP**
+  (teach-out), Hampton's MSN FNP (couldn't confirm it still enrolls), Emory & Henry's MSN (pending SACSCOC approval), Longwood's RN-to-BSN (stopped
+  admitting July 2023), EMU's RN-to-BS (runs from its Lancaster, PA site), Reynolds's old evening/weekend LPN-to-ADN code (no testers, not on its
+  site), post-master's certificates, PhDs and leadership/education tracks.
+- **Programs:** 22 VCCS community colleges (ADNs; 18 LPN bridges and Tidewater's paramedic/RT-to-RN), the hospital colleges (Riverside AAS and new
+  BSN, Southside College of Health Sciences, Bon Secours BSN and DE-MSN, Sentara College of Health Sciences of Batten University BSN and Master's
+  Entry, Centra ADN), public universities (UVA BSN, 2-year transfer BSN, CNL master's, RN-BSN, BSN-to-DNP AGACNP/FNP/NNP/PNP acute and primary/PMHNP,
+  CNS; VCU BSN, new entry MSN, RN-BS, DNP FNP/AGACNP/PMHNP, nurse anesthesia; GMU BSN, ABSN, RN-BSN, FNP, PMHNP; ODU BSN, RN-BSN, MSN FNP/NNP/PNP/PMHNP/
+  CNS, midwifery with Shenandoah, nurse anesthesia; Norfolk State; JMU BSN, Fast Flex BSN, RN-BSN, MSN/DNP FNP and AGPCNP, PMHNP and midwifery with
+  Shenandoah; Longwood; Radford BSN at Radford and Roanoke, Roanoke ABSN, RN-BSN, FNP, PMHNP; UVA Wise; Virginia State RN-to-BSN) and private
+  nonprofits (Liberty, Shenandoah incl. nurse-midwifery, Marymount, Hampton, Eastern Mennonite incl. LPN-to-BSN, Emory & Henry, Lynchburg, Averett,
+  Ferrum, Randolph-Macon, GWU, and graduate/RN-BSN-only Mary Baldwin (nurse anesthesia), Bluefield and Regent). UVA's 2-year transfer program is stored
+  as a BSN (it is not a second-degree program); JMU's Fast Flex is a BSN for the same reason.
+- **Agreements (71):** ODU's concurrent-enrollment list (21 Virginia partners), UVA's guaranteed RN-BSN admission for VCCS nursing graduates (applied to
+  every VCCS college; UVA's page names the system, not each college, and its Richmond RN-BSN site runs only through the Fall 2027 cohort), VCU's
+  RN-to-B.S. co-enrollment (Brightpoint, Reynolds, Rappahannock, Southside Virginia), the colleges' own RN-to-BSN agreement pages (Blue Ridge, Germanna,
+  NOVA, PVCC, Tidewater, Camp, Wytheville, Mountain Gateway, Virginia Western, VPCC, Southside Virginia), GWU's NOVA guarantee, and internal pathways
+  (Riverside, Mary Baldwin, Bluefield). Radford's 2025 VCCS guaranteed-admission agreement names no colleges and is a note on its RN-BSN card.
+- **Nurse Licensure Compact:** Virginia **is** a member (board's Nurse Licensure Compact page: the enhanced compact took effect Jan 19, 2018). Added
+  `VA` to `NLC`.
+- **Admissions:** 137 of 153 programs filled; 16 "couldn't be checked" placeholders: **Mountain Empire ADN** (site certificate error, catalog 403),
+  **Mountain Gateway ADN** (packets on app.box.com don't load; catalog 403), **Camp's traditional ADN** (packet not linked), **Centra ADN** (403), **VCU**
+  entry MSN, RN-BS and DNP FNP/AGACNP/PMHNP (the VCU Bulletin, where the criteria live, refused connections), **ODU** RN-BSN, PMHNP, midwifery and CNS
+  (catalog refused connections), **Norfolk State BSN**, **JMU RN-BSN** and **UVA Wise BSN** (course lists only in catalogs that couldn't be read).
+  Mountain Empire's and Centra's program cards rest only on the board roster (school facts seen only in search-engine summaries were not used).
+- **Spot check (2026-12-12):** Tidewater ADN (4 semesters / 64 credits, Dec 15-Feb 15 and June 15-Aug 15 windows, 2.5 curriculum GPA, BIO 141/ENG
+  111/PSY 230/MTH 154/SDV 101 with C, sciences within 6 years, TEAS twice per cycle and under 2 years old, service-region priority, ACEN continuing,
+  $177 per credit in-state 2026-27) matched the program page, tuition page and the December 2026 admissions booklet. JMU traditional BSN (3.0
+  prerequisite GPA, prerequisites with C-, 36 credits and a JMU semester to apply, 48 before entry, no exam, Dec 1 / July 1, 113 per term, competitive,
+  CCNE) matched; noted: only one of BIO 270/290 is needed to apply (the other before entry; the admissions rows mark the timing "see text"), and the CCNE
+  citation (BSN overview page) was added to the card. ODU nurse anesthesia DNP (36 months from May, 3.0 GPA, B-or-better prerequisites with chemistry
+  and statistics within 10 years, GRE, two years of critical care, CCRN, cohorts of 30, July 15 deadline vs rolling/Sept 1 priority on the application
+  page, COA through Fall 2034, no tuition on the page) matched.
+- **Tuition:** `VA.tuition` covers 46 schools (College Scorecard 2025-26). Matched by hand: UVA (234076; the name match picked a for-profit), Hampton
+  (232265) and Camp (233037). Left out: GWU (a DC school), Southside College of Health Sciences, Bon Secours and Sentara (Scorecard has no tuition
+  figure). VCCS colleges charge one statewide in-state rate, so they're labeled in-state.
+- **Known gaps / owner attention:** **Closing or paused:** UVA's CNL master's (direct entry) expects summer 2027 to be its final cohort (none planned for
+  2028; a redesigned program may start in 2029); UVA's Richmond RN-BSN site ends after the Fall 2027 cohort; Wytheville's ADN page says 2026-27
+  application requests are no longer being accepted (its grid still lists a March 2027 deadline). **Board approval status:** Mountain Gateway ADN,
+  Paul D. Camp ADN, Averett Danville BSN, Ferrum BSN and Hampton BSN are on **Conditional** approval (the roster's word; Camp's and Averett's own pages say
+  full approval; Hampton's page says both). **Accreditation:** New River's ADN is only an ACEN candidate (candidacy to Dec 31, 2026); Norfolk State BSN
+  holds ACEN "Continuing Accreditation with Conditions"; GWU's nurse-midwifery is ACME pre-accredited; ODU's midwifery is delivered with Shenandoah (ACME
+  accreditation is Shenandoah's). **Low board pass rates (2025):** Hampton BSN 52.9% (17 tested), Averett Danville 68.4%, Mountain Gateway 72.7%, GMU BSN
+  73.9%, Marymount ABSN 73.7% and BSN 78.7%, New River 74.1%, Camp 75.8%, PVCC 77.6%, UVA Wise 79.2%. **Conflicting school pages** are on the cards
+  (VPCC grades/GPA/TEAS between web pages and handbook, Danville TEAS 65% vs 75%, JMU FNP/AGPCNP GPA 2.8 vs 3.0, Tidewater paramedic window, ODU CRNA
+  deadline, Sentara prerequisite timing, Averett ABSN grades, Bluefield PMHNP tuition). Hampton's BSN minimums come from a 2018 application packet its
+  current page still links to; Radford's prerequisite list from its October 2024 application form. **Blocked sites:** centrahealth.com, mecc.edu,
+  marymount.edu (2026-27 online catalog used), the VCU Bulletin and the JMU, Radford, GMU, ODU, NSU, UVA Wise, Reynolds, Laurel Ridge, Rappahannock and
+  several other community-college catalogs.

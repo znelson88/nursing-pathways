@@ -488,6 +488,19 @@ with sync_playwright() as p:
     check("schools SC: a Family NP route from Greenville Tech stays in South Carolina",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='South Carolina')")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Virginia (thirty-sixth state, one wave incl. graduate APRN): Virginia Board of Nursing approved RN/PN education programs
+    # search (ADN, BSN, pre-licensure master's) and its five-year ADN and BSN NCLEX-RN tables; compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=VA"); d.wait_for_timeout(500)
+    check("schools VA: comparison lists 35+ Virginia start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 35)
+    check("schools VA: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=VA&school=tidewater-cc"); d.wait_for_timeout(400)
+    check("schools VA: pass rates come from the Virginia Board of Nursing table",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"dhp.virginia.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=VA&school=tidewater-cc"); d.wait_for_timeout(400)
+    check("schools VA: a Family NP route from Tidewater stays in Virginia",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Virginia')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
