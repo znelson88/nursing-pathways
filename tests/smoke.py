@@ -513,6 +513,14 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=rn&state=PA&school=upmc-shadyside-son"); d.wait_for_timeout(400)
     check("schools PA: a hospital diploma school route renders without NaN or undefined",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=1") and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Pennsylvania wave 2: private nonprofit universities (Drexel, Penn, Villanova, Duquesne, Mount Aloysius and others).
+    d.goto(BASE + "/schools.html?job=rn&state=PA"); d.wait_for_timeout(500)
+    check("schools PA: comparison now lists 65+ Pennsylvania start schools incl. private nonprofits",
+          d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 65 and "Drexel" in d.inner_text("#route"))
+    d.goto(BASE + "/schools.html?job=rn&state=PA&school=duquesne"); d.wait_for_timeout(400)
+    check("schools PA: a private university route shows the board's pass rates without NaN or undefined",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"pa.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)

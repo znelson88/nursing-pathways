@@ -3669,3 +3669,60 @@ Jefferson, Penn, Villanova, Duquesne, Carlow, La Roche, Gannon, Mercyhurst, Moun
   Maryland college; Everett students pay its Bedford/Fulton/Somerset rate, shown on the program card), Citizens, McCloskey and St. Luke's (no
   2025-26 tuition on Scorecard).
 - **NLC:** Pennsylvania fully implemented the Nurse Licensure Compact on July 7, 2025 (board NLC page); added to `NLC`.
+
+## Pennsylvania wave 2 — private nonprofit universities (added 2026-12-12)
+
+**40 more schools / 100 more programs / 27 more agreements**, so Pennsylvania is now **79 schools / 174 programs / 65 agreements** (verified
+2026-12-12 by six parallel research agents, each school's own site only), with structured admissions for every new program (93 filled, 7
+"couldn't be checked" placeholders). Same roster (board "Board Approved Professional Nursing Programs", updated 10/20/26) and NCLEX method
+(board five-year table, first-time, Oct-Sep years, counts) as wave 1. **Wave 3 (graduate APRN programs) is still to come.**
+
+- **Included (all private nonprofit per College Scorecard, ownership 2):** Drexel (BSN, ACE accelerated BSN, online RN-BSN), Penn (BSN; Master of
+  Professional Nursing = the roster's entry-level master's, Initial approval), Villanova (BSN; accelerated Express/Flex), Thomas Jefferson
+  (BSN, two ABSN+ tracks, online RN-BSN; one board figure for all sites), La Salle (BSN and ACHIEVE part-time evening/weekend BSN; board
+  **Provisional**), Saint Joseph's University's Lancaster campus (former Pennsylvania College of Health Sciences: ASN, LPN-to-ASN, BSN, online
+  RN-BSN), Holy Family (BSN, three second-degree tracks, RN-BSN), Widener (BSN, ABSN), Neumann (BSN), Immaculata (BSN, ABSN, LPN-to-BSN,
+  RN-BSN), Gwynedd Mercy (BSN, ABSN, weekend second-degree BSN, Direct-Entry MSN, online RN-BSN), Eastern (BSN; new Direct-Entry MSN, Initial
+  approval), Chestnut Hill (new BSN and ABSN, Initial approval), **Harcum College** (ADN; nonprofit per Scorecard; its site still returned HTTP
+  402, so the card shows roster and board facts only), DeSales (BSN, evening/weekend BSN, ABSN), Cedar Crest (BSN, ABSN, RN-BSN), Moravian (BSN,
+  ABSN, RN-BSN), Alvernia (BSN, online RN-BSN), Marywood (BSN, LPN-to-BSN, RN-BSN), King's College (hybrid ABSN, RN-BSN; its four-year
+  students start through Luzerne County CC), Scranton (BSN), Wilkes (BSN, ABSN, LPN-to-BSN), Messiah (BSN), Lebanon Valley (BSN; first class
+  graduated May 2026, no board row yet), York College (BSN, ABSN, RN-BSN), Wilson (BSN, LPN-to-BSN, RN-BSN), Duquesne (BSN, second-degree BSN),
+  Carlow (BSN, ABSN, RN-BSN), La Roche (Direct Entry MSN = the roster's entry-level master's), Robert Morris (BSN, second-degree BSN), Chatham
+  (RN-BSN only; not on the pre-licensure roster), Waynesburg (BSN, LPN-to-BSN, second-degree BSN, RN-BSN), Seton Hill (BSN, ABSN, RN-BSN), Saint
+  Vincent (new BSN and Direct-Entry MSN/CNL, Initial approval), Saint Francis (BSN, second-degree BSN), Mount Aloysius (ASN, Medical Provider
+  to RN bridge for LPNs/paramedics, BSN, second-degree BSN, RN-BSN), Juniata (new BSN, Initial approval), Thiel (new BSN, Initial approval),
+  Gannon (BSN, board **Provisional**; online RN-BSN) and Mercyhurst (ASN, LPN-to-ASN, BSN, RN-BSN; ASN and BSN board **Provisional**).
+- **NCLEX-RN:** 39 more board rows mapped (one per school and degree; Gwynedd Mercy's and La Roche's DEMSN rows go on those programs; King's
+  BSN row on its ABSN). Three rows print a percentage that differs slightly from their own counts (Drexel BSN 2024: 337/343 = 98.25% vs
+  98.28% printed; Gwynedd Mercy BSN 2023: 224/245 = 91.43% vs 91.39%; Waynesburg BSN 2024: 53/55 = 96.36% vs 96.39%); cards use the
+  counts. New programs with no testers yet: Chestnut Hill, Juniata, Saint Vincent, Thiel. Lebanon Valley, Penn's and Eastern's entry-level
+  master's have no board row ("check with the school").
+- **Not recorded / excluded:** **Misericordia University** (on the roster; every misericordia.edu page returned 403 to automated reading:
+  no records, retry in a later run). Saint Joseph's Philadelphia (Hawk Hill) BSN (started fall 2024; the roster lists SJU's BSN only at
+  Lancaster; owner to decide). Elizabethtown College (no current evidence its online RN-BSN is admitting; catalog 403). Programs the schools
+  say are closed or not admitting: Duquesne RN-BSN, La Roche RN-BSN, Robert Morris RN-BSN, La Salle RN-BSN, Villanova online RN-BSN (ended
+  2021), Drexel RN-BSN-MSN and NACT, Eastern second-degree BSN, Scranton RN-BSN and LPN-BSN ("under curriculum revision"), DeSales RN-BSN
+  (closed 2019). Not confirmed as current: Widener RN-BSN (page 403, missing from listings), Messiah RN-BSN (only a 2022 news release), Saint
+  Francis RN-BSN (not on current pages). Graduate APRN programs are wave 3.
+- **Agreements (27):** 3 internal (Saint Joseph's, Mount Aloysius and Mercyhurst ASN to their own RN-BSN) and 24 articulations into private
+  RN-BSNs: Carlow joint admission (Butler, CCAC, Beaver, HACC, Northampton, Westmoreland), Waynesburg automatic admission (Butler, CCAC, Beaver,
+  Westmoreland, UPMC Mercy, Shadyside and St. Margaret), Alvernia (Reading Hospital, McCloskey, Reading Area CC, Lehigh Carbon, Delaware County),
+  Moravian (St. Luke's), King's 1-2-1 (Luzerne), Seton Hill (Westmoreland), York (HACC), Drexel (Delaware County concurrent enrollment) and
+  Chatham's Pathways to Nursing (UPMC Shadyside).
+- **Known gaps:** Jefferson's admissions sections load by script and its catalog returned 403 (BSN and both ABSN+ admissions are placeholders;
+  RN-BSN partly filled). La Salle's catalog refused connections (ACHIEVE admissions placeholder; BSN GPA from the transfer page only). Eastern's
+  Direct-Entry MSN pages returned 403 (record from the roster and tuition page; admissions placeholder). Juniata and Harcum sites blocked
+  (placeholders). Waynesburg, Seton Hill, Scranton, York, Alvernia and Saint Francis catalogs returned 403 (program pages used). Values seen
+  only in search-result excerpts were removed in review (La Salle GPA, Juniata, Harcum, Eastern, Mount Aloysius catalog figures, King's,
+  Waynesburg, Alvernia). Conflicts kept in notes: Immaculata ABSN credits/cost and recency, Chestnut Hill TEAS level and ABSN cost, Saint
+  Vincent GPA and grade rules (site vs catalog), Thiel accreditation status (catalog vs department page), Mount Aloysius ABSN length and the
+  Medical Provider to RN page, Wilson RN-BSN GPA, King's ABSN page vs handbook, Drexel ACE prerequisite dates, Carlow A&P time limit; Saint
+  Vincent, Gannon and Mercyhurst say "approved" while the roster says Initial/Provisional.
+- **Spot check (2026-12-12):** Mercyhurst ASN against its program page and nursing programs chart: 5 or 8 semesters / 68 credits, 2.5 GPA,
+  TEAS 66%, $618 per credit, NLN CNEA, 16 high-school units: all match. Duquesne second-degree BSN: 12/16/20-month tracks, 67 credits, 3.0
+  GPA, prerequisites with C (A&P within 5 years, the rest within 10), June 1 deadline (no year printed; fixed), $22,914 / $17,188 per
+  semester 2026-27, CCNE: match. Alvernia online RN-BSN: 100% online, 12-15 months, $405 per credit, CCNE: match; "rolling admission" and
+  "up to 90 transfer credits" were not on the page (removed); its 2.5 GPA is a progression rule, not an admission minimum.
+- **Tuition:** College Scorecard 2025-26 for all 40 new schools (73 in Pennsylvania). Saint Joseph's uses its Lancaster unit (442356); the
+  other universities their main campus.

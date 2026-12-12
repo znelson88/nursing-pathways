@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia and Pennsylvania (wave 1)**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia and Pennsylvania (waves 1-2)**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -450,6 +450,11 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   College (for-profit); Meadville (ownership unconfirmed); Harcum moved to wave 2 (site 402). Penn State, Geisinger and Reading Hospital sites
   blocked automated reading. Admissions 70 filled + 4 placeholders. NLC state (July 7, 2025). `PA.tuition` covers 33 schools. Details in
   docs/DATA_SOURCES.md.
+- Pennsylvania wave 2 (2026-12-12): private nonprofit universities added (40 schools / 100 programs / 27 agreements): Drexel, Penn, Villanova,
+  Jefferson, La Salle, Saint Joseph's (Lancaster ASN and BSN), Holy Family, Widener, Gwynedd Mercy, Duquesne, Carlow, La Roche, Mount Aloysius,
+  Mercyhurst, Harcum, Chatham (RN-BSN only) and 24 more. Pennsylvania now **79 schools / 174 programs / 65 agreements**; `PA.tuition` covers 73
+  schools; admissions 93 filled + 7 placeholders for the wave. Misericordia not added (site 403); SJU's Philadelphia BSN left out (not on the
+  roster). **Graduate APRN programs are wave 3.**
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA. The scheduled task
