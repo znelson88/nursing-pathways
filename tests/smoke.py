@@ -564,6 +564,19 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=crna&state=DC&school=howard-university"); d.wait_for_timeout(400)
     check("schools DC: a nurse anesthesia route finishes at a District of Columbia program",
           d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='District of Columbia')"))
+    # Delaware (fortieth, one wave incl. graduate APRN): Delaware Board of Nursing approved-programs page and its Annual
+    # NCLEX Statistics (school years Oct-Sep); compact member.
+    d.goto(BASE + "/schools.html?job=rn&state=DE"); d.wait_for_timeout(500)
+    check("schools DE: comparison lists the 4 Delaware start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 4)
+    check("schools DE: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=DE&school=delaware-tech"); d.wait_for_timeout(400)
+    check("schools DE: pass rates come from the Delaware Board of Nursing statistics",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"dpr.delaware.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=DE&school=delaware-tech"); d.wait_for_timeout(400)
+    check("schools DE: a Family NP route from Delaware Tech stays in Delaware",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Delaware')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)

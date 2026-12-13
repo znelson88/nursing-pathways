@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland and the District of Columbia**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia and Delaware**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -478,6 +478,15 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   RN-to-BSN; 2025 pass rate below the board's 80%) and UDC (AASN on board conditional approval, RN-to-BSN). Saint Michael College of Allied Health
   excluded (for-profit per Scorecard); GWU's board-approved APRN programs are already in va.js (`gwu-virginia`), not duplicated. Admissions 27
   filled. Not an NLC jurisdiction. `DC.tuition` covers all 5 schools. Details in docs/DATA_SOURCES.md.
+- Delaware: built in `data/schools/de.js` (`window.SCHOOLS.DE`), **5 schools / 25 programs / 5 agreements** (verified 2026-12-13; one wave
+  incl. graduate APRN) from the Delaware Board of Nursing's Approved Delaware Nursing Education Programs page (updated 2026-07-08) with NCLEX-RN
+  from the board's Annual NCLEX Statistics (school years Oct-Sep 2023-2025, counts; per-school rows add up to the board's program-type rows;
+  the 2025 "Delaware Total" row says 451 passed where its rows add to 453). Delaware Tech (ADN at Owens/Stanton/Terry, LPN/Paramedic-to-ADN, RN-to-BSN),
+  University of Delaware (BSN; MSN and BSN-to-DNP in FNP, AGPCNP, AGACNP, PNP, PMHNP; new MSN nurse-midwifery, ACME preaccredited), Delaware State
+  (BSN, online MSN FNP and PMHNP), Beebe's Margaret H. Rollins School of Nursing (diploma; beebehealthcare.org pages 403, cost and accreditation
+  not recorded) and Wilmington University (graduate-only here: RN-to-BSN, MSN and BSN-to-DNP FNP/PMHNP, BSN-to-DNP nurse anesthesiology; not on
+  the board's pre-licensure list). No for-profit RN programs on the roster. NLC member (board Multistate License page; NLC state as of Jan 19, 2018). Admissions 25
+  filled. `DE.tuition` covers 4 of 5 schools (Scorecard has no figures for Rollins). Details in docs/DATA_SOURCES.md.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA, MD, DC. The scheduled task
