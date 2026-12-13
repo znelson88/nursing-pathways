@@ -548,6 +548,22 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=crna&state=MD&school=aacc"); d.wait_for_timeout(400)
     check("schools MD: a nurse anesthesia route finishes at a Maryland program",
           d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Maryland')"))
+    # District of Columbia (thirty-ninth, one wave incl. graduate APRN): DC Board of Nursing approved-programs list and its
+    # yearly NCLEX-RN tables (calendar years); not a compact jurisdiction.
+    d.goto(BASE + "/schools.html?job=rn&state=DC"); d.wait_for_timeout(500)
+    check("schools DC: comparison lists the 5 District of Columbia start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 5)
+    check("schools DC: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=DC&school=udc"); d.wait_for_timeout(400)
+    check("schools DC: pass rates come from the DC Board of Nursing tables",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"dchealth.dc.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=DC&school=udc"); d.wait_for_timeout(400)
+    check("schools DC: a Family NP route from UDC stays in the District of Columbia",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='District of Columbia')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=DC&school=howard-university"); d.wait_for_timeout(400)
+    check("schools DC: a nurse anesthesia route finishes at a District of Columbia program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='District of Columbia')"))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
