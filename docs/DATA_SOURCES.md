@@ -3895,3 +3895,55 @@ agents), with structured admissions for every program. One wave: pre-licensure p
   Georgetown DNAP 2027 cycle ("Closed" vs "open"), Catholic ABSN TEAS 57 vs 58.7, Howard BSN deadline (program page still Feb 28, 2025; handbook
   March 15/25) and TEAS VI vs VII, Trinity part-time BSN credits (110 vs 120). **Blocked:** nursing.catholic.edu and catholic.edu admissions (403).
   **Owner decision:** whether to add a DC copy of GWU's graduate programs.
+
+## Delaware (added 2026-12-13)
+
+**5 schools / 25 programs / 5 agreements** in `data/schools/de.js` (verified 2026-12-13 from each school's own site by four parallel research
+agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** Delaware Board of Nursing "Approved Delaware Nursing Education & Refresher Programs" page (dpr.delaware.gov/boards/nursing/nursing-education-refresher-programs/,
+  page modified 2026-07-08). RN programs: Beebe Healthcare's M. H. Rollins School of Nursing, Lewes (Diploma); Delaware State University (Bachelor of
+  Science); Delaware Technical Community College Owens (Georgetown), Stanton (Newark) and Terry (Dover) campuses (Associate Degree; Terry also lists
+  "Transition LPN/Paramedic to ADN" and "RN to BSN"); University of Delaware (Bachelor of Science). The other entries are PN-only (Delaware Skills Center,
+  Dawn Career Institute on initial approval, Polytech Adult Education) or refresher courses, out of scope. The board's site rejects requests without a
+  normal browser user-agent ("Request Rejected"); with one it serves the page normally (no captcha or challenge).
+- **NCLEX-RN:** the board's "Annual NCLEX Statistics" (dpr.delaware.gov/boards/nursing/passrates/): first-time candidates educated in Delaware, by school,
+  school years 2023 (Oct 1, 2022 - Sep 30, 2023), 2024 and 2025, with counts. **Cross-check:** in every year the per-school rows add up exactly to the
+  board's program-type rows (2025: Associates 304 / 268, Baccalaureate 181 / 169, Diploma 18 / 16; 2024 and 2023 also match the "Delaware Total" row:
+  524 / 490 and 589 / 543). The 2025 report's "Delaware Total" row says 451 passed (89.66%) where its own school and program-type rows add to 453; the
+  2025 report also keeps the 2024 date and the 2024 period label on its program-type table (copy-over slips; the school rows are used). Delaware Tech's
+  three campuses are shown separately; the LPN/Paramedic transition shares the ADN figures.
+- **Scope and exclusions:** no for-profit RN programs on the roster (Dawn Career Institute is PN-only). **Wilmington University** (private nonprofit per
+  Scorecard) has no pre-licensure program on the board list, so only its RN-to-BSN and graduate APRN programs are recorded. Not recorded: University of
+  Delaware's accelerated BSN (UD's 2024-2029 School of Nursing strategic plan: on hiatus) and RN-to-BSN (retired; UD's pathways page says UD "does not
+  offer an RN-BSN program"); UD's planned entry-level MSN (not launched); Delaware State has no accelerated BSN or stand-alone RN-to-BSN (its online
+  RN-to-MSN pathway is described in the NP notes); post-master's certificates, PhDs and leadership/education tracks.
+- **Programs:** Delaware Tech (ADN at Owens, Stanton and Terry; LPN/Paramedic-to-ADN, which the college's 8/5/26 handbook gives deadlines for at all
+  three campuses although the board lists it at Terry; online RN-to-BSN), University of Delaware (BSN; MSN and BSN-to-DNP in FNP, AGPCNP, AGACNP, PNP and
+  PMHNP; new MSN nurse-midwifery, ACME preaccreditation), Delaware State (BSN at the former Wesley campus in Dover; online MSN FNP and PMHNP, ACEN
+  "continuing accreditation with conditions" for the master's), Beebe Rollins (diploma; two cohorts: transfer students and a joint University of Delaware
+  Associate in Arts + diploma plan) and Wilmington University (RN-to-BSN; MSN and BSN-to-DNP FNP and PMHNP; BSN-to-DNP nurse anesthesiology with
+  ChristianaCare, COA initial accreditation November 2025).
+- **Agreements (5):** Delaware Tech ADN → Delaware Tech RN-to-BSN (internal); Delaware Tech ADN → Wilmington University RN-to-BSN (WilmU pathways PDF);
+  Rollins diploma → Delaware Tech RN-to-BSN and → Wilmington University RN-to-BSN; UD BSN → UD MSN (guaranteed admission with a 3.0 GPA within two years).
+  **Left out:** Delaware Tech's "Connected Degree" pages to a University of Delaware RN-to-BSN (established Feb 2022, expires Feb 2027) and a Delaware State
+  RN-to-BSN (updated 01/2023) point at programs those universities no longer list (UD: retired; DSU: no stand-alone RN-to-BSN).
+- **Nurse Licensure Compact:** Delaware is a member (board's Multistate License page: "Both Maryland and Delaware are NLC states as of January 19,
+  2018"). Added to `NLC`.
+- **Admissions:** 25 of 25 programs filled, no placeholders. University of Delaware's graduate 3.0 GPA is listed as "minimum recommended" and admission
+  is "based on enrollment availability", so both are recorded as check-with-the-school (`see_text`), not hard cutoffs. Beebe: only the 2026-2027
+  Enrollment Requirements Policy and partnership PDFs were readable, so selection method, GPA minimum and application deadline are "not published".
+- **Spot check (2026-12-13):** Delaware Tech ADN (handbook 8/5/26: GPA 2.5, TEAS 58.7 valid three years with the highest score used, BIO 120 / math /
+  HLH 123 at C or better, points max 16 = TEAS ÷ 10 + A&P grade + 2 for Delaware residency, +100 veterans' priority, ties by TEAS English, March 15 /
+  August 15 at all three campuses, ACEN, 65 credits) matched; the ADN FAQ (file dated Sept 2026) divides the TEAS score by 11, shown on the card.
+  Delaware State BSN (GPA 3.0, five sciences at B within five years, one science repeat, general education at C (Fall 2024 program of study), TEAS
+  Advanced, at most 3 attempts, valid two years, ranked by TEAS total, packet due end of sophomore spring with no calendar date, 121-122 credits)
+  matched. Wilmington University MSN FNP (3.0 desired / 2.75 considered, health assessment B, statistics C before GRN 8102, no GRE, two-stage review with
+  interviews, May 1 / October 1, 55 credits, 750 clinical hours, CCNE, $564 per graduate credit on the 2026-2027 tuition page) matched.
+- **Tuition:** `DE.tuition` covers 4 of 5 schools (College Scorecard 2025-26; Delaware Tech's figure is its Terry reporting unit, the college's
+  statewide rate). Scorecard lists Rollins (UNITID 130837) as private nonprofit with no tuition figures. Delaware Tech has no district rates.
+- **Known gaps / owner attention:** **Beebe's school pages (beebehealthcare.org/school-nursing) return 403** — Rollins cost and accreditation are not
+  recorded. **Conflicting school pages** shown on the cards: Delaware Tech TEAS ÷ 10 (handbook) vs ÷ 11 (FAQ) and NUR 199 advanced credit 13 vs 15; UD
+  midwifery fall deadline June 1 vs July 15 and cost $913 vs $1,149 per credit (midwifery page still says "Now open for Fall 2026 admissions"); UD DNP
+  FNP credits 76 vs 68-74 and time limit 7 vs 5 years; Wilmington PMHNP "open, rolling" vs May 1 / Nov 1 deadlines. **Owner decision:** whether to keep
+  Delaware Tech's two Connected Degree agreements out (they name RN-to-BSN programs the universities say they don't offer).
