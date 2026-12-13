@@ -521,6 +521,17 @@ with sync_playwright() as p:
     check("schools PA: a private university route shows the board's pass rates without NaN or undefined",
           d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"pa.gov\"]')") and "2025" in d.inner_text("#route .pcard")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Pennsylvania wave 3 (graduate APRN programs checked on each school's site, cross-checked with the board's CRNP list and COA/ACME).
+    d.goto(BASE + "/schools.html?job=fnp&state=PA&school=hacc"); d.wait_for_timeout(400)
+    check("schools PA: a Family NP route from HACC stays in Pennsylvania",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='Pennsylvania')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=PA&school=hacc"); d.wait_for_timeout(400)
+    check("schools PA: a nurse anesthesia route finishes at a Pennsylvania program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Pennsylvania')"))
+    d.goto(BASE + "/schools.html?job=cnm&state=PA&school=hacc"); d.wait_for_timeout(400)
+    check("schools PA: a nurse-midwifery route renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)

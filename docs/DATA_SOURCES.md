@@ -3726,3 +3726,62 @@ Jefferson, Penn, Villanova, Duquesne, Carlow, La Roche, Gannon, Mercyhurst, Moun
   "up to 90 transfer credits" were not on the page (removed); its 2.5 GPA is a progression rule, not an admission minimum.
 - **Tuition:** College Scorecard 2025-26 for all 40 new schools (73 in Pennsylvania). Saint Joseph's uses its Lancaster unit (442356); the
   other universities their main campus.
+
+## Pennsylvania wave 3 — graduate APRN programs (added 2026-12-12)
+
+Pennsylvania now totals **79 schools / 284 programs / 65 agreements**. Wave 3 added **110 graduate APRN programs at 28 schools already on
+the site** (no new schools; verified 2026-12-12 from each school's own site by six parallel research agents; merged into the wave-1/2 file
+with the same rules as build_state.py: graduate programs are open entry and carry no NCLEX figure; earlier records, pass rates, admissions
+and tuition are unchanged). By credential: FNP 31, AGACNP 15, PMHNP 15, CRNA 15, AGPCNP 11, PNP 8, WHNP 5, NNP 4, CNS 4, CNM 2.
+
+- **Roster:** the PA State Board of Nursing's "Board Approved Certified Registered Nurse Practitioner Programs" (board-approved-crnp-programs.pdf
+  on the board's Nursing Education Programs page; revised October 14, 2026; 118 programs), cross-checked with COA's List of Accredited
+  Educational Programs (current status as of December 1, 2026) and the schools' own midwifery pages (ACME). Every program was confirmed on
+  the school's own site; board entries marked "Not currently accepting applications" or certificate-only were not recorded. CNS programs
+  are not on the board's CRNP list (the board approves NP programs only); DeSales, Widener and West Chester CNS tracks come from the schools.
+- **Programs by school:** Jefferson 16 (MSN and online post-baccalaureate DNP in AGACNP, AGPCNP, FNP, NNP, pediatric primary care, PMHNP, WHNP;
+  nurse anesthesia DNP; MS in Midwifery, ACME, which also admits non-nurses), Penn 10 (hybrid MSN AGACNP, AGPCNP, FNP, NNP, pediatric acute and
+  primary care, PMHNP, WHNP; nurse-midwifery MSN, ACME; nurse anesthesia BSN-DNP), Drexel 10 (online MSN AGACNP, AGPCNP, FNP, FNP with
+  emergency specialization, pediatric acute, primary and dual, PMHNP, WHNP; nurse anesthesia DNP), DeSales 8 (MSN and BSN-DNP FNP, AGACNP,
+  PMHNP; BSN-DNP CNS; St. Luke's/DeSales nurse anesthesia), Widener 6 (MSN and BSN-DNP FNP, AGACNP, CNS), Villanova 5, Pitt 5 (new hybrid MSN
+  AGACNP, FNP, PMHNP; NNP MSN; nurse anesthesia BSN-DNP), Cedar Crest 5, Duquesne 4, Scranton 4, York 4 (online MSN AGPCNP, FNP, PMHNP;
+  WellSpan/York nurse anesthesia), Carlow 3, Commonwealth 3 (online MSN AGPCNP, FNP; Geisinger/Commonwealth nurse anesthesia at Danville,
+  Pennsylvania residents only), La Salle 3, Moravian 3, Neumann 3, Wilkes 3, Gannon 2 (online MSN FNP; UPMC Hamot nurse anesthesia), Messiah 2,
+  Saint Joseph's 2, Temple 2 (post-BSN DNP AGPCNP and FNP), La Roche 1 (DNAP), Saint Vincent 1 (Independence Health System School of
+  Anesthesia DNAP), Millersville 1 (NLN CNEA), PennWest 1 (ACEN), Saint Francis 1, Immaculata 1, West Chester 1 (online AG-CNS MSN).
+- **Not recorded (closed, paused or not admitting; flagged for the owner):** Pitt's BSN-to-DNP NP tracks ("no longer accepting applications";
+  Pitt moved to the hybrid MSN) and its DNP CNS; Robert Morris BSN-to-DNP FNP and PMHNP ("not currently accepting new enrollment"); La Salle
+  AGPCNP MSN ("not currently accepting applications"); Gwynedd Mercy AGPCNP, Family Health and PNP (board: not accepting; no NP program on its
+  current site); the Einstein Montgomery/La Salle (Tornetta) nurse anesthesia program (COA: voluntary closure 12/31/2026) and the Allegheny
+  School of Anesthesia (COA: voluntary closure 8/31/2026). Post-master's certificates and DNPs, education/leadership MSNs and PhDs are out
+  of scope (La Roche's FNP is certificate-only).
+- **Blocked:** **Penn State** (nursing.psu.edu, worldcampus.psu.edu and gradschool.psu.edu 403; bulletins refused connections): its
+  board-listed BSN-DNP AGACNP, AGPCNP, FNP and PMHNP and the Hershey nurse anesthesia DNP (on COA's list) could not be confirmed and are not on
+  the site. **Misericordia** (board-listed AGPCNP and FNP MSN and BSN-DNP tracks) is still not on the site (misericordia.edu 403).
+- **Flagged for the owner:** Holy Family University's own site shows an MSN FNP track with an Apply link, but Holy Family is not on the
+  board's CRNP list (not recorded). Alvernia's older resources page mentions an FNP specialization; its current MSN page lists none.
+  PennWest's tuition page lists a "Doctoral Nurse Practitioner" rate, but the board lists no PennWest BSN-DNP (not recorded). Drexel's
+  pediatric dual (primary/acute) and FNP-with-emergency tracks are separate Drexel programs not named separately on the board's list.
+- **Known gaps:** Jefferson's admission-requirement sections load by script and its catalog returned 403, so its 16 admissions records are
+  mostly "not published". Pitt's tuition site returned 403 (no cost on Pitt records). Temple's tuition schedule has no nursing row (cost left
+  blank; the public-health rate is quoted in the note). West Chester's tuition and the Penn and Drexel nurse anesthesia totals are not
+  recorded. Catalogs returned 403 or refused connections at Penn, Drexel, Jefferson, La Salle, Temple, Saint Joseph's, DeSales, York, Wilkes,
+  Scranton, Saint Francis and West Chester (program pages used instead).
+- **Conflicts on schools' own pages (in each card's notes, "check with the school"):** Jefferson MSN credits (36-42 vs 45) and anesthesia cost
+  (2025-26 vs 2026-27 figures), Drexel nurse anesthesia start term vs deadline and AGACNP experience rule, DeSales nurse anesthesia
+  accreditation dates (school vs COA), Widener campuses (board: Chester and Harrisburg; school pages: Chester), Immaculata GPA ("preferred" vs
+  minimum), Moravian deadlines, Cedar Crest anesthesia cost table labels, Neumann's tuition row ("Nursing"), Messiah credits, Millersville
+  references, Commonwealth RN-experience rule and anesthesia application dates, York anesthesia deadline, Scranton PMHNP DNP deadline and
+  format, Gannon anesthesia statistics course, Pitt anesthesia deadline year, Temple credits (68 vs 77, the latter only in a search result).
+- **Spot check (2026-12-12, against the cited pages):** Commonwealth MSN FNP (50 credits, six semesters full-time, 100% online, 3.0 GPA, no
+  GRE, rolling admission two weeks before spring/summer/fall terms, CCNE, RN-experience conflict between the application list and the FAQ:
+  match; the $557 rate is the tuition page's "Graduate Online" in-state rate, so the cost basis on both Commonwealth NP records was
+  corrected and now names the $1,000 clinical fee per semester). Cedar Crest nurse anesthesia DNP (36 months, first two semesters online,
+  GPA above 3.2, no GRE, one year of US ICU experience, CCRN, A&P I-II, chemistry and nursing research with B or better, 25 admitted a year,
+  interview, apply by May 1, 2027 for Fall 2028, $1,319 per credit 2026-27, COA and CCNE: match). Saint Francis MSN FNP (48 credits, $625 per
+  credit 2026-27, online with an orientation day and two residency days, 3.0 BSN GPA, statistics and physical assessment, one year of RN
+  experience before clinical courses, essay, two references, interview, rolling spring/summer/fall starts, CCNE: match; "No GRE or GMAT
+  required" added to the admissions record).
+- **Admissions:** 110 records, all filled (Jefferson's mostly "not published"). Pennsylvania now has 284 admissions records (273 filled,
+  11 "couldn't be checked" placeholders from waves 1-2).
+- **Tuition:** `PA.tuition` unchanged (73 schools).

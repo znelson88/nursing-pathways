@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia and Pennsylvania (waves 1-2)**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia and Pennsylvania**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -455,6 +455,12 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   Mercyhurst, Harcum, Chatham (RN-BSN only) and 24 more. Pennsylvania now **79 schools / 174 programs / 65 agreements**; `PA.tuition` covers 73
   schools; admissions 93 filled + 7 placeholders for the wave. Misericordia not added (site 403); SJU's Philadelphia BSN left out (not on the
   roster). **Graduate APRN programs are wave 3.**
+- Pennsylvania wave 3 (2026-12-12): graduate APRN layer added from each school's own site (cross-checked with the board's CRNP program list,
+  COA and ACME): 110 NP/CNS/CNM/CRNA programs at 28 schools (Jefferson incl. midwifery, Penn incl. midwifery, Drexel, DeSales, Widener,
+  Villanova, Pitt, Cedar Crest, Duquesne, Scranton, York and others; no new schools). Pennsylvania now **79 schools / 284 programs / 65
+  agreements**; 15 nurse anesthesia programs (all open COA programs except Penn State's). Penn State (site 403) and Misericordia (403) not
+  confirmable; closed or not-admitting tracks (Pitt BSN-DNP NP, Robert Morris, La Salle AGPCNP, Gwynedd Mercy, two closing anesthesia
+  schools) left out and flagged. Admissions 110 filled. Details in docs/DATA_SOURCES.md.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA. The scheduled task
