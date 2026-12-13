@@ -3785,3 +3785,63 @@ and tuition are unchanged). By credential: FNP 31, AGACNP 15, PMHNP 15, CRNA 15,
 - **Admissions:** 110 records, all filled (Jefferson's mostly "not published"). Pennsylvania now has 284 admissions records (273 filled,
   11 "couldn't be checked" placeholders from waves 1-2).
 - **Tuition:** `PA.tuition` unchanged (73 schools).
+
+## Maryland (added 2026-12-13)
+
+**30 schools / 74 programs / 53 agreements** in `data/schools/md.js` (verified 2026-12-13 from each school's own site by five parallel research
+agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** Maryland Board of Nursing "Registered Nursing Programs" page (health.maryland.gov/mbon/Pages/rn-programs.aspx, updated 06/08/2026):
+  15 Associate Degree programs, 13 Baccalaureate programs (Universidad Ana G. Méndez's Capital Campus is marked CLOSED), BSN Completion (all the BSN
+  schools plus UMGC) and 3 Master's Entry programs (Johns Hopkins, Towson, UMSON). The board's Nursing Education Programs page (updated 9/25/2026)
+  lists **Coppin State University** on **conditional approval** (NCLEX pass rates below the required rate two years running) and **Baltimore City
+  Community College** under "Non-Compliance to the Code of Maryland Regulations"; both cards say so. Graduate APRN programs aren't on the roster;
+  they come from each school's own site.
+- **NCLEX-RN:** the board's yearly "NCLEX-RN 1st Time Candidate Performance for Maryland Schools" PDFs (education-nclex-stats.aspx), **fiscal years
+  July 1-June 30** stored as "2025-26" etc.: nclex-rn-stats-fy2026.pdf (July 2025-June 2026; its title misprints "FY 2025" but the dates are right),
+  fy2025 (July 2024-June 2025) and fy2024 (July 2023-June 2024; a scanned image, read by eye). First-time testers and number passing by program.
+  **Cross-check:** for all three years the BSN, Direct Entry MSN and Associate Degree rows add up exactly to the board's printed subtotals and the
+  "All Maryland RN Programs" total (2025-26: 2,987 tested / 2,595 passed; 2024-25: 2,841 / 2,564; 2023-24: 2,876 / 2,697). The FY2026 text has
+  footnote digits glued to some names ("Coppin State University 2 43 30"); each such row was checked against its printed percentage. CCBC is
+  reported as "Essex/Dundalk" from 2024-25 and as Catonsville/Essex and Dundalk in 2023-24 (three campus rows on its card). Frostburg's LPN-to-BSN
+  has its own board row; its traditional BSN first appears in 2024-25. Accelerated BSNs share their school's BSN figure. New, no graduates tested
+  yet: **Loyola** (first class Fall 2025) and **McDaniel** (launched Fall 2024) BSNs. The board's required passing rate was 77.98% for 2025-26.
+- **Scope and exclusions:** the board's RN roster lists no for-profit schools. Not recorded: **Bowie State's MSN/FNP** ("Beginning Fall 2026 ...
+  currently not admitting new students"), **Bowie State's RN-to-BS** (offline for curriculum revision), **Hood's MSN AGPCNP** (pages 404; reported
+  closed to 2026-27 applicants), **Frederick's Transition-to-RN** (catalog refused connections; status unconfirmed), Salisbury's MSN FNP option
+  (no details published; its DNP FNP is recorded), Allegany's Bedford County (Everett, PA) site, post-master's certificates and education/leadership
+  tracks. The Uniformed Services University (Bethesda; military-only graduate school) isn't on the board's roster and wasn't researched.
+- **Programs:** 15 community colleges (ADNs; 13 LPN/paramedic bridges; Howard's 14-month accelerated ADN; Cecil's accelerated ADN for bachelor's
+  holders), Bowie State, Coppin State (BSN, ABSN, RN-BSN, BSN-DNP FNP), Frostburg (BSN, LPN-to-BSN, RN-BSN, MSN FNP and PMHNP), Morgan State, Salisbury
+  (BSN, second-degree BSN, RN-BSN, DNP FNP), Towson (BSN, RN-BSN, Entry-Level Master's), UMGC (RN-BSN), the University of Maryland School of Nursing
+  (BSN in Baltimore and at Shady Grove, RN-BSN, MSN Entry-into-Nursing, DNP FNP/AGACNP/AGPCNP/NNP/PNP acute and primary/PMHNP/CNS and nurse
+  anesthesia), Johns Hopkins (Master's Entry only, see gaps) and private nonprofits (Hood, Loyola, McDaniel, Notre Dame of Maryland incl. ABSN and
+  MSN FNP/AGPCNP, Stevenson, Washington Adventist). No nurse-midwifery or women's health NP program was found open in Maryland.
+- **Agreements (53):** UMSON's RN-to-BSN dual admission (its academic-partnerships page names all 15 ADN colleges), Frostburg's ATB dual enrollment
+  (11 colleges), Towson's ATB (8), Stevenson's ATB (9), CCBC→Notre Dame of Maryland, CSM→UMGC. Several groups emitted the same partnerships; duplicates
+  were dropped, keeping the university's own record.
+- **Nurse Licensure Compact:** Maryland **is** a member (board NLC page: first state to join, 1999; enhanced compact from Jan 19, 2018). Added `MD`
+  to `NLC`.
+- **Admissions:** 68 of 74 programs filled; 6 "couldn't be checked" placeholders: **BCCC ADN** (bccc.edu 403), **Johns Hopkins Master's Entry**
+  (nursing.jhu.edu 403), **Morgan State BSN** (course list only in its catalog, 403), **Coppin State ABSN** (page lists no prerequisites; couldn't
+  confirm none), **Harford LPN-to-RN** and **PGCC Paramedic-to-RN** (course lists not published for those tracks). Retake rules that cap attempts but
+  don't say which grade counts are stored as "see text".
+- **Spot check (2026-12-13):** Frederick ADN (70-74 credits, 38-point rubric with A&P/micro grades 6-8 points, GPA and Frederick County/military
+  points, TEAS bonus point at 58.7/69/69, Jan 1-Mar 1 and Aug 1-Oct 1 windows, sciences twice in 5 years, $140 in-county per credit Spring 2027, ACEN)
+  matched the program and tuition pages; "continuing accreditation" wasn't on the page and was removed. Salisbury BSN (two-step admission via
+  NursingCAS, the eight required courses, pathophysiology C, one repeat in the prerequisite GPA, 3.0 "competitive" not a cutoff, Jan 15 first
+  consideration / Mar 31, 2027 deadline, waitlist with 3+ courses pending, no exam) matched. Frostburg PMHNP (7 semesters full-time / 10 part-time,
+  fall start, $37,200 estimate on 2026-27 rates, 3.0 GPA in the last 60 credits, statistics with a B, competitive with interview) matched; its CCNE
+  citation is the MSN overview page and the card's note now points to the admission-process page.
+- **Tuition:** `MD.tuition` covers 28 schools (College Scorecard 2025-26). Community colleges charge in-county / out-of-county / out-of-state rates,
+  so they're labeled in-district. Left out: UMSON (the name match picked the College Park campus) and Johns Hopkins (undergraduate tuition doesn't
+  fit a master's-entry program).
+- **Known gaps / owner attention:** **Blocked sites:** nursing.jhu.edu (all 403: Hopkins' DNP NP tracks and nurse anesthesia are **not listed**
+  and its Master's Entry card rests on the board roster only), bccc.edu, Chesapeake's program page (no readable text; admissions from its 2025
+  PDF, Fall 2027 deadline unknown), catalog.morgan.edu, catalog.towson.edu, catalog.csmd.edu, catalog.pgcc.edu, Carroll's and Frederick's catalogs.
+  **Low board pass rates (2025-26):** Hood 66.7%, Howard 68.8%, Coppin 69.8% (conditional approval), Frostburg LPN-to-BSN 71.8%, Frostburg BSN 79.3%
+  (board footnotes mark Hood, Howard and Frostburg LPN-BSN as below the required rate for the first time). **Accreditation:** Loyola's BSN isn't
+  accredited yet (CCNE candidacy planned); McDaniel holds NLN CNEA pre-accreditation; Carroll and Wor-Wic are NLN CNEA. **Possible missing program:**
+  Cecil's 2026 admissions packet describes an LPN-to-RN option (NUR 130/131) that its nursing page doesn't mention; not added. **Conflicting school
+  pages** are on the cards (Hood GPA 3.0/B vs 2.75/C, Coppin RN-BSN deadline Mar 1 vs July 15, Frostburg BSN credits, Harford accelerated length,
+  Cecil accelerated 12 vs 13 months, Towson competitive TEAS range, Hagerstown LPN-RN experience rule, Montgomery 5-year rule).
