@@ -3845,3 +3845,53 @@ agents), with structured admissions for every program. One wave: pre-licensure p
   Cecil's 2026 admissions packet describes an LPN-to-RN option (NUR 130/131) that its nursing page doesn't mention; not added. **Conflicting school
   pages** are on the cards (Hood GPA 3.0/B vs 2.75/C, Coppin RN-BSN deadline Mar 1 vs July 15, Frostburg BSN credits, Harford accelerated length,
   Cecil accelerated 12 vs 13 months, Towson competitive TEAS range, Hagerstown LPN-RN experience rule, Montgomery 5-year rule).
+
+## District of Columbia (added 2026-12-13)
+
+**5 schools / 27 programs / 1 agreement** in `data/schools/dc.js` (verified 2026-12-13 from each school's own site by four parallel research
+agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** DC Board of Nursing "2025 Approved APRN, RN, LPN Programs" (BON approved 9/4/2025, updated 9/03/2025), linked from the board's
+  Approved Schools of Nursing page (dchealth.dc.gov/service/approved-schools-nursing). Registered nursing programs: Catholic University (BSN, APRN),
+  George Washington University Graduate School of Nursing (APRN), Georgetown (BSN, CNL, APRN), Howard (BSN, APRN), Saint Michael College of Allied
+  Health (ADN), Trinity Washington (BSN) and the University of the District of Columbia (ADN, marked "*" = **Conditional Approval**).
+- **NCLEX-RN:** the board's yearly "NCLEX-RN United States-Educated First-time Pass Rates" tables (calendar years), all linked from the Approved
+  Schools page: 2025 (OS-26-05-06-2 Degree School 2025 Pass Rates.pdf, rates only), 2024 (Attachment VI C1-2024 NCLEX Pass Rate, rates only) and
+  2023 from the board-posted NCSBN "Candidates Educated in my Jurisdiction 2023 Summary" (Pearson VUE, data as of 15-Feb-2024, prior year = 2023:
+  first-time takers and passes per program code). **Cross-check:** the 2023 per-program first-timer rows add up exactly to the jurisdiction total
+  (262 tested / 229 passed), and Trinity's 2023 rate (89.74%) matches the 3-year figures in the board's May 6, 2026 open-session agenda. Board
+  quirks, shown on the cards: the 2025 table gives one 100% figure for Georgetown's **BSN and CNL together**; it labels Trinity's row "ADN" although
+  Trinity offers only baccalaureate nursing (roster and catalog say BSN); a second copy of the 2024 table on the board site (page_content "2024 NCLEX
+  Pass Rate (1).pdf") shows Trinity at 79.03% instead of 84.78% (the linked version and the May 2026 agenda both say 84.78%, used here). Accelerated
+  BSNs share their school's BSN figure. The board's required rate is 80%: **below it in 2025: Trinity 70.73%**; UDC was below it in 2023 (58.70%)
+  and 2024 (73.63%) and is on conditional approval.
+- **Scope and exclusions:** **Saint Michael College of Allied Health** (ADN; board 2025 rate 100%) is left out: College Scorecard lists it as
+  **private for-profit** (UNITID 486424; in Virginia it was left out as "not on Scorecard"). Strayer (PN only, for-profit) is out of scope.
+  **George Washington University** isn't added again: its board-approved APRN programs (and its Ashburn ABSN/master's entry/RN-BSN) are already in
+  `va.js` as `gwu-virginia`, labeled DC-based; a DC student's routes won't list GWU unless the owner wants a DC copy. Not recorded: Catholic's MSN
+  NP tracks (catalog: "closed to new students"; NP admission moved to the BSN-to-DNP in 2024), Georgetown's PMHNP (post-graduate certificate only),
+  Howard's DNP tracks (require an MSN and NP certification), UDC's generic BSN (last class graduated 1997), post-master's certificates, PhDs and
+  leadership tracks.
+- **Programs:** Georgetown (Berkley School of Nursing: BSN, 12-month ABSN, MS Entry to Nursing = the former CNL, online MS and BSN-to-DNP in FNP,
+  AG-ACNP, nurse-midwifery/WHNP and WHNP, and the DNAP nurse anesthesia program), Catholic (BSN, accelerated BSN, BSN-to-DNP AGACNP/FNP/PNP), Howard
+  (BSN, LPN-to-BSN, RN-to-BSN, online MSN FNP), Trinity Washington (full-time BSN, part-time evening BSN, second-degree BSN, online RN-to-BSN) and
+  UDC (AASN at UDC Community College's Lamond-Riggs campus, online RN-to-BSN). No PMHNP, neonatal NP or CNS program is open at these five schools (GWU's PMHNP is in `va.js`).
+- **Agreements (1):** UDC AASN → UDC RN-to-BSN (internal). No published DC articulation agreements were found.
+- **Nurse Licensure Compact:** DC is **not** a member (NurseCompact.com's member list names 43 jurisdictions, DC not among them). `NLC` unchanged.
+- **Admissions:** 27 of 27 programs filled, no placeholders. Catholic's deadlines are "not published" (nursing.catholic.edu is 403; everything comes
+  from the 2026-27 catalog at catholic.smartcatalogiq.com). Where a school wrote a number as a word, the quoted wording carries a bracketed number
+  ("five [5] years").
+- **Spot check (2026-12-13):** UDC AASN (four semesters after 22 prerequisite credits, 70 total, Lamond-Riggs campus, TEAS 58.7, GPA 3.0 and
+  science 3.0 within five years, B or better, D/F rule, current Lamond-Riggs students, competitive, January-February and September-October windows,
+  $117/$197/$332 per credit plus $430 fee on the Summer 2025 schedule, ACEN continuing) matched; the page also lists FSEM-101C (1 credit). Trinity
+  BSN (two-step admission, the seven prerequisites at B-, TEAS Proficient, GPA 3.0 / science 2.75, Feb 1 / Oct 1, CCNE, 68 credits) matched; the
+  card's "women's program" note was reworded: only Trinity's programs listing tags the day BSN "full-time, day-time, women" (part-time evening BSN
+  "coed"). Georgetown online FNP (44 credits, 750 clinical hours, 4 OCIs, 3.0/3.0 GPA, statistics C, no GRE, Jan 4 / Aug 30, 2027 cohorts and
+  deadlines, $2,758 per credit + $180 fee 2026-27, CCNE) matched.
+- **Tuition:** `DC.tuition` covers all 5 schools (College Scorecard 2025-26; Howard and Catholic mapped by UNITID because the name match picked
+  Saint Michael for Howard). UDC's figure is the university rate; its ADN card shows the lower Community College per-credit rate.
+- **Known gaps / owner attention:** **Trinity's 2025 pass rate (70.73%)** is below the board's 80% and the board's agenda flags its decline; **UDC
+  ADN on conditional approval**. **Conflicting school pages** on the cards: Georgetown ABSN five-year rule (#1-#4 vs "five") and January start,
+  Georgetown DNAP 2027 cycle ("Closed" vs "open"), Catholic ABSN TEAS 57 vs 58.7, Howard BSN deadline (program page still Feb 28, 2025; handbook
+  March 15/25) and TEAS VI vs VII, Trinity part-time BSN credits (110 vs 120). **Blocked:** nursing.catholic.edu and catholic.edu admissions (403).
+  **Owner decision:** whether to add a DC copy of GWU's graduate programs.
