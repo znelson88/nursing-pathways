@@ -577,6 +577,19 @@ with sync_playwright() as p:
     check("schools DE: a Family NP route from Delaware Tech stays in Delaware",
           d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Delaware')")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # New Jersey (forty-first, one wave incl. graduate APRN): New Jersey Board of Nursing program lists and its NCLEX-RN
+    # Program Reports (calendar years); compact member.
+    d.goto(BASE + "/schools.html?job=rn&state=NJ"); d.wait_for_timeout(500)
+    check("schools NJ: comparison lists 30+ New Jersey start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 30)
+    check("schools NJ: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=NJ&school=bergen-cc"); d.wait_for_timeout(400)
+    check("schools NJ: pass rates come from the New Jersey Board of Nursing reports",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"dca.njoag.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=NJ&school=bergen-cc"); d.wait_for_timeout(400)
+    check("schools NJ: a Family NP route from Bergen stays in New Jersey",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='New Jersey')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
