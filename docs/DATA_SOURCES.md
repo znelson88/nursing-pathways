@@ -3947,3 +3947,65 @@ agents), with structured admissions for every program. One wave: pre-licensure p
   midwifery fall deadline June 1 vs July 15 and cost $913 vs $1,149 per credit (midwifery page still says "Now open for Fall 2026 admissions"); UD DNP
   FNP credits 76 vs 68-74 and time limit 7 vs 5 years; Wilmington PMHNP "open, rolling" vs May 1 / Nov 1 deadlines. **Owner decision:** whether to keep
   Delaware Tech's two Connected Degree agreements out (they name RN-to-BSN programs the universities say they don't offer).
+
+## New Jersey (added 2026-12-13)
+
+**40 schools / 129 programs / 40 agreements** in `data/schools/nj.js` (verified 2026-12-13 from each school's own site by seven parallel research
+agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** New Jersey Board of Nursing "Nursing Program Information" page (dca.njoag.gov/nur/nursing-program-information/), which links four
+  PDFs: Associate Degree (22 entries), Baccalaureate (26), Diploma (6 sites) and Entry Level MSN (Georgian Court, Montclair State). The PDFs carry no
+  revised date (file dates Oct 2025 to July 2026). The old njconsumeraffairs.gov address answers with an Imperva script page; it redirects to
+  dca.njoag.gov, which serves pages normally (no challenge was bypassed).
+- **NCLEX-RN:** the board's "NCLEX-RN Program Reports" page (dca.njoag.gov/nur/national-council-licensure-examination-nclex-rn-program-reports/):
+  quarterly NCSBN "Report 4 - Jurisdiction Program Summary of all First-Time Candidates Licensed in All Jurisdictions". The Q4 file of each year is the
+  full calendar year; cards show 2023-2025 with counts. **Cross-check:** the report prints no state total, so every program's graduation-date rows and
+  quarter columns were checked to add up to its Total row (all 63 programs in 2025, 60 in 2024, 59 in 2023 matched exactly). Programs are matched by
+  NCSBN code: Rutgers SON Newark and New Brunswick, Rutgers-Camden (Camden) and the Rutgers SON Blackwood 2+2 are separate rows; "Cumberland County
+  College" and "Rowan College of South Jersey - Gloucester" are RCSJ's two campuses; "Trinitas School of Nursing" is RWJBarnabas Health School of Nursing
+  (Elizabeth); "Thomas Edison State College" is TESU's accelerated BSN; "New Jersey City University - Fast Track" is Kean Jersey City's accelerated BSN;
+  Seton Hall's "Freehold" and "ABSN - Nutley" rows are its one accelerated BSN. New with no results yet: Kean's Union BSN (board provisional approval)
+  and Middlesex's LPN-to-RN track. FDU's entry-level MSN has no separate row ("not reported separately").
+- **Scope and exclusions:** private for-profit per College Scorecard: Berkeley College, Best Care College, Chamberlain, Eastern International College,
+  Eastwick College, Jersey College (991 of 4,548 first-time takers in 2025, about 22%). **UCNJ Union College** is not recorded as a school: its Associate
+  in Science is awarded through the RWJBarnabas (Elizabeth) and JFK Muhlenberg (Plainfield) diploma programs, which admit the students. Not recorded
+  (school pages say not admitting): Rutgers DNP adult-gerontology primary care, women's health NP and dual WHNP/midwifery. Not recorded (no current program
+  page): Monmouth's RN-to-BSN and PMHNP, Felician's RN-to-BSN and AGPCNP, Stockton RN-to-BSN, a Saint Peter's DNP track, Seton Hall RN-to-BSN (it has an
+  RN-to-MSN instead); Kean and Caldwell MSNs, Montclair standalone MSN NP, Saint Elizabeth MSN (non-APRN). No other New Jersey CRNA or midwifery program
+  was found (Rutgers says it is the only doctoral nurse anesthesia program in the state).
+- **Programs:** 25 ADN records (16 county colleges; 11 are LPN-only bridges, incl. Camden County College, whose only RN program is LPN-to-RN, and Salem, whose
+  one-year RN AAS is described "for students who are licensed practical nurses"), 10 diploma records (4 of them LPN-to-RN tracks; Capital Health, Holy Name, JFK Muhlenberg, RWJBarnabas
+  Elizabeth/Oceanport, Virtua Our Lady of Lourdes incl. its Rowan cooperative route), 18 BSN, 14 accelerated BSN, 3 entry-level master's, 14 RN-to-BSN
+  and 45 graduate APRN programs (FNP 17, AGPCNP 10, PMHNP 7, AGACNP 3, PNP 3, CNM 2, CRNA 1, NNP 1 at TCNJ with Jefferson, WHNP 1 at FDU). Rutgers'
+  "Family Nurse Practitioner in Emergency Care (DNP)" is recorded as an FNP program (`rutgers-son-fnp-2`): the site's tests expect no Emergency NP
+  program in any covered state (as with South Alabama); owner to decide whether to add ENP records.
+- **Agreements (40, all articulations to RN-to-BSN programs):** to William Paterson (CCM, Mercer, Holy Name, Bergen, Middlesex, Brookdale), TESU (CCM,
+  Atlantic Cape, Brookdale, Mercer, Holy Name, Raritan Valley), Rowan (RCBC and RCSJ 3+1, Holy Name, Lourdes both routes), Ramapo (CCM, Hudson, Passaic,
+  Bergen), Rutgers SON (CCM, Raritan Valley, Middlesex, RWJBarnabas dual admission), Kean (Hudson's NJCU joint admission, Raritan Valley, Ocean via Kean
+  Ocean, JFK Muhlenberg), Montclair State (CCM, Hudson, Holy Name), Rutgers-Camden (Atlantic Cape, Camden, Mercer), Saint Elizabeth (CCM, Raritan Valley,
+  Passaic), FDU (Raritan Valley) and Georgian Court (Brookdale). Dropped: three agreements naming RN-to-BSNs the partner doesn't offer (Seton Hall,
+  Felician, Bloomfield); duplicates found by two agents were merged.
+- **Nurse Licensure Compact:** New Jersey is a member (board's Nurse Licensure Compact page: "New Jersey is a member of the Nurse Licensure Compact").
+  Added to `NLC`.
+- **Admissions:** 120 filled + 9 "couldn't be checked" placeholders: Passaic County CC ADN and LPN Mobility (pccc.edu nursing pages and catalog 403),
+  Salem CC (catalog and admission booklet behind a SharePoint login), Kean's Jersey City accelerated BSN (no admission details on kean.edu; njcu.edu gone),
+  Georgian Court BSN, accelerated BSN, entry-level MSN and RN-to-BSN (catalog refused connections; program pages returned no text) and Caldwell's online
+  RN-to-BSN (program page 404; still in the 2026-27 catalog). Deadlines the school prints without a year (Rutgers SON, Seton Hall, Stockton and William
+  Paterson graduate programs) are shown without years. Essex LPN-RN's "take the TEAS once" rule is shown as check-the-text.
+- **Spot check (2026-12-13):** Atlantic Cape ADN (2.5 overall and 3.0 prerequisite GPA, BIOL 220 within 10 years plus ENGL 101, PSYC 101, SOCL 101 at C,
+  TEAS 63 within three years with one retest after 30 days, Atlantic/Cape May priority, Fall 2027 March 1 - June 1, 2027, 64 credits, ACEN; $189 per credit
+  on the 2026-27 catalog tuition page) matched; the catalog still also prints the old 58.7 TEAS figure next to the 63.0 rule. Stockton accelerated BSN
+  (15 months, fall/spring entry, 3.5 GPA "desired" vs "required" on the same page, NLN NEX from Sept 1, 2026 with no minimum, sciences C at Stockton/B
+  elsewhere within 5 years, May 15 / October 15, undergraduate tuition, CCNE, move to Atlantic City in 2027) matched; the CCNE visit dates were removed
+  (not on the page). Monmouth MSN FNP (43 credits, 3.0 GPA, no GRE, April 15 priority / July 1 late, cohort 24, online for NJ/PA/NY residents, CCNE, $995 per
+  master's credit) matched; the 700/600 practicum-hour figures were removed (not on the program page).
+- **Tuition:** `NJ.tuition` covers 37 of 40 schools (College Scorecard 2025-26; the 16 county colleges' resident figure labeled in-district). Capital
+  Health has no Scorecard figures; RWJBarnabas and Lourdes are not on Scorecard. RCSJ uses its Gloucester campus unit; Rutgers SON uses Rutgers-New
+  Brunswick.
+- **Known gaps / owner attention:** **Capital Health School of Nursing** says it is "transitioning out of the cooperative agreement with Mercer County
+  Community College" and its students are currently not eligible for federal financial aid. **Caldwell's online RN-to-BSN** may be winding down (program
+  page 404, still in the catalog). **Saint Elizabeth** pages disagree on whether the BSN's board approval is full or provisional. **Kean** accelerated BSN page
+  names both CCNE and ACEN; Kean's consumer-information page is out of date. **Montclair State's DNP** NP tracks are newly admitting and not yet
+  CCNE-accredited. **Middlesex's LPN-to-RN** is new with provisional board approval. Hudson's NJCU joint admission is mapped to Kean (NJCU merged into Kean
+  July 1, 2026). Blocked sites: pccc.edu (403), Salem SharePoint (401), catalog.georgian.edu (refused), catalogue.shu.edu, catalog.bergen.edu and Raritan
+  Valley's catalog (403), Essex and Ocean catalogs (refused).

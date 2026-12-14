@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia and Delaware**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia, Delaware and New Jersey**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -16,7 +16,7 @@ js/data.js          Data + pure calculations: roles (N), edges (E), pay (PAY), t
 js/app.js           Everything that touches the page: tiered map, job details panel, glossary popups. Also holds some content tables (GATES, COMPETITIVE, AID,
                     LIFE, practice rules NLC/NPFPA/CRNAOPT, STARTS, GLOSS, SYN)
 js/schools.js       Schools page script
-data/schools/       School, program and transfer data, one file per state: co.js, az.js, ca.js, mo.js, wa.js, or.js, nv.js, id.js, ut.js, mt.js, wy.js, nm.js, ak.js, hi.js, nd.js, sd.js, ne.js, ks.js, ok.js, tx.js, mn.js, ia.js, ar.js, la.js, wi.js, il.js, ms.js, mi.js, in.js, ky.js, al.js, oh.js, fl.js, wv.js, sc.js, va.js, pa.js, md.js, dc.js
+data/schools/       School, program and transfer data, one file per state: co.js, az.js, ca.js, mo.js, wa.js, or.js, nv.js, id.js, ut.js, mt.js, wy.js, nm.js, ak.js, hi.js, nd.js, sd.js, ne.js, ks.js, ok.js, tx.js, mn.js, ia.js, ar.js, la.js, wi.js, il.js, ms.js, mi.js, in.js, ky.js, al.js, oh.js, fl.js, wv.js, sc.js, va.js, pa.js, md.js, dc.js, de.js, nj.js
 docs/               SCHOOLS_SPEC.md, DATA_SOURCES.md, QA_HISTORY.md, START_PROMPT.md
 tests/smoke.py      Playwright check of the main flows on laptop, phone and 200% zoom
 tests/check_data.js Data rules for every data/schools/*.js file; tests/check_links.py monthly source-link check
@@ -487,9 +487,22 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   not recorded) and Wilmington University (graduate-only here: RN-to-BSN, MSN and BSN-to-DNP FNP/PMHNP, BSN-to-DNP nurse anesthesiology; not on
   the board's pre-licensure list). No for-profit RN programs on the roster. NLC member (board Multistate License page; NLC state as of Jan 19, 2018). Admissions 25
   filled. `DE.tuition` covers 4 of 5 schools (Scorecard has no figures for Rollins). Details in docs/DATA_SOURCES.md.
+- New Jersey: built in `data/schools/nj.js` (`window.SCHOOLS.NJ`), **40 schools / 129 programs / 40 agreements** (verified 2026-12-13; one
+  wave incl. graduate APRN) from the New Jersey Board of Nursing's program lists (Associate Degree, Baccalaureate, Diploma, Entry Level MSN PDFs on
+  its Nursing Program Information page) with NCLEX-RN from the board's NCLEX-RN Program Reports (NCSBN Report 4, all first-time candidates, calendar
+  2023-2025 with counts; every program's rows add up to its totals; no state total is printed). 16 county colleges (UCNJ left out: its nursing runs only
+  through the RWJBarnabas and JFK Muhlenberg diploma schools), five hospital diploma schools (Capital Health is leaving its Mercer County College
+  cooperative and its students can't get federal aid now), Rutgers School of Nursing (BSN Newark/New Brunswick, Blackwood 2+2 with Camden County
+  College, second-degree BS, DNP NP tracks, the state's only nurse anesthesia and midwifery programs), Rutgers-Camden, TCNJ (incl. neonatal NP),
+  Rowan (RN-BSN and MSN NP only), TESU, Montclair State (entry-level MSN; new DNP not yet CCNE-accredited), Bloomfield College of MSU, Kean (new
+  BSN; Jersey City accelerated BSN from the former NJCU), Ramapo, Stockton, William Paterson and private nonprofits (Seton Hall, FDU, Felician,
+  Caldwell, Georgian Court, Monmouth, Saint Elizabeth, Saint Peter's). Rutgers' "FNP in Emergency Care" is recorded as an FNP (site has no ENP records).
+  Excluded (for-profit per Scorecard): Berkeley, Best Care, Chamberlain, Eastern International, Eastwick, Jersey College (about 22% of 2025 first-time
+  takers). Admissions 120 filled + 9 placeholders. NLC member (board's Nurse Licensure Compact page). `NJ.tuition` covers 37 schools (county colleges
+  in-district). Details in docs/DATA_SOURCES.md.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
-  prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA, MD, DC. The scheduled task
+  prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA, MD, DC, DE, NJ. The scheduled task
   re-researches the other built states one per run (docs/REFRESH_ADMISSIONS.md; queue in docs/STATE_QUEUE.md), then new states
   get the block as part of docs/ADD_A_STATE.md step 5b. Program cards (js/schools.js `admAdmissionHTML`/`admPrereqHTML`) show it in place of the
   older prerequisite/admission text; unreachable schools keep the old text plus a "couldn't re-check" note. Owner approved
