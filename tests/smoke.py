@@ -602,6 +602,17 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=rn&state=NY&school=buffalo"); d.wait_for_timeout(400)
     check("schools NY: a roster-only university route (blocked site) renders without NaN or undefined",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=1") and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # New York wave 2: private nonprofit colleges/universities and hospital nursing colleges (same NYSED table).
+    d.goto(BASE + "/schools.html?job=rn&state=NY"); d.wait_for_timeout(500)
+    check("schools NY: comparison now lists 90+ New York start schools incl. private and hospital colleges",
+          d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 90 and "Pomeroy" in d.inner_text("#route"))
+    d.goto(BASE + "/schools.html?job=rn&state=NY&school=pomeroy"); d.wait_for_timeout(400)
+    check("schools NY: a hospital nursing college route shows the NYSED pass rates without NaN or undefined",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"op.nysed.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=NY&school=nyu"); d.wait_for_timeout(400)
+    check("schools NY: a private university route (NYU) renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=1") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)

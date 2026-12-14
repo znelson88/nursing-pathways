@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia, Delaware, New Jersey and New York (public schools so far)**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia, Delaware, New Jersey and New York (public, private nonprofit and hospital schools so far; graduate APRN programs next)**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -509,6 +509,13 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   Upstate, Brockport, Plattsburgh, Farmingdale, Empire State, Poly, Alfred State, Canton, Delhi, Morrisville). UB, Plattsburgh and Morrisville
   sites blocked automated reading (roster-only records; search-excerpt values not used). Admissions 84 filled + 6 placeholders. Not an NLC state.
   `NY.tuition` covers 51 schools. Details in docs/DATA_SOURCES.md.
+- New York wave 2 (2026-12-14): private nonprofit colleges and hospital nursing colleges added (49 schools / 98 programs / 51 agreements):
+  Cochran, Helene Fuld, Montefiore, Mount Sinai Phillips, Belanger, Maria, St. Peter's, Samaritan, Arnot Ogden, Pomeroy, Saint Elizabeth, St.
+  Joseph's Syracuse, Rochester General, Finger Lakes Health, Trocaire, Touro, Excelsior, NYU, Columbia (Master's Direct Entry), Pace, Wagner, LIU,
+  Adelphi, Molloy, Hofstra, Mercy, Iona, Rochester, St. John Fisher, D'Youville, St. Bonaventure and others; Siena and Le Moyne are dual degrees
+  with hospital colleges. New York now **103 schools / 188 programs / 127 agreements**; admissions 95 filled + 3 placeholders for the wave;
+  `NY.tuition` covers 93 schools. AMG, Monroe, Plaza, Swedish Institute, St. Paul's excluded (for-profit); Bryant & Stratton pending ownership
+  check (as in Ohio/Virginia). St. Joseph's University site 403 (roster-only). **Graduate APRN programs are the next wave.**
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA, MD, DC, DE, NJ, NY. The scheduled task
