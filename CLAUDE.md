@@ -500,7 +500,7 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   Excluded (for-profit per Scorecard): Berkeley, Best Care, Chamberlain, Eastern International, Eastwick, Jersey College (about 22% of 2025 first-time
   takers). Admissions 120 filled + 9 placeholders. NLC member (board's Nurse Licensure Compact page). `NJ.tuition` covers 37 schools (county colleges
   in-district). Details in docs/DATA_SOURCES.md.
-- New York wave 1: built in `data/schools/ny.js` (`window.SCHOOLS.NY`), **54 schools / 90 programs / 94 agreements** (verified 2026-12-14;
+- New York wave 1: built in `data/schools/ny.js` (`window.SCHOOLS.NY`), **54 schools / 90 programs / 76 agreements** (verified 2026-12-14;
   public SUNY and CUNY programs only; private nonprofits and hospital nursing colleges are wave 2, graduate APRN programs a later wave). NYSED has no
   readable approved-program list, so the roster is NYSED Office of the Professions' RN NCLEX Results 2023-2027 page (first-time, calendar 2023-2025
   with counts; associate rows within one tester of the 2025 total and exact for 2023), checked against each school's site. 33 community colleges

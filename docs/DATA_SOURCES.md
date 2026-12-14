@@ -4012,7 +4012,7 @@ agents), with structured admissions for every program. One wave: pre-licensure p
 
 ## New York wave 1 — public SUNY and CUNY programs (added 2026-12-14)
 
-**54 schools / 90 programs / 94 agreements** in `data/schools/ny.js` (verified 2026-12-14 from each school's own site by six parallel research
+**54 schools / 90 programs / 76 agreements** in `data/schools/ny.js` (verified 2026-12-14 from each school's own site by six parallel research
 agents), with structured admissions for every program (84 filled, 6 "couldn't be checked" placeholders). New York is very large (about 140 RN
 programs), so it is split into waves: **wave 1** = every public (SUNY and CUNY) pre-licensure program and RN-to-BSN; **wave 2** = private
 nonprofit colleges and universities plus the hospital-based nursing colleges (Cochran, Arnot-Ogden, Ellis Belanger, Helene Fuld, Maria, Crouse
@@ -4040,7 +4040,7 @@ Binghamton DNP tracks, UB DNP incl. nurse anesthesia, Hunter, Lehman, CSI, Brock
   with SUNY Empire) and 21 public universities: CUNY Hunter, Lehman, York, CSI (AAS, new BS, RN-BS), Medgar Evers and City Tech (AAS, RN-BS), CUNY
   SPS (online RN-BS); SUNY Binghamton, Buffalo, Stony Brook, Downstate (accelerated BS and RN-BS only), Upstate (RN-BS), Brockport, Plattsburgh,
   Farmingdale, Empire State, Poly (RN-BS), and the technology colleges Alfred State, Canton, Delhi and Morrisville. 7 accelerated BSNs.
-- **Agreements (94):** 7 internal (dual degrees and own RN-to-BS) and 87 articulations: CUNY dual/joint degrees (community colleges to CUNY SPS,
+- **Agreements (76):** 7 internal (dual degrees and own RN-to-BS) and 69 articulations (18 partnerships recorded by both partners' research groups were merged into one record each, 2026-12-14): CUNY dual/joint degrees (community colleges to CUNY SPS,
   Hunter, York, Lehman, City Tech), SUNY Empire's partnership list (24 colleges; the page doesn't say which are signed agreements and which are
   transfer guides, so the basis says so), Suffolk's NursingFirst joint admission with Stony Brook and RN NextStep with Farmingdale, Clinton's
   integrated dual degree with Plattsburgh, Fulton-Montgomery and Onondaga dual admission with Upstate, and the Delhi, Canton, SUNY Poly and Alfred
