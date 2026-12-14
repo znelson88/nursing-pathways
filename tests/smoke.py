@@ -590,6 +590,18 @@ with sync_playwright() as p:
     check("schools NJ: a Family NP route from Bergen stays in New Jersey",
           d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='New Jersey')")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # New York wave 1 (forty-second): public SUNY and CUNY programs; roster and NCLEX-RN = NYSED Office of the Professions'
+    # RN NCLEX Results 2023-2027 table (calendar years); not a compact state.
+    d.goto(BASE + "/schools.html?job=rn&state=NY"); d.wait_for_timeout(500)
+    check("schools NY: comparison lists 45+ New York start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 45)
+    check("schools NY: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=NY&school=hudson-valley-cc"); d.wait_for_timeout(400)
+    check("schools NY: pass rates come from the NYSED Office of the Professions table",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"op.nysed.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=NY&school=buffalo"); d.wait_for_timeout(400)
+    check("schools NY: a roster-only university route (blocked site) renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=1") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)

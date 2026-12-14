@@ -4009,3 +4009,74 @@ agents), with structured admissions for every program. One wave: pre-licensure p
   CCNE-accredited. **Middlesex's LPN-to-RN** is new with provisional board approval. Hudson's NJCU joint admission is mapped to Kean (NJCU merged into Kean
   July 1, 2026). Blocked sites: pccc.edu (403), Salem SharePoint (401), catalog.georgian.edu (refused), catalogue.shu.edu, catalog.bergen.edu and Raritan
   Valley's catalog (403), Essex and Ocean catalogs (refused).
+
+## New York wave 1 — public SUNY and CUNY programs (added 2026-12-14)
+
+**54 schools / 90 programs / 94 agreements** in `data/schools/ny.js` (verified 2026-12-14 from each school's own site by six parallel research
+agents), with structured admissions for every program (84 filled, 6 "couldn't be checked" placeholders). New York is very large (about 140 RN
+programs), so it is split into waves: **wave 1** = every public (SUNY and CUNY) pre-licensure program and RN-to-BSN; **wave 2** = private
+nonprofit colleges and universities plus the hospital-based nursing colleges (Cochran, Arnot-Ogden, Ellis Belanger, Helene Fuld, Maria, Crouse
+Pomeroy, St. Elizabeth, St. Joseph's Syracuse, St. Peter's, Samaritan, Montefiore, Mount Sinai Phillips, Finger Lakes Health, Rochester General,
+NYU, Columbia, Adelphi, Molloy, Pace, Rochester, St. John Fisher, Wagner, Utica, D'Youville, Excelsior and the rest; may need two runs);
+**later wave** = graduate APRN programs (SUNY and CUNY ones were noted by the agents: Stony Brook incl. midwifery, Downstate FNP/WHNP, Upstate,
+Binghamton DNP tracks, UB DNP incl. nurse anesthesia, Hunter, Lehman, CSI, Brockport, SUNY Poly).
+
+- **Roster:** New York has no single board list of approved RN programs that can be read: NYSED's "Programs in Nursing Education" page lists only
+  programs accredited solely by the Board of Regents, and its Inventory of Registered Programs search returned only 11 RN programs. So the roster
+  is NYSED Office of the Professions' **RN NCLEX Results 2023-2027** page (op.nysed.gov, Registered Professional Nursing > Nursing Education > New
+  York State Nursing Programs), which names every program with first-time test takers (associate, baccalaureate and master's tables; hospital
+  diploma schools appear in the associate table), checked against each school's own site. Programs with no graduates yet don't appear there
+  (CSI's new four-year BS is marked new).
+- **NCLEX-RN:** the same page: first-time test takers per program, calendar years 2023-2025 with passed/tested counts. **Cross-check:** associate
+  rows add up to 4,538/5,567 for 2025 against the page's summary of 4,537/5,566, and exactly to 4,540/5,432 for 2023 (2024: 4,571/5,259 vs
+  4,652/5,343, so some 2024 rows are missing). The baccalaureate summary includes the master's table: 2025 baccalaureate + master's rows give
+  4,861 passed (exact) of 5,846 tested (summary 5,851). One typo fixed: SUNY Adirondack's 2023 cell reads "96.2% 78/75"; used as 75 of 78
+  (96.2%). Board rows are one per school and degree; split rows are shown by campus (Suffolk Brentwood/Selden, Erie City/North, Orange
+  Middletown day/evening and Newburgh, North Country's three sites, Morrisville/Norwich, Jamestown's dual-degree row). Accelerated rows are used
+  for Binghamton and UB's accelerated programs; SUNY Delhi's "DDP" row is its AAS/BSN dual degree (recorded as a BSN). The page still uses
+  older names (SUNYC of Tech at Alfred, SUC Brockport, SUNY Health Science Center Brooklyn/Stony Brook).
+- **Programs:** 33 community colleges (6 CUNY, 27 SUNY; ADNs, 13 LPN/paramedic bridges incl. LaGuardia's paramedic-to-RN; North Country's AAS
+  admits only LPNs, its first year is the PN certificate; Jefferson is a 1+1 PN-then-AAS ladder; Nassau's RN program is now only the joint A.S./BSN
+  with SUNY Empire) and 21 public universities: CUNY Hunter, Lehman, York, CSI (AAS, new BS, RN-BS), Medgar Evers and City Tech (AAS, RN-BS), CUNY
+  SPS (online RN-BS); SUNY Binghamton, Buffalo, Stony Brook, Downstate (accelerated BS and RN-BS only), Upstate (RN-BS), Brockport, Plattsburgh,
+  Farmingdale, Empire State, Poly (RN-BS), and the technology colleges Alfred State, Canton, Delhi and Morrisville. 7 accelerated BSNs.
+- **Agreements (94):** 7 internal (dual degrees and own RN-to-BS) and 87 articulations: CUNY dual/joint degrees (community colleges to CUNY SPS,
+  Hunter, York, Lehman, City Tech), SUNY Empire's partnership list (24 colleges; the page doesn't say which are signed agreements and which are
+  transfer guides, so the basis says so), Suffolk's NursingFirst joint admission with Stony Brook and RN NextStep with Farmingdale, Clinton's
+  integrated dual degree with Plattsburgh, Fulton-Montgomery and Onondaga dual admission with Upstate, and the Delhi, Canton, SUNY Poly and Alfred
+  State partner lists. Partnerships with private colleges are left for wave 2.
+- **Search excerpts not used:** several schools block automated reading. Values seen only in search-result excerpts were removed, so these
+  records are roster-only (program confirmed by the NYSED table, other fields left empty with a note): **University at Buffalo** BSN and
+  accelerated BSN (nursing.buffalo.edu 403; UB's RN-to-BS and its five community-college agreements not recorded), **SUNY Plattsburgh** BSN and
+  RN-to-BS (plattsburgh.edu 403; the RN-to-BS is confirmed by SUNY Adirondack's page), **SUNY Morrisville** AAS (morrisville.edu 403; its RN-B.S.
+  and dual enrollment not recorded; admissions came from its readable prospective-student packet PDF). Also blanked: Hunter's accreditation and
+  accelerated-BSN prerequisites/deadline (hunter.cuny.edu 403, catalog used), Dutchess's prerequisite grades, accreditation and tuition,
+  Westchester's accreditation, Upstate RN-BS GPA and deadlines, Brockport accelerated BSN deadline and accreditation, Tompkins Cortland's SUNY
+  Canton agreement (agreement page 404).
+- **Admissions placeholders (6):** UB BSN and accelerated BSN, Plattsburgh BSN and RN-to-BS, Upstate RN-to-BS (sites 403), and SUNY Dutchess ADN
+  (prerequisite courses unreadable; the readable 2027 application form's GPA 2.75, TEAS Proficient, about 56 seats and Feb 15 deadline are in the
+  placeholder note).
+- **Not included:** SUNY Fredonia, SUNY New Paltz (a new RN-to-BS was proposed in 2024 but no program page), Herkimer and Schenectady (Schenectady's
+  nursing degree is awarded by Ellis Medicine's Belanger School: wave 2) have no RN program of their own; SUNY Poly's pre-licensure route runs
+  through St. Elizabeth College of Nursing (wave 2). SUNY Old Westbury was not researched (no NCLEX row; check its RN-to-BS in wave 2). Upstate's
+  separate accelerated RN-to-BS track is closed to new applicants; Stony Brook's RN-to-BS-to-Master's option is suspended. Upstate/Cayuga's
+  accelerated BSN for bachelor's holders may be paused for Fall 2027 (seen only in a search excerpt; not recorded).
+- **Flags in notes:** ACEN "continuing accreditation with conditions" for Corning, Onondaga and Canton's AAS page (Canton's other pages say
+  continuing accreditation); Hostos announced first ACEN accreditation in May 2026; Clinton, North Country and Sullivan state NYSED registration but
+  no ACEN accreditation. Conflicts kept: Corning TEAS minimum (65% vs none/62% vs 58.7%) and deadlines; BMCC exam (now HESI A2); Delhi RN-BSN GPA
+  2.8 vs 2.6; Columbia-Greene exam (Kaplan in the catalog, TEAS on current pages); Nassau TEAS 65 per section (2027 chart) vs 58.7% (department
+  page); North Country spring deadline.
+- **Spot check (2026-12-14):** Hudson Valley CC ADN (selective-admission page): four options, HESI A2 70 with scores by Jan 15, Feb 1 deadline, no
+  spring start, biology/chemistry/algebra thresholds, extra consideration for veterans and Capital-region health care workers, ACEN: all match
+  (weekend-option class hours removed: not on the cited pages). Stony Brook accelerated BSN: 12 months, 69 credits, summer start, 2.8 GPA, seven C-or-
+  better prerequisites, Summer 2027 applications closed (reopen Aug 1, 2027), CCNE, $7,070 2026-27 resident tuition estimate: match. Farmingdale
+  RN-to-BS: online with clinical practicum courses, fall only rolling, 3.0 GPA (lower GPAs evaluated individually), CCNE: match; the $8,626 is
+  Farmingdale's 2026-27 chart ($3,535 a semester plus fees, two semesters).
+- **Tuition:** College Scorecard 2025-26 for 51 schools, labeled in-state (New York community colleges charge one resident rate to New York
+  residents with a county certificate of residence, so no in-district label). Left out: CUNY SPS, Downstate and Upstate (no undergraduate tuition
+  on Scorecard).
+- **NLC:** New York is not a Nurse Licensure Compact member (it is not among the 43 jurisdictions on the NLC's own status PDF, nursecompact.com
+  NLC_Map.pdf); `NLC` unchanged.
+- **For-profit check needed in wave 2:** the NCLEX table also lists AMG School of Nursing, ASA College (closed), Bryant & Stratton (Henrietta,
+  Liverpool), Monroe University, Plaza College, Swedish Institute and St. Paul's School of Nursing; check each one's ownership (College Navigator
+  / Scorecard) before including it.
