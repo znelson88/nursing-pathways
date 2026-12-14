@@ -4080,3 +4080,67 @@ Binghamton DNP tracks, UB DNP incl. nurse anesthesia, Hunter, Lehman, CSI, Brock
 - **For-profit check needed in wave 2:** the NCLEX table also lists AMG School of Nursing, ASA College (closed), Bryant & Stratton (Henrietta,
   Liverpool), Monroe University, Plaza College, Swedish Institute and St. Paul's School of Nursing; check each one's ownership (College Navigator
   / Scorecard) before including it.
+
+## New York wave 2 — private nonprofit colleges and hospital nursing colleges (added 2026-12-14)
+
+**49 more schools / 98 more programs / 51 more agreements**, so New York is now **103 schools / 188 programs / 127 agreements** (verified
+2026-12-14 by seven parallel research agents, each school's own site only), with structured admissions for every new program (95 filled, 3
+"couldn't be checked" placeholders). Same roster and NCLEX method as wave 1 (NYSED Office of the Professions "RN NCLEX Results 2023-2027" page,
+first-time, calendar 2023-2025, counts). **Graduate APRN programs (NP, CRNA, midwifery) are the next wave**; the agents listed them in their reports
+(NYU incl. midwifery, Columbia incl. midwifery, Pace, Wagner, LIU, Adelphi, Molloy, Hofstra incl. nurse anesthesia, Iona, Dominican, Mount Saint
+Mary, Russell Sage, Touro, Daemen, D'Youville, Niagara, St. John Fisher incl. nurse anesthesia, Rochester, Nazareth, Roberts Wesleyan, Keuka, Le
+Moyne, Utica, Hartwick and others).
+
+- **Ownership (College Scorecard, read from the wave 1 cache):** all 49 schools are private nonprofit (ownership 2), except SUNY Old Westbury (public,
+  no nursing program of its own: not added). Rochester General College of Health Careers isn't on Scorecard; its catalog says nonprofit Rochester
+  General Hospital is its sole member. **Excluded as for-profit:** AMG School of Nursing, Monroe University, Plaza College, Swedish Institute, St.
+  Paul's School of Nursing (Queens, Staten Island). **Bryant & Stratton** (Henrietta, Liverpool) is listed as nonprofit on Scorecard but left out
+  pending the owner's ownership decision, as in Ohio and Virginia. Closed: ASA College, College of New Rochelle, Alliance University; Memorial Hospital
+  School of Nursing (Albany) merged into St. Peter's Hospital College of Nursing; "Philips Beth Israel" is Mount Sinai Phillips' old name.
+- **Included:** hospital and specialty nursing colleges (Cochran, Helene Fuld incl. LPN-to-RN AAS and BS, Montefiore, Mount Sinai Phillips second-degree
+  BSN, Belanger, Maria College, St. Peter's, Samaritan, Arnot Ogden, Pomeroy at Crouse incl. LPN advanced placement, Saint Elizabeth, St. Joseph's
+  Syracuse incl. a new LPN pathway, Rochester General incl. LPN track, Finger Lakes Health, Trocaire), Touro (AAS, BS, new accelerated BS, RN-BS),
+  Excelsior (online AAS for LPNs/paramedics/military, RN-BS), NYU, Columbia (Master's Direct Entry), Pace, Wagner, St. Francis (BS, LPN-to-BS,
+  RN-BS), St. Joseph's University, LIU Brooklyn and Post, Mount Saint Vincent, Adelphi, Molloy (BS, ABSN, LPN-to-BS), Hofstra (new BS), NYIT, Mercy,
+  Iona, Manhattanville, Russell Sage, Siena, Mount Saint Mary, Dominican, Le Moyne, Utica, Hartwick, Elmira, Rochester (ABSN, Master's Direct Entry,
+  RN-BS), St. John Fisher, Nazareth, Roberts Wesleyan, Keuka (new BS), Daemen (RN-BS only), D'Youville, Niagara and St. Bonaventure (Master's
+  Entry to Practice). 21 accelerated BSNs, 3 direct-entry master's, 8 LPN/paramedic bridges.
+- **Dual degrees:** Siena and Le Moyne have no stand-alone pre-licensure program: students earn the RN-eligible associate degree at a partner
+  hospital college (Siena with Belanger or Maria; Le Moyne with St. Joseph's or Pomeroy) and the BS at Siena/Le Moyne. Recorded as Siena/Le Moyne
+  programs with the partner named, plus agreements; they have no NYSED row of their own (the partner's associate row counts their graduates; Belanger's
+  "Dual Degree" row is the Siena program).
+- **NCLEX-RN:** 60 board rows mapped (one per school and degree; accelerated "ASDBS" rows go on the accelerated program; LIU, Mercy, Pace, Utica,
+  St. Joseph's, Belanger shown by campus/track). Rows that look relabeled by the board are shown as published: Mount Saint Vincent (2025 ASDBS 224
+  testers vs traditional 64, the reverse of 2023-2024) and Hartwick (ASDBS rows 2023-2024, traditional only 2025; Hartwick's accelerated program
+  appears discontinued and isn't recorded). Mercy's Bronx row is its accelerated program. New: Touro's accelerated BS (first cohort Fall 2026).
+  No board row: LIU's accelerated BS, Siena, Le Moyne, Rochester's Master's Direct Entry.
+- **Not recorded / flagged for the owner:** programs not confirmed as currently admitting: NYIT RN-BS (only course listings), Elmira RN-BS (2022
+  course sheet only), Mount Sinai Phillips RN-BSN ("under revision", not on its admissions page), **Niagara RN-BS** (gone from Niagara's program
+  list; was in the first research pass, removed in review). Not admitting: Dominican RN-BSN ("temporarily on hold"), Molloy RN programs ("on
+  pause"), Mercy RN-to-BS (no new students since January 2026), Adelphi RN-to-BS (no longer offered), Excelsior LPN-to-BS dual degree (gone), Hartwick
+  accelerated and RN-BS (not in current catalogs). Pace RN-to-BS pages 403 (not recorded). Houghton has no nursing major (D'Youville ABSN seats are
+  noted). Excelsior's pre-licensure hybrid BS is for Florida residents only (not added).
+- **Blocked sites:** sjny.edu (St. Joseph's University: roster-only BS record, admissions placeholder), www.sage.edu (catalog used), catalog sites for
+  Niagara, Daemen, Hofstra, Adelphi, Elmira, Nazareth and Utica (403) and Le Moyne, D'Youville, St. Bonaventure, Pace, NYU (refused); Le Moyne RN-BS
+  and Degree in 3 admissions are placeholders. Values seen only in search-result excerpts were removed in review.
+- **Conflicts kept in notes:** Touro AAS deadlines (two pages), Mount Sinai Phillips "September 1, 2028" deadline (likely 2027), Maria entrance test
+  (TEAS on the web page vs Accuplacer in the catalog), Dominican science grades (B- vs B), Mount Saint Vincent grades/TEAS/chemistry, Iona ABSN
+  prerequisites (7 vs 10), Siena deadlines (Nov 1 / Apr 1 / Apr 15), Utica ABSN rates and science-GPA courses, Rochester MDE length, Roberts Wesleyan
+  "total program" price, Columbia prerequisite grade. Finger Lakes Health's ABHES accreditation is listed "through February 2025"; Rochester General
+  is not eligible for federal Title IV aid (catalog); Manhattanville's March 2026 CCNE visit result isn't posted.
+- **Agreements (51):** internal (Excelsior, Touro), Siena and Le Moyne dual degrees, Maria's online BS partners (Belanger, Columbia-Greene,
+  Fulton-Montgomery, Hudson Valley, Samaritan, Adirondack, Ulster, St. Peter's), St. Peter's/Samaritan junior-standing list (Sage, Siena, SUNY Poly,
+  SUNY Empire), Pomeroy's RN-to-BS list (Upstate, SUNY Poly, Delhi, Excelsior, Keuka, Sage, Roberts Wesleyan, Binghamton, Le Moyne), Saint Elizabeth
+  1+2+1 with SUNY Poly, Cochran and Montefiore partner lists (Excelsior, Delhi, Empire), Daemen 1+2+1 (Erie, Niagara, Genesee CCs), St. Bonaventure
+  with Jamestown CC, Fisher (Monroe CC advising guide), Nazareth (Finger Lakes CC), Keuka (Corning CC), Mount Saint Mary (Dutchess, Ulster). St.
+  Peter's/Samaritan's list is a general "may be admitted as a junior" list, not signed-agreement pages.
+- **Spot check (2026-12-14):** Pomeroy AAS against its requirements, program-options, tuition and accreditation pages: 2 years day / 16 months
+  evening-weekend, algebra/biology/chemistry/English, 85% high school / 2.75 college GPA, rolling (two weeks before target date), two references and
+  essay, $23,935 2026-27 first-year cost, $535/$582 per credit, ACEN: all match (accreditation page added to notes). NYU Accelerated 15-Month BS:
+  15 months, 64 credits, fall/spring entry, seven C-or-better prerequisites within 10 years, no test, deadlines, $80 fee, CCNE through 2027: match;
+  "in person" wasn't stated (format reworded). St. John Fisher RN-to-BS online: 12-18 months, 2.00 GPA, rolling, $594 per credit 2026-27: match;
+  "up to 90 transfer credits" was not on the page (replaced by the page's 30 + 30 nursing credits) and the accreditor isn't named on its pages (CCNE
+  removed).
+- **Tuition:** College Scorecard 2025-26 for 42 of the 49 new schools (93 in New York). Left out: Cochran, Montefiore, Mount Sinai Phillips,
+  Excelsior and Arnot Ogden (no tuition figures on Scorecard), Columbia (undergraduate tuition doesn't apply to its master's entry) and Rochester
+  General (not on Scorecard).
