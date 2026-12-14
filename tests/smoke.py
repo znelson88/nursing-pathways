@@ -613,6 +613,17 @@ with sync_playwright() as p:
     d.goto(BASE + "/schools.html?job=rn&state=NY&school=nyu"); d.wait_for_timeout(400)
     check("schools NY: a private university route (NYU) renders without NaN or undefined",
           d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=1") and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # New York wave 3 (graduate APRN programs checked on each school's own site, cross-checked with COA's list).
+    d.goto(BASE + "/schools.html?job=fnp&state=NY&school=hudson-valley-cc"); d.wait_for_timeout(400)
+    check("schools NY: a Family NP route from Hudson Valley CC stays in New York",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2 && [...document.querySelectorAll('#route .pstate')].every(b=>b.textContent.trim()==='New York')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=crna&state=NY&school=hudson-valley-cc"); d.wait_for_timeout(400)
+    check("schools NY: a nurse anesthesia route finishes at a New York program",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='New York')"))
+    d.goto(BASE + "/schools.html?job=cnm&state=NY&school=hudson-valley-cc"); d.wait_for_timeout(400)
+    check("schools NY: a nurse-midwifery route renders without NaN or undefined",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard').length>=2") and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)

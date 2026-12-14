@@ -4144,3 +4144,59 @@ Moyne, Utica, Hartwick and others).
 - **Tuition:** College Scorecard 2025-26 for 42 of the 49 new schools (93 in New York). Left out: Cochran, Montefiore, Mount Sinai Phillips,
   Excelsior and Arnot Ogden (no tuition figures on Scorecard), Columbia (undergraduate tuition doesn't apply to its master's entry) and Rochester
   General (not on Scorecard).
+
+## New York wave 3 — graduate APRN programs (added 2026-12-14)
+
+New York now totals **104 schools / 298 programs / 127 agreements**. Wave 3 added **110 graduate APRN programs at 33 schools already on the site
+plus one new school, Albany Medical College** (verified 2026-12-14 from each school's own site by seven parallel research agents; merged into the
+wave-1/2 file with the same rules as build_state.py: graduate programs are open entry and carry no NCLEX figure; earlier records, pass rates,
+admissions and tuition are unchanged). By credential: FNP 34, PMHNP 20, AGPCNP 16, AGACNP 13, pediatric NP 9, nurse anesthesia 6, CNS 4,
+nurse-midwifery 3, WHNP 3, neonatal NP 2. Admissions: 110 filled, 0 placeholders (New York total 289 filled + 9 placeholders).
+
+- **Roster:** there is no current New York list of nurse practitioner programs that can be read: NYSED's "Doctoral Degree Programs" page names
+  deans from decades ago and its Inventory of Registered Programs search is not usable. So every program was confirmed on the school's own
+  current pages (several say they are registered by NYSED), cross-checked with COA's List of Accredited Educational Programs (Current Status as
+  of December 1, 2026; all seven New York nurse anesthesia programs: Albany Medical College, University at Buffalo, Hofstra-Northwell, Columbia,
+  Hunter-Bellevue, St. John Fisher, University of Rochester) and the schools' midwifery pages (ACME).
+- **Programs by school:** Molloy 10 (MS and BS-to-DNP in FNP, AGPCNP, AGACNP, PMHNP, pediatric primary care), Stony Brook 7 (MS FNP, AGACNP,
+  AGPCNP, PMHNP, NNP, pediatric acute and primary care), NYU 7 (MS incl. nurse-midwifery, ACME), Hunter 6 (MS and BS-to-DNP AGPCNP and PMHNP, MS
+  CNS, nurse anesthesia DNP), Rochester 6 (MS NP tracks incl. pediatric/neonatal; new nurse anesthesia DNP, first cohort Summer 2027), St. John
+  Fisher 6 (online MS NP tracks, AG-CNS, AGACNP/nurse anesthesia DNP), Columbia 5 (post-BS DNP AGACNP, FNP, PMHNP, midwifery, nurse anesthesia),
+  Downstate 5 (MS and BS-DNP FNP and WHNP; MS Midwifery, ACME, also admits non-nurses), Binghamton 5 (BS-DNP only), Lehman 4, Hofstra 4 (incl.
+  Hofstra-Northwell nurse anesthesia), Daemen 4, Russell Sage 4, Pace 3, D'Youville 3, Mount Saint Mary 3, and 1-2 each at CSI, SUNY Poly,
+  Brockport, Touro, Mercy, LIU (Brooklyn and Post), Adelphi, Dominican, Le Moyne, Niagara, Wagner, Mount Saint Vincent, Iona (first cohort Fall
+  2026), Manhattanville, Keuka, Nazareth (new WHNP) and Roberts Wesleyan. **Albany Medical College** (Center for Nurse Anesthesiology, entry-level
+  DNP) is new: private not-for-profit per NCES College Navigator; no tuition figure (its cost table is an image).
+- **Recording choices:** Binghamton's Community Health NP is recorded as an FNP (`binghamton-fnp-2`; the school says graduates are licensed in New
+  York as community health primary care NPs and sit for national FNP certification). NYU's combined pediatric track (CPNP-PC and -AC eligible) is
+  `nyu-pnp-ac`; Rochester's pediatric/neonatal track is recorded as NNP. Hunter's anesthesia DNP is a dual AGACNP/nurse anesthesia program.
+- **Not recorded (closed, paused or not admitting; flagged for the owner):** Stony Brook nurse-midwifery MS ("not currently accepting new
+  students"); NYU post-BS to DNP ("No Longer Accepting Applications"); Columbia pediatric primary care DNP (not accepting for 2026-27); LIU Brooklyn
+  AGPCNP MS (no longer accepting); Adelphi in-person AGPCNP (paused) and BS-to-DNP AGPCNP/PMHNP (not accepting); Molloy AG-CNS MS (no longer
+  accepting). Post-master's certificates and DNPs, education/leadership/informatics master's and PhDs are out of scope (Hunter FNP DNP, Hofstra
+  DNP NP tracks and Wagner, Pace, Dominican, Le Moyne, CSI, Lehman, Stony Brook DNPs are post-master's). Hofstra's DNP NP tracks weren't confirmed
+  as BSN-entry (not recorded).
+- **Blocked (not on the site; retry later):** **University at Buffalo** (nursing.buffalo.edu, Graduate School and catalog 403: its BS-to-DNP NP
+  tracks and the COA-accredited nurse anesthesia DNP are not recorded), **SUNY Upstate** (403), **Utica University** (every Utica site failed:
+  503, TLS errors, refused), **St. Joseph's University** (sjny.edu 403), Plattsburgh and Morrisville (403; no graduate NP program found), Siena (TLS
+  error/403; none found). Stony Brook's WHNP page returned 403 (not recorded). Hunter's own site returned 403, so its six programs rest on the
+  CUNY graduate catalog and CUNY tuition page (deadlines and admitting status: check with the school). Russell Sage's records rest on its catalog
+  site (www.sage.edu 403). Catalogs refused or returned 403 at Stony Brook, Binghamton, Daemen, Niagara, D'Youville, Hofstra, NYU, Pace and Le
+  Moyne (program pages used instead). Values seen only in search-result excerpts were removed in review (incl. an unconfirmed CCNE action at Pace).
+- **Accreditation to watch:** Touro's MSN FNP and BS-to-DNP are not yet accredited (pursuing initial CCNE, visit planned Spring 2027). Nazareth's
+  WHNP master's names no accreditor (only its baccalaureate is CCNE). Wagner's 2026-27 handbook says the master's is ACEN-accredited but an older
+  line says "through Spring 2024". Pace's nursing accreditation page returned 403. Mercy's PMHNP and Dominican's PMHNP rely on general CCNE
+  statements. St. John Fisher's nurse anesthesia next COA review is October 2029 (five years after 2024).
+- **Conflicts on schools' own pages (in each card's notes, "check with the school"):** Lehman deadlines and BS-to-DNP credits, CSI clinical hours,
+  Binghamton GPA wording and a still-listed MS psych program, SUNY Poly FNP length and PMHNP format, Albany Med credits (112 vs 111) and next COA
+  review, Columbia anesthesia start month (June vs COA's May), Mercy PMHNP start term, Hofstra MS deadline, Dominican PMHNP credits, Mount Saint
+  Mary experience (2 vs 1.5 years), Russell Sage credits/hours, Keuka total vs per-credit price, Daemen DNP letters, Roberts Wesleyan start date
+  (March 2, 2026 still shown).
+- **Spot check (2026-12-14):** Stony Brook MS FNP against its program and FAQ pages: 45 credits, 3.0 GPA, NYS RN license, one year of experience
+  preferred, statistics and health assessment courses, three letters, no exams, Summer 2027 applications closed and reopening August 1, 2027,
+  CCNE: match; "hybrid-online" format was not on the pages (changed to "not stated"). Wagner MS FNP: 5/7 semesters, 45 credits, $1,400 per credit
+  2026-27, fall-only February 15 deadline, two letters, resume, $60 fee: match; the nursing-research course, acute-care practice and 2-year
+  experience rules are in the Graduate Nursing Handbook (updated 08/01/2026), not the admissions page (handbook now cited in the note). Roberts
+  Wesleyan MS FNP: 36 months, 54 credits, 600 clinical hours, online except one 1-week class, 3.3 GPA, statistics B-, NYS RN license, employment
+  and two years' experience, no GRE, $1,018 per credit 2026-27, CCNE, March 2, 2026 start date shown: match.
+- **Tuition:** unchanged (Scorecard figures apply to entry programs only; Albany Medical College has none).
