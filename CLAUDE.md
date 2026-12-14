@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia, Delaware, New Jersey and New York (public, private nonprofit and hospital schools so far; graduate APRN programs next)**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia, Delaware, New Jersey and New York**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -516,6 +516,13 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   with hospital colleges. New York now **103 schools / 188 programs / 127 agreements**; admissions 95 filled + 3 placeholders for the wave;
   `NY.tuition` covers 93 schools. AMG, Monroe, Plaza, Swedish Institute, St. Paul's excluded (for-profit); Bryant & Stratton pending ownership
   check (as in Ohio/Virginia). St. Joseph's University site 403 (roster-only). **Graduate APRN programs are the next wave.**
+- New York wave 3 (2026-12-14): graduate APRN layer added from each school's own site (no readable NYSED NP program list; cross-checked
+  with COA and ACME): 110 NP/CNS/CNM/CRNA programs at 33 schools (Molloy, Stony Brook, NYU incl. midwifery, Hunter, Rochester, St. John Fisher,
+  Columbia incl. midwifery, Downstate incl. midwifery, Binghamton, Lehman, Hofstra and others) plus new **Albany Medical College** (nurse
+  anesthesia DNP). New York now **104 schools / 298 programs / 127 agreements**; six of the seven COA nurse anesthesia programs (UB's site 403).
+  Not confirmable: University at Buffalo, SUNY Upstate, Utica, St. Joseph's University (sites blocked); closed or not-admitting tracks (Stony
+  Brook midwifery, NYU post-BS DNP, Columbia pediatric DNP, LIU AGPCNP, Adelphi, Molloy CNS) left out and flagged; Touro's NP programs not yet
+  accredited. Admissions 110 filled. Details in docs/DATA_SOURCES.md.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
   prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA, MD, DC, DE, NJ, NY. The scheduled task
