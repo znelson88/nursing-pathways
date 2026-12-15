@@ -637,6 +637,19 @@ with sync_playwright() as p:
     check("schools CT: a Family NP route from CT State stays in Connecticut",
           d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Connecticut')")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Rhode Island (forty-fourth, one wave incl. graduate APRN): RI Department of Health NCLEX pass-rate table names every RN
+    # program (rates only); compact member since Jan 8, 2024.
+    d.goto(BASE + "/schools.html?job=rn&state=RI"); d.wait_for_timeout(500)
+    check("schools RI: comparison lists 5+ Rhode Island start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 5)
+    check("schools RI: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=RI&school=ccri"); d.wait_for_timeout(400)
+    check("schools RI: pass rates come from the Rhode Island Department of Health",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"health.ri.gov\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=RI&school=ccri"); d.wait_for_timeout(400)
+    check("schools RI: a Family NP route from CCRI stays in Rhode Island",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Rhode Island')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
