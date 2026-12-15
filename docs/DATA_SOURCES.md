@@ -4258,3 +4258,50 @@ agents), with structured admissions for every program. One wave: pre-licensure p
   LPN-to-BSN credit for prior learning is 22 on the program page and 21 in the catalog. **UConn** has a PMHNP track director but no PMHNP program
   page (not recorded). **Yale's** GEPN-to-DNP pathway starts Fall 2027 and its dual midwifery/WHNP track is "offered through class of 2026" in
   the bulletin. **Gateway's** evening ADN option (on the board list) isn't mentioned on current CT State pages.
+
+## Rhode Island (added 2026-12-15)
+
+**7 schools / 26 programs / 4 agreements** in `data/schools/ri.js` (verified 2026-12-15 from each school's own site by five parallel research
+agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** Rhode Island publishes no separate approved-program list that could be found. The roster is the Rhode Island Department of Health
+  (Board of Nurse Registration and Nursing Education) "Nurses" licensing page (health.ri.gov/licensing/nurses), whose NCLEX Annual Pass Rates table
+  names every RN program with graduates (CCRI, New England Institute of Technology, Rhode Island College, Salve Regina, URI, Johnson & Wales), plus
+  **Providence College**, whose new BSN the board approved Sept 12, 2022 (per the college; first class graduates May 2027, so no board figure yet).
+  A search for other public/nonprofit RN or APRN programs in Rhode Island found none.
+- **NCLEX-RN:** the same table: first-time pass rate by school, calendar years ("January 1 to December 31"), 2021-2025, **rates only (no counts, no
+  state total)**, so no cross-check is possible. Cards show 2023-2025. Johnson & Wales has only a 2025 figure (100%); its Providence program is an
+  accelerated second-degree BSN, so that figure is shown on `jwu-absn`. CCRI's one figure covers its ADN and LPN-to-RN option.
+- **Scope and exclusions:** Lincoln Technical Institute (LPN only, for-profit) is not an RN program. JWU's nonprofit status confirmed by College
+  Scorecard (ownership: private nonprofit, Providence unit 217235); NEIT's on its own public-disclosure page. Not recorded: URI's on-campus RN-to-BS
+  cohort ("not currently accepting applications") and in-person MS-to-DNP (suspended spring 2025); post-master's DNPs and certificates; Providence
+  College's graduate pathway to MGH Institute (Boston, out of state); Salve's agreement with Bristol Community College (Massachusetts).
+- **Programs:** 3 ADN (CCRI, CCRI LPN-to-RN option, NEIT AS), 4 BSN (RIC, URI, Salve Regina, Providence College), 1 accelerated BSN (JWU), 4 RN-to-BSN
+  (NEIT, RIC, URI, Salve Regina) and 14 graduate APRN programs: FNP 6 (NEIT MSN and ASN-to-MSN bridge, RIC's BSN-to-DNP dual AGACNP/FNP, Salve MSN and
+  BSN-to-DNP, URI MS), PMHNP 3 (URI, Salve MSN and BSN-to-DNP), AGACNP 1 (RIC MSN), AGPCNP 1 (URI), CNS 2 (RIC MSN and DNP), CRNA 1 (RIC's BSN-to-DNP
+  with St. Joseph Hospital School of Nurse Anesthesia). No midwifery, pediatric, neonatal or women's health NP program in Rhode Island.
+- **Agreements (4):** CCRI ADN → RIC online RN-to-BSN (announced May 2025), CCRI ADN → URI RN-to-BS (signed Oct 1, 2026; conditional admission
+  after the first CCRI semester), and NEIT's internal routes (ADN → RN-to-BSN, ADN → ASN-to-MSN FNP bridge).
+- **Nurse Licensure Compact:** Rhode Island is a member (NLC implementation Jan 8, 2024, nursecompact.com map). Added to `NLC`.
+- **Admissions:** 26 filled, 0 placeholders. Blocked catalogs (catalog.neit.edu, catalog.salve.edu, catalog.providence.edu 403; catalog.jwu.edu
+  refused) were worked around with program pages, handbooks and www4.jwu.edu copies of JWU's pages. CCRI's prerequisite retake limit (two
+  attempts, then a five-year wait) doesn't say which grade counts, so it is shown as check-the-text.
+- **Spot check (2026-12-15):** CCRI ADN (2.7 GPA; BIOL 2201 or BIOL 1010 + physiology, ENGL 1010, PSYC 2010 with C; six-year limit on the
+  physiology/A&P courses; HESI A2 80% reading/math, 75% vocabulary/grammar, scores don't expire; 200-point system; two attempts per prerequisite then
+  a five-year wait; Fall 2027 window Feb 1 - Mar 31, 2027, spring Aug 1 - Sep 30; ACEN continuing accreditation, next visit Fall 2027 on the nursing
+  page) matched; program length isn't published (null). URI BSN (3.00 GPA and C in BIO 220-223, CHM 103, CMB 201, NUR 100 plus URI 101; competitive,
+  seats limited, placement after summer session 2 for fall only, change majors after two years or 60 credits (2026-27 curriculum sheet); Early Action
+  Dec 1 / Regular Feb 1; no transfers; 120 credits in four years; $15,684 in-state 2026-27 and $950 per semester nursing charge in years 2-4 on the
+  tuition page) matched. Salve Regina MSN-FNP (48 credits, as few as 28 months online, 3.0 GPA, statistics 3 credits within 8 years with C, BSN and RN
+  license, rolling admission with six starts a year, CCNE; $869/$821 per credit and $1,000 one-time MSN fee on the 2026-2027 bursar page) matched;
+  the bursar page is now cited in the notes of both Salve MSN records, and CCRI's nursing page in the ADN notes.
+- **Tuition:** `RI.tuition` covers all 7 schools (College Scorecard 2025-26). CCRI is one statewide college (no district rate). JWU uses the
+  Providence unit (Scorecard's best name match was JWU-Online).
+- **Known gaps / owner attention:** **RIC nurse anesthesia** accreditation conflict: RIC's page says COA accreditation runs "through May 2026", the
+  St. Joseph partner site says May 2036; RIC's page also shows Oct 5, 2026 interviews while the partner site gives a Spring 2027 application round
+  (April 1 - July 1) and Fall 2027 interviews. **Salve Regina's 2025 board pass rate is 78.57%** (88.71% in 2024), the lowest of the Rhode Island RN programs that year.
+  **URI RN-to-BS tuition** conflict: $433 per credit on the College of Nursing page (no year) vs $631 per credit (2025/26) on URI Online; and URI
+  Online admits only residents of RI, CT, MA, NJ and NY. **RIC's BSN** application form is still the Fall 2026 one (Apr 15, 2026); the next
+  deadline isn't posted. **JWU** lists no cohort after Spring 2027. **NEIT** MSN pages give ACEN status as both "Continuing" and "Initial". **CCRI**
+  warns of upcoming Biology prerequisite changes without details, and its two pages disagree on which campuses run day vs evening/weekend cohorts.
+  **Salve Regina's** BSN-to-DNP PMHNP credit total could not be confirmed (catalog 403; the DNP page says 72 for both tracks).
