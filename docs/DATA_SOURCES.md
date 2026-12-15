@@ -4200,3 +4200,61 @@ nurse-midwifery 3, WHNP 3, neonatal NP 2. Admissions: 110 filled, 0 placeholders
   Wesleyan MS FNP: 36 months, 54 credits, 600 clinical hours, online except one 1-week class, 3.3 GPA, statistics B-, NYS RN license, employment
   and two years' experience, no GRE, $1,018 per credit 2026-27, CCNE, March 2, 2026 start date shown: match.
 - **Tuition:** unchanged (Scorecard figures apply to entry programs only; Albany Medical College has none).
+
+## Connecticut (added 2026-12-14)
+
+**17 schools / 75 programs / 4 agreements** in `data/schools/ct.js` (verified 2026-12-14 from each school's own site by six parallel research
+agents), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** Connecticut Board of Examiners for Nursing (Department of Public Health) "Registered Nurse Education Programs" page
+  (portal.ct.gov/dph/public-health-hearing-office/board-of-examiners-for-nursing/registered-nurse-education-programs; no revised date), which lists
+  master's (Yale GEPN, Fairfield), baccalaureate and associate degree programs. CT State Community College is one college since 2023; its six ADN
+  campuses (Capital, Gateway, Naugatuck Valley, Northwestern, Norwalk, Three Rivers) are one program record (`ct-state-adn`) with board figures by campus.
+- **NCLEX-RN:** the board's "NCLEX Pass Rates" page (same figures as its "NCLEX RN/LPN First Time Pass Rates" PDF, nclex-2026.pdf): first-time
+  pass rate by program, **rates only (no counts)**, columns labeled 2022-2026 without saying which months each year covers; cards show 2024-2026.
+  No cross-check is possible (no counts, no state total). The board splits BS and Accelerated columns (used for `-bsn` and `-absn`) and UConn's
+  Certificate Entry into Nursing by campus (Storrs, Groton/Avery Point, Stamford, Waterbury). Figures the board marks with * "may change".
+  Sacred Heart's AS in Nursing is still reported under the old name "St. Vincent's College"; its 2026 column shows 0 with no explanation (the program
+  moved to Sacred Heart's Fairfield campus in July 2024 and is admitting), so 2026 is left out and the card says to check with the school. Goodwin's
+  board BSN row is its accelerated BSN (Goodwin has no traditional BSN); its one ADN figure is used for the ADN and the LPN-to-RN track. New with no
+  results yet: Eastern Connecticut State BSN (first graduates May 2027), Mitchell College BSN, Albertus Magnus BSN and LPN-to-BSN, University of
+  Bridgeport ADN (approved 11-6-24) and Quinnipiac's New Careers in Nursing BSN at Hartford HealthCare's CESI. No board row: SCSU's part-time
+  evening/weekend BSN, Quinnipiac's part-time BSN, WCSU's accelerated BSN (board "No data").
+- **Scope and exclusions:** Arizona College of Nursing (East Hartford) excluded (private for-profit). Not recorded: Yale's new 16-month Master of
+  Nursing (first cohort Spring 2027, still pending final board approval, not on the roster); Fairfield's Master's Entry to Practice Nursing (MEPN,
+  on the board's master's list, but gone from Fairfield's current program and tuition pages; closure not confirmed: **owner to check**); Quinnipiac
+  RN-to-BSN ("not accepting new applications") and nurse anesthesia DNP ("no longer offered"); UConn AGPCNP ("no longer accepting new
+  applicants"); SCSU RN-to-BSN (page 403; search excerpt says not accepting applications; still in the 2026-27 catalog); USJ and Hartford
+  RN-to-BSNs (only in old catalogs); Bridgeport has no NP program; UConn has no RN-to-BSN, CRNA or midwifery. Hartford HealthCare/Yale New Haven
+  nurse anesthesia is recorded once, as CCSU's entry-level DNAP (`ccsu-crna`; CCSU confers the degree, the hospital schools hold COA accreditation).
+- **Programs:** 5 ADN (CT State, Goodwin + Goodwin LPN-to-RN, Sacred Heart AS, Bridgeport's new part-time evening ADN), 17 BSN (incl. Albertus
+  Magnus LPN-to-BSN, Quinnipiac CESI and part-time tracks, SCSU part-time), 10 accelerated BSN, 1 entry-level master's (Yale GEPN), 6 RN-to-BSN
+  (Charter Oak, CCSU, WCSU, Goodwin, Bridgeport, Sacred Heart) and 36 graduate APRN programs (FNP 11, PMHNP 9, AGACNP 4, AGPCNP 3, PNP 2, CNM 2
+  (Yale, Fairfield), CRNA 2 (Fairfield, CCSU), NNP 1 (UConn), WHNP 1 (Yale), CNS 1 (WCSU)).
+- **Agreements (4):** CT State ADN → Charter Oak RN-to-BSN (Charter Oak's CT State nursing transfer guide; 2019 CSCU dual-admission guarantee),
+  and internal routes at Goodwin, Bridgeport and Sacred Heart. Dropped: CT State → CCSU, WCSU and Sacred Heart RN-to-BSN (those pages cite the
+  statewide Connecticut Nursing Articulation Plan but don't name CT State), and Naugatuck Valley's 2012 agreement charts (out of date).
+- **Nurse Licensure Compact:** Connecticut is a member, implemented Oct 1, 2025 (DPH "Convert CT License to Multistate License" page). Added to `NLC`.
+- **Admissions:** 74 filled + 1 "couldn't be checked" placeholder (USJ's M.S. PMHNP: its program page points to catalog.usj.edu, which returns
+  403). Other blocked catalogs (catalog.uconn.edu, catalog.goodwin.edu, catalog.bridgeport.edu, catalog.ctstate.edu, catalog.hartford.edu and
+  catalog.fairfield.edu 403; catalog.qu.edu and catalog.yale.edu refused connections) were worked around with program pages, handbooks, info
+  packets and the Yale 2026-27 bulletin. Retake limits that don't say which grade counts (CCSU ABSN, Sacred Heart AS) are shown as check-the-text.
+- **Spot check (2026-12-14):** CT State ADN (2.70 Nursing Admission GPA, TEAS adjusted individual total 58.7% with tests from Oct 1, 2023 - Feb 1,
+  2027 for fall starts, ranking 25% TEAS / 25% BIO 2111 grade / 50% GPA, highest repeated grade used, ENG 1010 C, BIO 2111/2112 C+ within 5 years,
+  MAT 1011/1200 C, Oct 1 - Feb 1 and June 1 - Sept 1, 2027 deadlines, 35 nursing credits in 4 semesters, ACEN, $4,608 + $610 per year) matched the
+  2027-2028 info packet, selective-admissions and tuition pages (the tuition page is dated Nov 1, 2024). UConn CEIN (3.0 GPA, TEAS 72 within a year,
+  two attempts, six prerequisites B-/C within 8 years, no more than two outstanding, NursingCAS Dec 1, 2026 / rolling Feb 1 / Sept 1, 2027, $867 per
+  credit, CCNE) matched; fixed: campuses (the CEIN home page and bursar list Avery Point, Storrs and Waterbury only; Stamford kept as a check-with-
+  the-school note), April 1, 2027 is the fee-waiver date (early applications get priority review), no December end date stated. Yale FNP (3.0
+  NursingCAS GPA or GRE 50th percentile, statistics recommended, one year of experience highly recommended, CT RN license by Nov 1 of the first term,
+  two academic years, Nov 1 / Apr 1 deadlines, $54,336, CCNE) matched the 2026-27 bulletin, admissions FAQ and tuition page.
+- **Tuition:** `CT.tuition` covers all 17 schools (College Scorecard 2025-26). CT State is one statewide college with one tuition rate (labeled
+  in-state, no district rate); UConn uses the Storrs unit (Scorecard's best name match was Avery Point).
+- **Known gaps / owner attention:** **Goodwin's ADN is on board conditional approval** (Goodwin: 2025-26 NCLEX-RN pass rate 74.63%, below the
+  board's 80%; ACEN visit Oct 2026, no result posted). **University of Bridgeport's** BSN pass rates are low (2026: 62% BS, 67% accelerated) and its
+  School of Nursing page says the traditional BSN is for transfer students only; its new ADN is an ACEN candidate. **Fairfield MEPN** may have closed
+  (see above). **Mitchell College** says ACEN "granted initial accreditation" and "candidacy status valid through Spring 2028" on the same page.
+  **Eastern Connecticut State** calls its BSN CCNE-accredited on one page and pursuing initial accreditation on another. **Albertus Magnus**
+  LPN-to-BSN credit for prior learning is 22 on the program page and 21 in the catalog. **UConn** has a PMHNP track director but no PMHNP program
+  page (not recorded). **Yale's** GEPN-to-DNP pathway starts Fall 2027 and its dual midwifery/WHNP track is "offered through class of 2026" in
+  the bulletin. **Gateway's** evening ADN option (on the board list) isn't mentioned on current CT State pages.
