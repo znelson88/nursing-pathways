@@ -1,6 +1,6 @@
 # Nursing Pathways — notes for Claude Code
 
-A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia, Delaware, New Jersey, New York, Connecticut and Rhode Island**. Live at https://nursingpaths.com.
+A static website that maps every nursing career path, from CNA to doctorate, with take-home pay, school cost, time and practical details for the western US. A second page shows real schools, prerequisites and transfer routes toward a chosen job in **Colorado, Arizona, California, Missouri, Washington, Oregon, Nevada, Idaho, Utah, Montana, Wyoming, New Mexico, Alaska, Hawaii, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, Texas, Minnesota, Iowa, Arkansas, Louisiana, Wisconsin, Illinois, Mississippi, Michigan, Indiana, Kentucky, Alabama, Ohio, Florida, West Virginia, South Carolina, Virginia, Pennsylvania, Maryland, the District of Columbia, Delaware, New Jersey, New York, Connecticut, Rhode Island and Vermont**. Live at https://nursingpaths.com.
 
 The owner is not a developer. Explain choices in plain language, show results (screenshots, a running preview) instead of describing code, and ask before big structural changes.
 
@@ -16,7 +16,7 @@ js/data.js          Data + pure calculations: roles (N), edges (E), pay (PAY), t
 js/app.js           Everything that touches the page: tiered map, job details panel, glossary popups. Also holds some content tables (GATES, COMPETITIVE, AID,
                     LIFE, practice rules NLC/NPFPA/CRNAOPT, STARTS, GLOSS, SYN)
 js/schools.js       Schools page script
-data/schools/       School, program and transfer data, one file per state: co.js, az.js, ca.js, mo.js, wa.js, or.js, nv.js, id.js, ut.js, mt.js, wy.js, nm.js, ak.js, hi.js, nd.js, sd.js, ne.js, ks.js, ok.js, tx.js, mn.js, ia.js, ar.js, la.js, wi.js, il.js, ms.js, mi.js, in.js, ky.js, al.js, oh.js, fl.js, wv.js, sc.js, va.js, pa.js, md.js, dc.js, de.js, nj.js, ny.js, ct.js, ri.js
+data/schools/       School, program and transfer data, one file per state: co.js, az.js, ca.js, mo.js, wa.js, or.js, nv.js, id.js, ut.js, mt.js, wy.js, nm.js, ak.js, hi.js, nd.js, sd.js, ne.js, ks.js, ok.js, tx.js, mn.js, ia.js, ar.js, la.js, wi.js, il.js, ms.js, mi.js, in.js, ky.js, al.js, oh.js, fl.js, wv.js, sc.js, va.js, pa.js, md.js, dc.js, de.js, nj.js, ny.js, ct.js, ri.js, vt.js
 docs/               SCHOOLS_SPEC.md, DATA_SOURCES.md, QA_HISTORY.md, START_PROMPT.md
 tests/smoke.py      Playwright check of the main flows on laptop, phone and 200% zoom
 tests/check_data.js Data rules for every data/schools/*.js file; tests/check_links.py monthly source-link check
@@ -541,9 +541,16 @@ clear reason; `fetch()` of JSON needs a server, so the schools page should eithe
   DNP, nurse anesthesia DNP with St. Joseph), URI (BSN, RN-to-BS, MS FNP/AGPCNP/PMHNP), Salve Regina (BSN, RN-to-BS, MSN and BSN-to-DNP FNP/PMHNP),
   Johnson & Wales (accelerated BSN) and Providence College (new BSN). Admissions 26 filled. NLC member (Jan 8, 2024). `RI.tuition` covers all 7
   schools. Details in docs/DATA_SOURCES.md.
+- Vermont: built in `data/schools/vt.js` (`window.SCHOOLS.VT`), **3 schools / 14 programs / 3 agreements** (verified 2026-12-15; one wave incl.
+  graduate APRN) from the Vermont Board of Nursing's "Nursing Education Programs in Vermont" list (rev 6/2026: UVM, Vermont State University,
+  Norwich). The board publishes **no per-program NCLEX-RN figures**, so cards show each school's own published rate where it has one (VTSU A.S. and
+  BSN, UVM BSN; Norwich publishes none). Vermont State's A.S. admits **only licensed PNs** (its 1+1+2 PN → A.S. → BSN ladder; `bridge_from: lpn`), so
+  the state's brand-new-student starts are the three BSNs, Norwich's accelerated BSN and UVM's two direct-entry programs (MEPN master's; DEPN into
+  the FNP/AGNP DNP). Graduate: UVM DNP FNP and AGPCNP, Norwich online MSN FNP/AGACNP/PMHNP. No CRNA or midwifery program in Vermont. UVM's RN-to-BS
+  is not recorded (pages gone/404). Admissions 14 filled. NLC member (Feb 1, 2022). `VT.tuition` covers all 3 schools. Details in docs/DATA_SOURCES.md.
 - **Structured admissions (2026-11-24, Colorado pilot):** `XX.admissions` blocks (docs/ADMISSIONS_FIELDS.md,
   tools/state-build/ADMISSIONS_BRIEF.md, apply_admissions.js; checked by check_data.js) hold machine-readable
-  prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA, MD, DC, DE, NJ, NY, CT, RI. The scheduled task
+  prerequisites and admission rules for a future "where can I get in?" tool. States with one: CO, AZ, CA, MO, WA, OR, NV, ID, UT, MT, WY, NM, AK, HI, ND, SD, NE, KS, OK, TX, MN, IA, AR, LA, WI, IL, MS, MI, IN, KY, AL, OH, FL, WV, SC, VA, PA, MD, DC, DE, NJ, NY, CT, RI, VT. The scheduled task
   re-researches the other built states one per run (docs/REFRESH_ADMISSIONS.md; queue in docs/STATE_QUEUE.md), then new states
   get the block as part of docs/ADD_A_STATE.md step 5b. Program cards (js/schools.js `admAdmissionHTML`/`admPrereqHTML`) show it in place of the
   older prerequisite/admission text; unreachable schools keep the old text plus a "couldn't re-check" note. Owner approved

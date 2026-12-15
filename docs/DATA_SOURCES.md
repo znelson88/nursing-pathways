@@ -4305,3 +4305,52 @@ agents), with structured admissions for every program. One wave: pre-licensure p
   deadline isn't posted. **JWU** lists no cohort after Spring 2027. **NEIT** MSN pages give ACEN status as both "Continuing" and "Initial". **CCRI**
   warns of upcoming Biology prerequisite changes without details, and its two pages disagree on which campuses run day vs evening/weekend cohorts.
   **Salve Regina's** BSN-to-DNP PMHNP credit total could not be confirmed (catalog 403; the DNP page says 72 for both tracks).
+
+## Vermont (added 2026-12-15)
+
+**3 schools / 14 programs / 3 agreements** in `data/schools/vt.js` (verified 2026-12-15 from each school's own site by four parallel research
+agents plus a completeness sweep), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** the Vermont Board of Nursing (Office of Professional Regulation) "Nursing Education Programs in Vermont" PDF, linked from
+  sos.vermont.gov/nursing/education-info (outside.vermont.gov/.../vermont_school_nursing_programs.pdf; "Rev. 7/2024, 6/2026, Reviewed 3/2025"). It names
+  three schools with RN programs: University of Vermont (baccalaureate, master's, doctoral), Vermont State University (associate, baccalaureate,
+  RN-to-BSN, master's, practical nursing) and Norwich University (baccalaureate, RN-to-BSN, graduate). A sweep of Champlain, Saint Michael's, CCV,
+  Middlebury, Bennington, Landmark, Sterling, Vermont Law and Graduate School, closed colleges (Goddard, College of St. Joseph, Southern Vermont, Green
+  Mountain) and the hospitals found no other public or nonprofit RN, RN-to-BSN or APRN program in Vermont, and no for-profit RN program. The COA list
+  (Dec 1, 2026) has no Vermont nurse anesthesia program and the ACME list no Vermont midwifery program.
+- **NCLEX-RN:** the board publishes **no per-program figures** (none on its pages; searches found only school announcements). As in Arizona, cards show
+  each school's own published rate (BRIEF rule 6 exception): Vermont State A.S. 92% (2024; program page, footnoted to the Class of 2024 survey; a May 7,
+  2025 school news post gives 142 of 154 first-attempt passes), Vermont State BSN (Castleton) 100% / 92.98% / 94.59% (2024 / 2023 / 2022), UVM BSN
+  98.7% / 96.49% / 96.15% (2025 / 2024 / 2023; the page doesn't say first-time, so the card says so). UVM's direct-entry pages show 100% worded for
+  all UVM nursing graduates, so no figure is shown on them. Norwich publishes no NCLEX-RN rate. A Jan 28, 2026 Vermont State news post gives
+  ASN 90.30% (121 of 134) and BSN 100% (20 of 20) without a year; kept in the notes only.
+- **Scope and exclusions:** practical nursing certificates (Vermont State) are PN-only. Not recorded: Vermont State's online MSN (nurse education),
+  Norwich's MSN Nurse Educator and Clinical Nurse Leader tracks and post-graduate certificates, UVM's online generalist M.S., DNP Executive Nurse Leader,
+  post-graduate DNP/APRN certificate and PhD. **UVM's RN-to-BS is not recorded**: its old page redirects to a 404, no current nursing page or the
+  2026-27 handbook addendum mentions it (catalogue.uvm.edu returned 503 all day, so the catalogue status couldn't be read).
+- **Programs:** 1 ADN (Vermont State A.S., **PN license required**: the second year of its 1+1+2 PN → A.S. → BSN track, at ten sites), 3 BSN (UVM,
+  Vermont State at Castleton, Norwich), 1 accelerated BSN (Norwich, 18 months, also open to associate-degree holders), 2 direct-entry for non-nurses
+  (UVM MEPN: pre-licensure year then the online M.S.; UVM DEPN: pre-licensure year then the FNP or AGNP DNP), 2 RN-to-BSN (Vermont State, Norwich,
+  both online) and 5 graduate APRN (UVM BSN-to-DNP FNP and AGPCNP; Norwich online MSN FNP, AGACNP, PMHNP).
+- **Agreements (3):** Vermont State A.S. → its online RN-to-BSN (Direct Progression Policy), UVM DEPN → UVM DNP FNP and AGPCNP. No Vermont State →
+  UVM/Norwich articulation is published; employer partnerships (UVM Health Network with Vermont State and Norwich) aren't program agreements.
+- **Nurse Licensure Compact:** member since Feb 1, 2022 (nursecompact.com map). Added to `NLC`.
+- **Admissions:** 14 filled, 0 placeholders. catalog.vermontstate.edu (403) and catalogue.uvm.edu (503) were unreadable; program and admissions pages
+  were used instead. Vermont State's Accuplacer minimums for health majors (261 English sections, 243 QAS) apply to the A.S. and RN-to-BSN.
+- **Spot check (2026-12-15):** Vermont State A.S. (PN license required; one year, 70 credits minimum; ten sites; NLN CNEA continuing; 92% in 2024 and
+  142/154 on the news post; C+ in BIO 2011/2012, BIO 1030, PSY 2070 from Fall 2025, science within 10 years; Accuplacer 261/243; Dec 1 priority
+  deadline; $682 per credit / $16,368 a year in-state 2026-27) matched. UVM BSN (123 credits on campus; CCNE; 98.7/96.49/96.15%; Nov 1, 2026 and
+  Jan 15, 2027 deadlines, transfer June 1, 2027; $16,938 resident / $46,655 out-of-state 2026-27, $3,058 comprehensive fee, $1,000 CNHS program fee;
+  biology, chemistry and four years of math incl. trigonometry or pre-calculus) matched; "test-optional" wasn't on the cited pages and was removed.
+  Norwich MSN FNP (online; CCNE; BSN, unencumbered RN license, 3.0 GPA or 3.0 in the last 60 hours, no GRE, letter of intent and recommendation;
+  statistics and research with C+ on the program page; $825 per credit and $350 per term technology fee 2026-27; nursing starts Jan 18, May 10 and
+  Aug 30, 2027) matched; the program page's "Credit Hours: 57" conflicts with the catalog's 45, now noted on the record.
+- **Tuition:** `VT.tuition` covers all 3 schools (College Scorecard 2025-26). Vermont State is one statewide university (no district rate).
+- **Known gaps / owner attention:** **UVM RN-to-BS** appears closed (see above): please confirm. **Vermont State's A.S. takes only licensed PNs**, so
+  a brand-new student's Vermont State route starts with its PN certificate (not listed) or its Castleton BSN. **Vermont State BSN accreditation:** the
+  BSN page says NLN CNEA *preaccreditation* while the RN-to-BSN (same "Bachelor's Degree in Nursing Program (system)") says continuing accreditation.
+  **Norwich:** MSN FNP credits 45 (catalog) vs 57 (program page); statistics/research prerequisite grade C+ (program pages) vs B (2025-26 graduate
+  handbook "Beginning Fall 2026"); the accelerated BSN's only published price is $23,430 per term (Summer 2026), so the card shows school-wide tuition;
+  RN-to-BSN per-credit range $250-$415 unexplained. **UVM:** DNP deadline March 30 (program page) vs March 1 (Graduate College deadlines page); DNP
+  tuition $720 per credit is a projected rate with no year (Graduate College lists $706 for 2026-27); Fall 2027 DNP curricula list 76.25 credits but
+  their sections add to 80.25, and the AGNP page still shows 69.5. **Vermont State RN-to-BSN** length: "18 months" and "two-year program" on one page.

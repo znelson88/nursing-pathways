@@ -650,6 +650,19 @@ with sync_playwright() as p:
     check("schools RI: a Family NP route from CCRI stays in Rhode Island",
           d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Rhode Island')")
           and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    # Vermont (forty-fifth, one wave incl. graduate APRN): Vermont Board of Nursing roster names three schools; the board
+    # publishes no per-program NCLEX-RN figures, so cards show each school's own published rate; compact member since Feb 1, 2022.
+    d.goto(BASE + "/schools.html?job=rn&state=VT"); d.wait_for_timeout(500)
+    check("schools VT: comparison lists 3 Vermont start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 3)
+    check("schools VT: no NaN or undefined in the comparison", not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=rn&state=VT&school=uvm"); d.wait_for_timeout(400)
+    check("schools VT: UVM shows its own published pass rate",
+          d.evaluate("()=>!!document.querySelector('#route .pcard a[href*=\"uvm.edu\"]')") and "2025" in d.inner_text("#route .pcard")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
+    d.goto(BASE + "/schools.html?job=fnp&state=VT&school=vtsu"); d.wait_for_timeout(400)
+    check("schools VT: a Family NP route from Vermont State stays in Vermont",
+          d.evaluate("()=>document.querySelectorAll('#route .pcard:not(.alt)').length>=2 && [...document.querySelectorAll('#route .pcard:not(.alt) .pstate')].every(b=>b.textContent.trim()==='Vermont')")
+          and not re.search(r"NaN|undefined", d.inner_text("#route")))
     # California wave 3 (every remaining non-profit/public school on the BRN roster): community colleges, CSUs, private nonprofits.
     d.goto(BASE + "/schools.html?job=rn&state=CA"); d.wait_for_timeout(600)
     check("schools CA: comparison lists 80+ California start schools", d.evaluate("()=>document.querySelectorAll('#route .ccard').length") >= 80)
