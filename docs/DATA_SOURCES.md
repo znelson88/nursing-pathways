@@ -4354,3 +4354,62 @@ agents plus a completeness sweep), with structured admissions for every program.
   RN-to-BSN per-credit range $250-$415 unexplained. **UVM:** DNP deadline March 30 (program page) vs March 1 (Graduate College deadlines page); DNP
   tuition $720 per credit is a projected rate with no year (Graduate College lists $706 for 2026-27); Fall 2027 DNP curricula list 76.25 credits but
   their sections add to 80.25, and the AGNP page still shows 69.5. **Vermont State RN-to-BSN** length: "18 months" and "two-year program" on one page.
+
+## Maine (added 2026-12-16)
+
+**16 schools / 44 programs / 12 agreements** in `data/schools/me.js` (verified 2026-12-16 from each school's own site by four parallel research
+agents plus a completeness sweep), with structured admissions for every program. One wave: pre-licensure programs, RN-to-BSNs and graduate APRN programs.
+
+- **Roster:** the Maine State Board of Nursing's "RN Nursing Programs" page (maine.gov/boardofnursing/education/rn-nursing-programs, "Approved
+  Educational Programs in Professional Nursing", associate and baccalaureate lists; no revision date on the page, read 2026-12-16). Associate: Beal
+  University, Central Maine CC, Eastern Maine CC, Kennebec Valley CC, Maine College of Health Professions (formerly CMMC), Northern Maine CC, Purdue
+  Global (Maine), Southern Maine CC, Washington County CC, York County CC. Baccalaureate: Beal, Husson, Saint Joseph's College, University of Maine,
+  UM Augusta, UM Fort Kent, University of New England, University of Southern Maine. (The board's site answered automated requests with a CloudFront
+  403 early in the run and then normally; nothing was worked around.) A sweep found no other public or nonprofit RN or APRN program (Thomas College,
+  Unity, Maine Maritime and College of the Atlantic have none; UMPI hosts UMFK's BSN, UM Farmington and UM Machias host UMA's BSN).
+- **NCLEX-RN:** the board's yearly "NCLEX-RN 'First Time' Test Takers Pass Rate" PDFs (calendar 2023, 2024, 2025, quarterly rows plus totals, linked
+  from maine.gov/boardofnursing/education/maine-nursing-program-nclex-pass-rates). **Cross-check:** the per-program totals add up exactly to the
+  board's statewide figures every year (2023: 972 tested / 889 passed; 2024: 935 / 860; 2025: 936 / 840), and match the board's 2023-2025 3-year
+  average table. Washington County CC (0 takers in 2025, ACEN candidate from July 2026) is labeled new; York County CC has 2024-2025 only.
+  The board reports one figure per school for BSN tracks (UMFK, USM, UNE, Saint Joseph's accelerated BSNs share their school's row).
+- **Excluded:** **Beal University** (private for-profit per College Navigator, Bangor and Wilton; ADN, BSN and online RN-to-BSN/MSN not recorded).
+  Not recorded: Saint Joseph's online RN-to-BSN ("currently not accepting applications") and its online AGACNP/AGPCNP/PMHNP/RN-to-MSN tracks (not on the
+  board roster; PMHNP page refers to an October 2022 term); UNE's PMHNP MSN (in the 2025-26 catalog but gone from the nursing page, online pages 404)
+  and its MaineHealth accelerated BSN partnership (0 students expected Aug 2026); UMaine's DNP-FNP (applications closed until 2027) and PhD (starts
+  January 2027); post-master's DNPs (UMFK, USM), education/leadership tracks and certificates. Husson's RN-to-MSN (on the board page) and RN-to-BSN
+  (2022 news item) aren't on Husson's current site.
+- **Programs:** 13 ADN (8 community colleges incl. LPN bridges at KVCC, NMCC and SMCC; MCHP ADN and its LPN/paramedic bridge; Purdue Global's Maine
+  ASN; York County CC roster-only), 8 BSN (UMaine, UMA at six sites, UMFK at Fort Kent and UMPI plus its LPN-to-BSN, USM, Husson, Saint Joseph's, UNE),
+  4 accelerated BSN (UMFK, USM, Saint Joseph's hybrid, UNE), 6 RN-to-BSN (UMA, UMFK online and YourPace, USM, MCHP, Purdue Global) and 13 graduate APRN
+  (FNP at UMaine, USM, Husson, Saint Joseph's, Purdue Global; AGACNP at UMFK, USM, Husson; PMHNP at UMFK, USM, Husson; Purdue Global AGPCNP; UNE DNP
+  nurse anesthesia, the state's only CRNA program). No midwifery, pediatric, neonatal or CNS program is open in Maine.
+- **Agreements (12):** CMCC → UMFK (2+2, June 2024-June 2027), USM (2025), UMA (STAT Transfer form) and Purdue Global (effective Jan 1, 2022 for five
+  years); EMCC → UMFK and USM; NMCC → UMFK (news items 2015/2022) and USM (Nov 2023 transfer map); SMCC → UMFK (2+2, June 2024-June 2027); MCHP and
+  Purdue Global ADN → their own RN-to-BSN; USM BSN → USM PMHNP (3.3 GPA). Not recorded: YCCC → USM (expired April 2026), SMCC → USM and SMCC →
+  Purdue Global/Saint Joseph's (PDFs 404), out-of-state partners (SNHU, WGU).
+- **Nurse Licensure Compact:** member (board's RN licensure requirements, rev. 7.8.25: "The State of Maine is a member of the Nurse Licensure
+  Compact"). Added to `NLC`.
+- **Admissions:** 42 filled, 2 placeholders (York County CC: yccc.edu 403 on every page; UMFK LPN-to-BSN: criteria only in catalog.umfk.edu, 403).
+  Purdue Global's and Husson's catalogs timed out (program-page facts only); catalog.uma.edu, catalog.umfk.edu and catalog.sjcme.edu returned 403.
+- **Spot check (2026-12-16):** Southern Maine CC ADN (TEAS 66.1/72.3/68.8/57.4/66.7%, 3 attempts 30 days apart; B- in A&P I with lab, English
+  Composition and Dosage Calculations; Apr 1 / Sept 1 review-form deadlines, next seats South Portland Fall 2027 and Brunswick Spring 2028; Brunswick
+  cohort 16 months; ACEN on the program page) matched; "69 credits" wasn't on any SMCC page read and was removed, and the program's source now points to
+  its program page. USM accelerated BS (CCNE; 3.0 GPA from the latest degree; Statistics, A&P I and II (no lab), Microbiology with lab at C or better,
+  may be in progress until the May start; Oct 1 deadline, early-January decisions; $483 per credit in-state 2026-27 = $14,490 / 30 credits) matched;
+  the bonus point is for "each Supportive Course" (the page doesn't name them), so the wording was corrected. UNE DNP nurse anesthesia (36 months from
+  September; COA through fall 2031; $1,830 per credit and $69,540 / $75,030 / $31,110 / $7,320 by year, 2026-27; 3.0 cumulative and science GPA; B in
+  upper-division biochemistry within 5 years, C in statistics; 18 months critical care, ACLS and PALS, three letters, interview by invitation; Feb 1,
+  2027 deadline) matched.
+- **Tuition:** `ME.tuition` covers 14 schools (College Scorecard 2025-26; the Maine Community College System charges one statewide in-state rate, so
+  no district rate). Left out: Maine College of Health Professions (not on Scorecard's Maine list) and Purdue Global (its federal record is filed
+  under Indiana; its card shows its own $315 per quarter credit).
+- **Known gaps / owner attention:** **Maine College of Health Professions** was part of the Central Maine Healthcare sale to Prime Healthcare
+  Foundation; its Nov 13, 2026 notice says federal Title IV aid is currently unavailable pending reinstatement (students made whole through May 2027),
+  and its RN-to-BSN page shows an ACEN candidacy that expired 12/19/2025. **Saint Joseph's College** carries a NECHE notation (Nov 21, 2024) about
+  financial resources; it is open and admitting. **UNE** awaits ACEN's reaccreditation decision after a March 2026 visit. **Washington County CC**'s
+  page claims an 89% 2025 licensure pass rate while the board shows no 2025 takers. **Purdue Global's Maine ASN site:** Bangor (availability notice),
+  Augusta (form message) or Waterville (board roster). **Central Maine CC:** minimum points 19 (catalog) vs 32 and 45 (admissions page); fall-only
+  (catalog) vs fall and spring cohorts. **Eastern Maine CC:** fall-only (applicant page) vs summer and fall (program page); Dec 30 vs Dec 31 priority
+  date; TEAS scores "preferred minimum" vs "minimum". **USM:** accelerated BS 15 vs 16 months; AGACNP fall deadline April 1 vs August 1; BSN page
+  shows only passed 2026 deadlines. **KVCC's LPN-to-ADN** is recorded as LPN-only (it admits graduates of a board-approved PN program; the page doesn't
+  say a license is required). The **UMFK LPN-to-BSN** and **York County CC** records hold only what the board roster confirms.
